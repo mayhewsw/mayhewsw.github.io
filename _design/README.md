@@ -1,0 +1,11 @@
+# Design explorations
+
+Static HTML mockups for the homepage redesign: one site with a violin side and a research
+side. Jekyll ignores folders that start with an underscore, so nothing here is published.
+
+To view one, open its `index.html` in a browser, or run `python3 -m http.server` from the
+repository root and visit `/_design/<version>/`.
+
+| Version | Idea | Status |
+| --- | --- | --- |
+| [v1 · Classic](v1-classic/) | Two rooms joined by an EN / DE-style focus selector; photo-led violin page modelled on professional violinists' sites. | Superseded: too generic. |
