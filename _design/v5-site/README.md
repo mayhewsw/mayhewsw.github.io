@@ -33,7 +33,7 @@ Navigation: the door links to both sides. Each side has a violin | research swit
 
 - No invented music: every excerpt is quoted exactly from a real work.
   - **Fauré, *Après un rêve*, Op. 7 No. 1** (default): the voice part, an octave lower, in alto clef. Source: the Mutopia edition of the Choudens 1880 print (CC0). Section labels are lines of Bussine's poem, each with its bars (e.g. Contact = "Je t'appelle, ô nuit", bars 34–38).
-  - **Bach, WTC I, Fugue 2 in C minor, BWV 847**: subject, answer, countersubject, bass entry and final entry. Source: the Humdrum edition (humdrum-tools/bach-wtc-fugues).
-  - The pitches were checked against both sources (`tools/music/`).
+  - ~~Bach, WTC I, Fugue 2~~. Replaced in round 4 by **Bach, Sonata No. 1 in G minor for solo violin, BWV 1001**: Adagio bars 1–2 (head), Presto bars 1–24 (page 02) and 1–4, Siciliana bar 1, Fuga bars 1–2 and 3–4. Bach's own one-flat key signature and C time signature. Source: the Mutopia LilyPond edition of the Bach-Gesellschaft 1879 score, converted bar by bar to Humdrum by `tools/music/bach/ly2kern.py`, keeping the edition's voices, beams, slurs, ties and trill.
+  - The pitches were checked against the sources (`tools/music/`).
 - Beams follow the beat: quarter-note groups in the fugue's common time; triplet and dotted groups in the Fauré's 3/4.
 - Alto clef is the viola's clef, while the page copy says violin. Open question.

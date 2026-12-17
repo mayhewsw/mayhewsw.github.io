@@ -1,339 +1,363 @@
-<svg class="notation" style="width:calc(26px * 18.6806);max-width:100%;height:auto;display:inline-block;vertical-align:middle" viewBox="0 0 538 80" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" overflow="visible" id="bincupcoming">
+<svg class="notation" style="width:calc(26px * 13.8750);max-width:100%;height:auto;display:inline-block;vertical-align:middle" viewBox="0 0 400 80" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" overflow="visible" id="bincupcoming">
    <defs>
-      <g id="bincupcoming-E062-g1gyl9hc">
-         <path transform="scale(1,-1)" d="M582 -120c0 32 26 58 58 58s58 -26 58 -58s-26 -58 -58 -58s-58 26 -58 58zM582 120c0 32 26 58 58 58s58 -26 58 -58s-26 -58 -58 -58s-58 26 -58 58zM158 96c51 0 73 -14 88 -49l16 -39c0 -17 -2 -30 -7 -40c-3 -11 -10 -21 -19 -31c-17 -18 -49 -43 -84 -43 c-55 0 -77 13 -112 44c-24 21 -35 55 -35 100c0 46 14 81 32 112c30 52 71 79 137 93l36 6l26 2c154 0 235 -68 274 -182c11 -32 18 -68 18 -107c0 -103 -26 -182 -68 -250c-89 -145 -234 -230 -412 -288l-30 -5c-9 0 -14 3 -14 8c3 10 5 11 10 16c35 15 70 30 96 44l78 43 c96 57 162 136 197 258c9 33 17 60 22 100c3 22 5 35 6 39c-7 69 -16 115 -23 140s-4 22 -16 40c-8 12 -19 23 -31 34c-24 21 -62 44 -118 44c-48 0 -84 -8 -113 -28c-28 -19 -42 -44 -42 -73v-16c2 -5 3 -9 4 -11c24 22 52 39 84 39z" />
+      <g id="bincupcoming-E050-z1imyfaj">
+         <path transform="scale(1,-1)" d="M441 -245c-23 -4 -48 -6 -76 -6c-59 0 -102 7 -130 20c-88 42 -150 93 -187 154c-26 44 -43 103 -48 176c0 6 -1 13 -1 19c0 54 15 111 45 170c29 57 65 106 110 148s96 85 153 127c-3 16 -8 46 -13 92c-4 43 -5 73 -5 89c0 117 16 172 69 257c34 54 64 82 89 82 c21 0 43 -30 69 -92s39 -115 41 -159v-15c0 -109 -21 -162 -67 -241c-13 -20 -63 -90 -98 -118c-13 -9 -25 -19 -37 -29l31 -181c8 1 18 2 28 2c58 0 102 -12 133 -35c59 -43 92 -104 98 -184c1 -7 1 -15 1 -22c0 -123 -87 -209 -181 -248c8 -57 17 -110 25 -162 c5 -31 6 -58 6 -80c0 -30 -5 -53 -14 -70c-35 -64 -88 -99 -158 -103c-5 0 -11 -1 -16 -1c-37 0 -72 10 -108 27c-50 24 -77 59 -80 105v11c0 29 7 55 20 76c18 28 45 42 79 44h6c49 0 93 -42 97 -87v-9c0 -51 -34 -86 -105 -106c17 -24 51 -36 102 -36c62 0 116 43 140 85 c9 16 13 41 13 74c0 20 -1 42 -5 67c-8 53 -18 106 -26 159zM461 939c-95 0 -135 -175 -135 -286c0 -24 2 -48 5 -71c50 39 92 82 127 128c40 53 60 100 60 140v8c-4 53 -22 81 -55 81h-2zM406 119l54 -326c73 25 110 78 110 161c0 7 0 15 -1 23c-7 95 -57 142 -151 142h-12 zM382 117c-72 -2 -128 -47 -128 -120v-7c2 -46 43 -99 75 -115c-3 -2 -7 -5 -10 -10c-70 33 -116 88 -123 172v11c0 68 44 126 88 159c23 17 49 29 78 36l-29 170c-21 -13 -52 -37 -92 -73c-50 -44 -86 -84 -109 -119c-45 -69 -67 -130 -67 -182v-13c5 -68 35 -127 93 -176 s125 -73 203 -73c25 0 50 3 75 9c-19 111 -36 221 -54 331z" />
       </g>
-      <g id="bincupcoming-E260-g1gyl9hc">
+      <g id="bincupcoming-E260-z1imyfaj">
          <path transform="scale(1,-1)" d="M20 110c32 16 54 27 93 27c26 0 35 -3 54 -13c13 -7 24 -20 27 -38l4 -25c0 -28 -16 -57 -45 -89c-23 -25 -39 -44 -65 -68l-88 -79v644h20v-359zM90 106c-32 0 -48 -10 -70 -29v-194c31 31 54 59 71 84c21 32 32 59 32 84c0 9 1 16 1 20c0 14 -3 21 -11 30l-8 3z" />
       </g>
-      <g id="bincupcoming-E08A-g1gyl9hc">
-         <path transform="scale(1,-1)" d="M340 179c-9 24 -56 41 -89 41c-46 0 -81 -28 -100 -58c-17 -28 -25 -78 -25 -150c0 -65 2 -111 8 -135c8 -31 18 -49 40 -67c20 -17 43 -25 70 -25c54 0 92 36 115 75c14 25 23 54 28 88h27c0 -63 -24 -105 -58 -141c-35 -38 -82 -56 -140 -56c-45 0 -83 13 -115 39 c-57 45 -101 130 -101 226c0 59 33 127 68 163c36 37 97 72 160 72c36 0 93 -21 121 -40c11 -8 23 -17 33 -30c19 -23 27 -48 27 -76c0 -51 -35 -88 -86 -88c-43 0 -76 27 -76 68c0 26 7 35 21 51c15 17 32 27 58 32c7 2 14 7 14 11z" />
+      <g id="bincupcoming-E083-z1imyfaj">
+         <path transform="scale(1,-1)" d="M208 250c97 0 177 -52 177 -116c0 -69 -40 -111 -118 -125c56 -5 125 -44 125 -116c0 -31 -10 -57 -31 -78c-19 -21 -45 -38 -78 -49l-50 -11c-15 -3 -36 -7 -55 -7c-50 0 -86 16 -113 38c-16 10 -23 18 -34 34c-7 13 -11 25 -11 38c0 43 27 83 68 83l3 -2 c61 0 75 -42 75 -70c0 -19 -24 -42 -26 -57c7 -17 20 -25 37 -25c44 0 94 29 94 78c0 75 -34 125 -138 125v36c84 0 131 22 131 98c0 54 -37 88 -87 88c-26 0 -43 -7 -51 -22c15 -22 44 -16 44 -70c0 -37 -37 -62 -71 -62c-22 0 -69 15 -69 76c0 79 101 116 178 116z" />
       </g>
-      <g id="bincupcoming-E4E6-g1gyl9hc">
-         <path transform="scale(1,-1)" d="M0 123c7 34 33 56 69 60c29 -3 43 -9 53 -29c4 -8 7 -15 10 -22c0 -21 -1 -25 -11 -35c-5 -8 -18 -14 -40 -20l12 -3l15 -1c44 0 97 26 122 56c10 11 18 26 24 42c7 1 15 2 22 3l-140 -424h-36l111 330c-10 -6 -27 -12 -53 -16l-52 -8h-10l-20 1c-1 0 -8 3 -21 6 c-37 9 -55 28 -55 60z" />
+      <g id="bincupcoming-E088-z1imyfaj">
+         <path transform="scale(1,-1)" d="M195 -214c76 0 88 58 90 68c0 34 -35 60 -57 73l-52 29c-21 10 -32 17 -34 20c-39 -33 -58 -54 -62 -92c5 -23 23 -98 115 -98zM301 135c0 61 -72 76 -113 76c-40 0 -77 -17 -77 -51c3 -21 15 -38 26 -50c17 -15 33 -26 48 -34l65 -28c34 27 51 56 51 87zM176 -250 c-57 0 -166 26 -166 132c0 47 30 86 89 116c-33 15 -79 60 -79 119c0 79 85 132 178 132h18c5 0 21 1 28 -1c25 0 126 -30 126 -110c0 -37 -23 -76 -69 -116c43 -25 83 -71 83 -119c0 -101 -118 -153 -208 -153z" />
       </g>
-      <g id="bincupcoming-E0A4-g1gyl9hc">
+      <g id="bincupcoming-E0A4-z1imyfaj">
          <path transform="scale(1,-1)" d="M0 -39c0 68 73 172 200 172c66 0 114 -37 114 -95c0 -84 -106 -171 -218 -171c-64 0 -96 30 -96 94z" />
-      </g>
-      <g id="bincupcoming-E261-g1gyl9hc">
-         <path transform="scale(1,-1)" d="M0 -188v539h18v-191l139 22v-533h-17v186zM18 -100l122 17v176l-122 -19v-174z" />
-      </g>
-      <g id="bincupcoming-E241-g1gyl9hc">
-         <path transform="scale(1,-1)" d="M179 646c-4 8 -17 30 -18 33l-4 10c0 3 2 5 5 5s7 -2 13 -7c23 -33 46 -81 66 -132c22 -57 35 -125 35 -163c0 -104 -60 -183 -122 -241c-63 -59 -57 -53 -61 -56c-38 -34 -63 -95 -71 -95h-22v190c40 7 69 11 87 16c88 27 168 95 168 200c0 30 -12 89 -30 138 c-17 47 -31 73 -46 102z" />
-      </g>
-      <g id="bincupcoming-E4E5-g1gyl9hc">
-         <path transform="scale(1,-1)" d="M107 292c-13 24 -30 49 -52 71c-1 1 0 2 0 3l-2 2c3 3 4 4 6 4c12 0 26 -7 40 -20s44 -40 89 -81c26 -24 28 -29 46 -47c4 -4 8 -9 10 -14c6 -8 8 -16 8 -27c0 -19 -12 -40 -36 -61c-28 -23 -49 -38 -61 -73c-4 -11 -7 -27 -10 -50c13 -43 34 -83 59 -121 c31 -47 59 -79 101 -129c-8 0 -26 7 -54 20l-62 29l-21 6l-23 1c-25 0 -45 -10 -60 -30l-4 -14l-1 -12c0 -33 20 -56 39 -78c8 -9 17 -18 26 -26c17 -15 27 -24 28 -30l-3 -3c-11 5 -19 10 -25 15c-9 3 -37 21 -45 26c-24 14 -45 32 -63 51c-19 21 -37 44 -37 71 c0 63 27 95 80 95c41 0 86 -18 136 -52c-19 26 -37 48 -55 66c-23 23 -48 44 -73 65c-28 23 -47 40 -58 53s-17 26 -18 39c75 64 113 125 113 183c0 27 -7 48 -18 68z" />
-      </g>
-      <g id="bincupcoming-E4E4-g1gyl9hc">
-         <path transform="scale(1,-1)" d="M0 10v105c0 9 1 10 10 10h280c9 0 10 -1 10 -10v-105c0 -9 -1 -10 -10 -10h-280c-9 0 -10 1 -10 10z" />
       </g>
    </defs>
    <style type="text/css">#bincupcoming g.ending, #bincupcoming g.fing, #bincupcoming g.reh, #bincupcoming g.tempo {font-weight:bold;}#bincupcoming g.dir, #bincupcoming g.dynam, #bincupcoming g.mNum {font-style:italic;}#bincupcoming g.label {font-weight:normal;}#bincupcoming ellipse, #bincupcoming path, #bincupcoming polygon, #bincupcoming polyline, #bincupcoming rect {stroke:currentColor}#bincupcoming g.cursor {fill:dodgerblue; color:dodgerblue;}#bincupcoming g.cursor.chord {fill:limegreen; color:limegreen;}#bincupcoming g.placeholder {visibility:hidden}#bincupcoming g.tempo{font-weight:normal} #bincupcoming g.mNum{font-style:normal} #bincupcoming g.fing{font-weight:bold} #bincupcoming g.reh{font-weight:bold}</style>
-   <svg class="definition-scale" font-family="inherit" viewBox="0 0 13450 2000">
+   <svg class="definition-scale" font-family="inherit" viewBox="0 0 9990 2000">
       <g class="page-margin" transform="translate(0, 100)">
-         <g id="bincupcoming-b1gz27q" class="mdiv pageMilestone" />
-         <g id="bincupcoming-fy1vfl7" class="score pageMilestone" />
-         <g id="bincupcoming-zbi86ue" class="system">
-            <g id="bincupcoming-s14nv91s" class="section placeholder systemMilestone">
-               <ellipse cx="0" cy="-270" rx="90" ry="90" />
-            </g>
-            <g id="bincupcoming-abcLine07" class="pb placeholder">
+         <g id="bincupcoming-ix8os7q" class="mdiv pageMilestone" />
+         <g id="bincupcoming-j9cd4wn" class="score pageMilestone" />
+         <g id="bincupcoming-n15k3s6i" class="system">
+            <g id="bincupcoming-section-L1F1" class="section placeholder systemMilestone">
                <ellipse cx="0" cy="0" rx="90" ry="90" />
             </g>
-            <g id="bincupcoming-m1q5sa0z" class="measure">
-               <g id="bincupcoming-v1nbp32z" class="staff">
-                  <path d="M0 540 L6154 540" stroke-width="13" />
-                  <path d="M0 720 L6154 720" stroke-width="13" />
-                  <path d="M0 900 L6154 900" stroke-width="13" />
-                  <path d="M0 1080 L6154 1080" stroke-width="13" />
-                  <path d="M0 1260 L6154 1260" stroke-width="13" />
-                  <g id="bincupcoming-a14gqvsp" class="clef">
-                     <use href="#bincupcoming-E062-g1gyl9hc" transform="translate(88, 720) scale(0.72, 0.72)" />
+            <g id="bincupcoming-measure-L1" class="measure">
+               <g id="bincupcoming-staff-L1F1" class="staff">
+                  <path d="M0 540 L3521 540" stroke-width="13" />
+                  <path d="M0 720 L3521 720" stroke-width="13" />
+                  <path d="M0 900 L3521 900" stroke-width="13" />
+                  <path d="M0 1080 L3521 1080" stroke-width="13" />
+                  <path d="M0 1260 L3521 1260" stroke-width="13" />
+                  <g id="bincupcoming-vv375n3" class="clef">
+                     <use href="#bincupcoming-E050-z1imyfaj" transform="translate(90, 1080) scale(0.72, 0.72)" />
                   </g>
-                  <g id="bincupcoming-b22u189" class="keySig">
-                     <g id="bincupcoming-c1jlbvd9" class="keyAccid">
-                        <use href="#bincupcoming-E260-g1gyl9hc" transform="translate(769, 1080) scale(0.72, 0.72)" />
-                     </g>
-                     <g id="bincupcoming-d1pypbft" class="keyAccid">
-                        <use href="#bincupcoming-E260-g1gyl9hc" transform="translate(949, 810) scale(0.72, 0.72)" />
-                     </g>
-                     <g id="bincupcoming-ea9f0zg" class="keyAccid">
-                        <use href="#bincupcoming-E260-g1gyl9hc" transform="translate(1129, 1170) scale(0.72, 0.72)" />
+                  <g id="bincupcoming-w1f0rix" class="keySig">
+                     <g id="bincupcoming-xf1wyga" class="keyAccid">
+                        <use href="#bincupcoming-E260-z1imyfaj" transform="translate(735, 900) scale(0.72, 0.72)" />
                      </g>
                   </g>
-                  <g id="bincupcoming-f15qiaxd" class="meterSig">
-                     <use href="#bincupcoming-E08A-g1gyl9hc" transform="translate(1451, 900) scale(0.72, 0.72)" />
+                  <g id="bincupcoming-ynkuy4m" class="meterSig">
+                     <use href="#bincupcoming-E083-z1imyfaj" transform="translate(1047, 720) scale(0.72, 0.72)" />
+                     <use href="#bincupcoming-E088-z1imyfaj" transform="translate(1050, 1080) scale(0.72, 0.72)" />
                   </g>
                   <g class="ledgerLines above">
-                     <path d="M2421 360 L2743 360" stroke-width="22" />
-                     <path d="M3211 360 L3533 360" stroke-width="22" />
-                     <path d="M4561 360 L4883 360" stroke-width="22" />
-                     <path d="M5193 360 L5515 360" stroke-width="22" />
-                     <path d="M5643 360 L5965 360" stroke-width="22" />
+                     <path d="M1866 360 L2188 360" stroke-width="22" />
                   </g>
-                  <g id="bincupcoming-um50xoz" class="layer">
-                     <g id="bincupcoming-v16y6jjy" class="rest">
-                        <use href="#bincupcoming-E4E6-g1gyl9hc" transform="translate(2019, 900) scale(0.72, 0.72)" />
-                     </g>
-                     <g id="bincupcoming-z2fgmif" class="beam">
-                        <polygon points="2469,1080 2961,1125 2961,1035 2469,990" />
-                        <polygon points="2469,945 2961,990 2961,900 2469,855" />
-                        <g id="bincupcoming-w6nunuw" class="note">
+                  <g id="bincupcoming-layer-L1F1N1" class="layer">
+                     <g id="bincupcoming-beam-L6F1-L11F1" class="beam">
+                        <polygon points="1598,1305 3196,1305 3196,1215 1598,1215" />
+                        <polygon points="1598,1170 1923,1170 1923,1080 1598,1080" />
+                        <polygon points="1923,1170 2239,1170 2239,1080 1923,1080" />
+                        <polygon points="2239,1170 2555,1170 2555,1080 2239,1080" />
+                        <polygon points="2555,1170 2871,1170 2871,1080 2555,1080" />
+                        <polygon points="2871,1170 3196,1170 3196,1080 2871,1080" />
+                        <g id="bincupcoming-note-L6F1" class="note">
                            <g class="notehead">
-                              <use href="#bincupcoming-E0A4-g1gyl9hc" transform="translate(2469, 360) scale(0.72, 0.72)" />
+                              <use href="#bincupcoming-E0A4-z1imyfaj" transform="translate(1598, 450) scale(0.72, 0.72)" />
                            </g>
-                           <g id="bincupcoming-i1t4a6wy" class="stem">
-                              <path d="M2478 388 L2478 1062" stroke-width="18" />
+                           <g id="bincupcoming-u15nd57o" class="stem">
+                              <path d="M1607 478 L1607 1287" stroke-width="18" />
                            </g>
+                           <g id="bincupcoming-ea0agai" class="accid" />
                         </g>
-                        <g id="bincupcoming-x1g33hhw" class="note">
+                        <g id="bincupcoming-note-L7F1" class="note">
                            <g class="notehead">
-                              <use href="#bincupcoming-E0A4-g1gyl9hc" transform="translate(2943, 450) scale(0.72, 0.72)" />
+                              <use href="#bincupcoming-E0A4-z1imyfaj" transform="translate(1914, 270) scale(0.72, 0.72)" />
                            </g>
-                           <g id="bincupcoming-ju1ck6z" class="stem">
-                              <path d="M2952 478 L2952 1107" stroke-width="18" />
+                           <g id="bincupcoming-vy5gkx9" class="stem">
+                              <path d="M1923 298 L1923 1287" stroke-width="18" />
                            </g>
-                           <g id="bincupcoming-y1tmmasc" class="accid">
-                              <use href="#bincupcoming-E261-g1gyl9hc" transform="translate(2785, 450) scale(0.72, 0.72)" />
-                           </g>
+                           <g id="bincupcoming-g1li16j2" class="accid" />
                         </g>
-                     </g>
-                     <g id="bincupcoming-cen2g3" class="beam">
-                        <polygon points="3259,1260 3727,1305 3727,1215 3259,1170" />
-                        <g id="bincupcoming-a1942gj7" class="note">
+                        <g id="bincupcoming-note-L8F1" class="note">
                            <g class="notehead">
-                              <use href="#bincupcoming-E0A4-g1gyl9hc" transform="translate(3259, 360) scale(0.72, 0.72)" />
+                              <use href="#bincupcoming-E0A4-z1imyfaj" transform="translate(2230, 450) scale(0.72, 0.72)" />
                            </g>
-                           <g id="bincupcoming-khbro27" class="stem">
-                              <path d="M3268 388 L3268 1242" stroke-width="18" />
+                           <g id="bincupcoming-we0a5yj" class="stem">
+                              <path d="M2239 478 L2239 1287" stroke-width="18" />
                            </g>
+                           <g id="bincupcoming-itozka5" class="accid" />
                         </g>
-                        <g id="bincupcoming-bud8j4w" class="note">
+                        <g id="bincupcoming-note-L9F1" class="note">
                            <g class="notehead">
-                              <use href="#bincupcoming-E0A4-g1gyl9hc" transform="translate(3709, 630) scale(0.72, 0.72)" />
+                              <use href="#bincupcoming-E0A4-z1imyfaj" transform="translate(2546, 720) scale(0.72, 0.72)" />
                            </g>
-                           <g id="bincupcoming-lis8nfo" class="stem">
-                              <path d="M3718 658 L3718 1287" stroke-width="18" />
+                           <g id="bincupcoming-x1jib8nz" class="stem">
+                              <path d="M2555 748 L2555 1287" stroke-width="18" />
                            </g>
+                           <g id="bincupcoming-k1ap9x8t" class="accid" />
                         </g>
-                     </g>
-                     <g id="bincupcoming-i1bf97et" class="beam">
-                        <polygon points="4159,1170 4943,1080 4943,990 4159,1080" />
-                        <polygon points="4618,983 4943,945 4943,855 4618,893" />
-                        <g id="bincupcoming-dget0dk" class="note">
+                        <g id="bincupcoming-note-L10F1" class="note">
                            <g class="notehead">
-                              <use href="#bincupcoming-E0A4-g1gyl9hc" transform="translate(4159, 540) scale(0.72, 0.72)" />
+                              <use href="#bincupcoming-E0A4-z1imyfaj" transform="translate(2862, 450) scale(0.72, 0.72)" />
                            </g>
-                           <g id="bincupcoming-m6pv84u" class="stem">
-                              <path d="M4168 568 L4168 1152" stroke-width="18" />
+                           <g id="bincupcoming-yxfzk1t" class="stem">
+                              <path d="M2871 478 L2871 1287" stroke-width="18" />
                            </g>
-                           <g id="bincupcoming-w1ftzlhb" class="accid" />
+                           <g id="bincupcoming-m1kpk30m" class="accid" />
                         </g>
-                        <g id="bincupcoming-f1oywrgb" class="note">
+                        <g id="bincupcoming-note-L11F1" class="note">
                            <g class="notehead">
-                              <use href="#bincupcoming-E0A4-g1gyl9hc" transform="translate(4609, 360) scale(0.72, 0.72)" />
+                              <use href="#bincupcoming-E0A4-z1imyfaj" transform="translate(3178, 720) scale(0.72, 0.72)" />
                            </g>
-                           <g id="bincupcoming-n1wpovbs" class="stem">
-                              <path d="M4618 388 L4618 1100" stroke-width="18" />
+                           <g id="bincupcoming-z1uotzhc" class="stem">
+                              <path d="M3187 748 L3187 1287" stroke-width="18" />
                            </g>
-                        </g>
-                        <g id="bincupcoming-g1jugkpw" class="note">
-                           <g class="notehead">
-                              <use href="#bincupcoming-E0A4-g1gyl9hc" transform="translate(4925, 450) scale(0.72, 0.72)" />
-                           </g>
-                           <g id="bincupcoming-o1y2k8kv" class="stem">
-                              <path d="M4934 478 L4934 1062" stroke-width="18" />
-                           </g>
-                           <g id="bincupcoming-zp3s9nl" class="accid" />
-                        </g>
-                     </g>
-                     <g id="bincupcoming-l18jrue" class="beam">
-                        <polygon points="5241,990 5709,945 5709,855 5241,900" />
-                        <g id="bincupcoming-jwlwlzd" class="note">
-                           <g class="notehead">
-                              <use href="#bincupcoming-E0A4-g1gyl9hc" transform="translate(5241, 360) scale(0.72, 0.72)" />
-                           </g>
-                           <g id="bincupcoming-p1yk47n0" class="stem">
-                              <path d="M5250 388 L5250 972" stroke-width="18" />
-                           </g>
-                        </g>
-                        <g id="bincupcoming-kopw9x0" class="note">
-                           <g class="notehead">
-                              <use href="#bincupcoming-E0A4-g1gyl9hc" transform="translate(5691, 270) scale(0.72, 0.72)" />
-                           </g>
-                           <g id="bincupcoming-q71g2qt" class="stem">
-                              <path d="M5700 298 L5700 927" stroke-width="18" />
-                           </g>
+                           <g id="bincupcoming-o1p2l4jk" class="accid" />
                         </g>
                      </g>
                   </g>
                </g>
-               <g id="bincupcoming-j158waf4" class="barLine">
-                  <path d="M6141 540 L6141 1260" stroke-width="27" />
+               <g id="bincupcoming-z1g1dwly" class="barLine">
+                  <path d="M3508 540 L3508 1260" stroke-width="27" />
                </g>
             </g>
-            <g id="bincupcoming-nevesg1" class="measure">
-               <g id="bincupcoming-w3xbye7" class="staff">
-                  <path d="M6154 540 L10455 540" stroke-width="13" />
-                  <path d="M6154 720 L10455 720" stroke-width="13" />
-                  <path d="M6154 900 L10455 900" stroke-width="13" />
-                  <path d="M6154 1080 L10455 1080" stroke-width="13" />
-                  <path d="M6154 1260 L10455 1260" stroke-width="13" />
-                  <g class="ledgerLines above">
-                     <path d="M6736 360 L7058 360" stroke-width="22" />
-                     <path d="M7526 360 L7848 360" stroke-width="22" />
-                     <path d="M7976 360 L8298 360" stroke-width="22" />
-                  </g>
-                  <g id="bincupcoming-w1hdvr38" class="layer">
-                     <g id="bincupcoming-bwkcwyz" class="beam">
-                        <polygon points="6334,1260 7276,1080 7276,990 6334,1170" />
-                        <polygon points="6793,1038 7276,945 7276,855 6793,948" />
-                        <g id="bincupcoming-x3vt9bl" class="note">
+            <g id="bincupcoming-measure-L12" class="measure">
+               <g id="bincupcoming-staff-L12F1N1" class="staff">
+                  <path d="M3521 540 L5624 540" stroke-width="13" />
+                  <path d="M3521 720 L5624 720" stroke-width="13" />
+                  <path d="M3521 900 L5624 900" stroke-width="13" />
+                  <path d="M3521 1080 L5624 1080" stroke-width="13" />
+                  <path d="M3521 1260 L5624 1260" stroke-width="13" />
+                  <g id="bincupcoming-layer-L12F1N1" class="layer">
+                     <g id="bincupcoming-beam-L13F1-L18F1" class="beam">
+                        <polygon points="3701,1665 5299,1665 5299,1575 3701,1575" />
+                        <polygon points="3701,1530 4026,1530 4026,1440 3701,1440" />
+                        <polygon points="4026,1530 4342,1530 4342,1440 4026,1440" />
+                        <polygon points="4342,1530 4658,1530 4658,1440 4342,1440" />
+                        <polygon points="4658,1530 4974,1530 4974,1440 4658,1440" />
+                        <polygon points="4974,1530 5299,1530 5299,1440 4974,1440" />
+                        <g id="bincupcoming-note-L13F1" class="note">
                            <g class="notehead">
-                              <use href="#bincupcoming-E0A4-g1gyl9hc" transform="translate(6334, 630) scale(0.72, 0.72)" />
+                              <use href="#bincupcoming-E0A4-z1imyfaj" transform="translate(3701, 900) scale(0.72, 0.72)" />
                            </g>
-                           <g id="bincupcoming-r8lfd19" class="stem">
-                              <path d="M6343 658 L6343 1242" stroke-width="18" />
+                           <g id="bincupcoming-agxsg2p" class="stem">
+                              <path d="M3710 928 L3710 1647" stroke-width="18" />
                            </g>
+                           <g id="bincupcoming-cfnsrk3" class="accid" />
                         </g>
-                        <g id="bincupcoming-ylcxrwn" class="note">
+                        <g id="bincupcoming-note-L14F1" class="note">
                            <g class="notehead">
-                              <use href="#bincupcoming-E0A4-g1gyl9hc" transform="translate(6784, 360) scale(0.72, 0.72)" />
+                              <use href="#bincupcoming-E0A4-z1imyfaj" transform="translate(4017, 720) scale(0.72, 0.72)" />
                            </g>
-                           <g id="bincupcoming-s4u4k06" class="stem">
-                              <path d="M6793 388 L6793 1155" stroke-width="18" />
+                           <g id="bincupcoming-b1oirkls" class="stem">
+                              <path d="M4026 748 L4026 1647" stroke-width="18" />
                            </g>
+                           <g id="bincupcoming-e44wuth" class="accid" />
                         </g>
-                        <g id="bincupcoming-zxu5iu1" class="note">
+                        <g id="bincupcoming-note-L15F1" class="note">
                            <g class="notehead">
-                              <use href="#bincupcoming-E0A4-g1gyl9hc" transform="translate(7258, 450) scale(0.72, 0.72)" />
+                              <use href="#bincupcoming-E0A4-z1imyfaj" transform="translate(4333, 900) scale(0.72, 0.72)" />
                            </g>
-                           <g id="bincupcoming-thwkkxb" class="stem">
-                              <path d="M7267 478 L7267 1062" stroke-width="18" />
+                           <g id="bincupcoming-c1qiphr7" class="stem">
+                              <path d="M4342 928 L4342 1647" stroke-width="18" />
                            </g>
-                           <g id="bincupcoming-avo97bu" class="accid">
-                              <use href="#bincupcoming-E261-g1gyl9hc" transform="translate(7100, 450) scale(0.72, 0.72)" />
-                           </g>
+                           <g id="bincupcoming-g3z0jyx" class="accid" />
                         </g>
-                     </g>
-                     <g id="bincupcoming-equgoh3" class="beam">
-                        <polygon points="7574,990 8042,945 8042,855 7574,900" />
-                        <g id="bincupcoming-c159tjy5" class="note">
+                        <g id="bincupcoming-note-L16F1" class="note">
                            <g class="notehead">
-                              <use href="#bincupcoming-E0A4-g1gyl9hc" transform="translate(7574, 360) scale(0.72, 0.72)" />
+                              <use href="#bincupcoming-E0A4-z1imyfaj" transform="translate(4649, 1080) scale(0.72, 0.72)" />
                            </g>
-                           <g id="bincupcoming-uornwor" class="stem">
-                              <path d="M7583 388 L7583 972" stroke-width="18" />
+                           <g id="bincupcoming-d58w7x2" class="stem">
+                              <path d="M4658 1108 L4658 1647" stroke-width="18" />
                            </g>
+                           <g id="bincupcoming-i18u26yp" class="accid" />
                         </g>
-                        <g id="bincupcoming-dwdlqi8" class="note">
+                        <g id="bincupcoming-note-L17F1" class="note">
                            <g class="notehead">
-                              <use href="#bincupcoming-E0A4-g1gyl9hc" transform="translate(8024, 270) scale(0.72, 0.72)" />
+                              <use href="#bincupcoming-E0A4-z1imyfaj" transform="translate(4965, 900) scale(0.72, 0.72)" />
                            </g>
-                           <g id="bincupcoming-vkqwgup" class="stem">
-                              <path d="M8033 298 L8033 927" stroke-width="18" />
+                           <g id="bincupcoming-erxm77w" class="stem">
+                              <path d="M4974 928 L4974 1647" stroke-width="18" />
                            </g>
+                           <g id="bincupcoming-ksf4e8y" class="accid" />
                         </g>
-                     </g>
-                     <g id="bincupcoming-h143nu68" class="beam">
-                        <polygon points="8474,1395 8808,1350 8808,1260 8474,1305" />
-                        <polygon points="8474,1260 8808,1215 8808,1125 8474,1170" />
-                        <g id="bincupcoming-f1cat9d8" class="note">
+                        <g id="bincupcoming-note-L18F1" class="note">
                            <g class="notehead">
-                              <use href="#bincupcoming-E0A4-g1gyl9hc" transform="translate(8474, 720) scale(0.72, 0.72)" />
+                              <use href="#bincupcoming-E0A4-z1imyfaj" transform="translate(5281, 1080) scale(0.72, 0.72)" />
                            </g>
-                           <g id="bincupcoming-w1wwnd3c" class="stem">
-                              <path d="M8483 748 L8483 1377" stroke-width="18" />
+                           <g id="bincupcoming-f1k6tjyi" class="stem">
+                              <path d="M5290 1108 L5290 1647" stroke-width="18" />
                            </g>
-                        </g>
-                        <g id="bincupcoming-g1mx5h6h" class="note">
-                           <g class="notehead">
-                              <use href="#bincupcoming-E0A4-g1gyl9hc" transform="translate(8790, 630) scale(0.72, 0.72)" />
-                           </g>
-                           <g id="bincupcoming-x1i62yxn" class="stem">
-                              <path d="M8799 658 L8799 1332" stroke-width="18" />
-                           </g>
-                        </g>
-                     </g>
-                     <g id="bincupcoming-i1mu4sb" class="note">
-                        <g class="notehead">
-                           <use href="#bincupcoming-E0A4-g1gyl9hc" transform="translate(9106, 540) scale(0.72, 0.72)" />
-                        </g>
-                        <g id="bincupcoming-ytck2en" class="stem">
-                           <path d="M9115 568 L9115 1170" stroke-width="18" />
-                        </g>
-                        <g id="bincupcoming-arrkbvv" class="accid" />
-                     </g>
-                     <g id="bincupcoming-m1pti10w" class="beam">
-                        <polygon points="9796,1350 10130,1395 10130,1305 9796,1260" />
-                        <polygon points="9796,1215 10130,1260 10130,1170 9796,1125" />
-                        <g id="bincupcoming-k1e4gdqf" class="note">
-                           <g class="notehead">
-                              <use href="#bincupcoming-E0A4-g1gyl9hc" transform="translate(9796, 630) scale(0.72, 0.72)" />
-                           </g>
-                           <g id="bincupcoming-z1djsdxo" class="stem">
-                              <path d="M9805 658 L9805 1332" stroke-width="18" />
-                           </g>
-                        </g>
-                        <g id="bincupcoming-l1i9abxi" class="note">
-                           <g class="notehead">
-                              <use href="#bincupcoming-E0A4-g1gyl9hc" transform="translate(10112, 720) scale(0.72, 0.72)" />
-                           </g>
-                           <g id="bincupcoming-a1wvk0hn" class="stem">
-                              <path d="M10121 748 L10121 1377" stroke-width="18" />
-                           </g>
+                           <g id="bincupcoming-m1rbgh5u" class="accid" />
                         </g>
                      </g>
                   </g>
                </g>
-               <g id="bincupcoming-lv455d9" class="barLine">
-                  <path d="M10442 540 L10442 1260" stroke-width="27" />
+               <g id="bincupcoming-xnxyxcg" class="barLine">
+                  <path d="M5611 540 L5611 1260" stroke-width="27" />
                </g>
             </g>
-            <g id="bincupcoming-d11f5ggs" class="measure">
-               <g id="bincupcoming-m1w4346" class="staff">
-                  <path d="M10455 540 L13450 540" stroke-width="13" />
-                  <path d="M10455 720 L13450 720" stroke-width="13" />
-                  <path d="M10455 900 L13450 900" stroke-width="13" />
-                  <path d="M10455 1080 L13450 1080" stroke-width="13" />
-                  <path d="M10455 1260 L13450 1260" stroke-width="13" />
-                  <g id="bincupcoming-x1v9ty2x" class="layer">
-                     <g id="bincupcoming-yxn8z07" class="note">
-                        <g class="notehead">
-                           <use href="#bincupcoming-E0A4-g1gyl9hc" transform="translate(10635, 810) scale(0.72, 0.72)" />
-                        </g>
-                        <g id="bincupcoming-bb9ngv1" class="stem">
-                           <path d="M10644 838 L10644 1440" stroke-width="18" />
-                           <g id="bincupcoming-cq7t7le" class="flag">
-                              <use href="#bincupcoming-E241-g1gyl9hc" transform="translate(10635, 1440) scale(0.72, 0.72)" />
+            <g id="bincupcoming-measure-L19" class="measure">
+               <g id="bincupcoming-staff-L19F1N1" class="staff">
+                  <path d="M5624 540 L7727 540" stroke-width="13" />
+                  <path d="M5624 720 L7727 720" stroke-width="13" />
+                  <path d="M5624 900 L7727 900" stroke-width="13" />
+                  <path d="M5624 1080 L7727 1080" stroke-width="13" />
+                  <path d="M5624 1260 L7727 1260" stroke-width="13" />
+                  <g class="ledgerLines below">
+                     <path d="M6704 1440 L7026 1440" stroke-width="22" />
+                     <path d="M7336 1440 L7658 1440" stroke-width="22" />
+                  </g>
+                  <g id="bincupcoming-layer-L19F1N1" class="layer">
+                     <g id="bincupcoming-beam-L20F1-L25F1" class="beam">
+                        <polygon points="6012,495 7610,495 7610,585 6012,585" />
+                        <polygon points="6012,630 6337,630 6337,720 6012,720" />
+                        <polygon points="6337,630 6653,630 6653,720 6337,720" />
+                        <polygon points="6653,630 6969,630 6969,720 6653,720" />
+                        <polygon points="6969,630 7285,630 7285,720 6969,720" />
+                        <polygon points="7285,630 7610,630 7610,720 7285,720" />
+                        <g id="bincupcoming-note-L20F1" class="note">
+                           <g class="notehead">
+                              <use href="#bincupcoming-E0A4-z1imyfaj" transform="translate(5804, 1350) scale(0.72, 0.72)" />
                            </g>
+                           <g id="bincupcoming-g1dbcghq" class="stem">
+                              <path d="M6021 1322 L6021 513" stroke-width="18" />
+                           </g>
+                           <g id="bincupcoming-a1ovshs0" class="accid" />
                         </g>
-                        <g id="bincupcoming-q6unl7" class="accid" />
-                     </g>
-                     <g id="bincupcoming-anwby5q" class="rest">
-                        <use href="#bincupcoming-E4E6-g1gyl9hc" transform="translate(11085, 900) scale(0.72, 0.72)" />
-                     </g>
-                     <g id="bincupcoming-b1ye1n0o" class="rest">
-                        <use href="#bincupcoming-E4E5-g1gyl9hc" transform="translate(11535, 900) scale(0.72, 0.72)" />
-                     </g>
-                     <g id="bincupcoming-c1ddnqfc" class="rest">
-                        <use href="#bincupcoming-E4E4-g1gyl9hc" transform="translate(12225, 900) scale(0.72, 0.72)" />
-                        <g class="ledgerLines" />
+                        <g id="bincupcoming-note-L21F1" class="note">
+                           <g class="notehead">
+                              <use href="#bincupcoming-E0A4-z1imyfaj" transform="translate(6120, 1080) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bincupcoming-hlurpal" class="stem">
+                              <path d="M6337 1052 L6337 513" stroke-width="18" />
+                           </g>
+                           <g id="bincupcoming-ccs67k2" class="accid" />
+                        </g>
+                        <g id="bincupcoming-note-L22F1" class="note">
+                           <g class="notehead">
+                              <use href="#bincupcoming-E0A4-z1imyfaj" transform="translate(6436, 1350) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bincupcoming-ipsn9w6" class="stem">
+                              <path d="M6653 1322 L6653 513" stroke-width="18" />
+                           </g>
+                           <g id="bincupcoming-e1kgzxv8" class="accid" />
+                        </g>
+                        <g id="bincupcoming-note-L23F1" class="note">
+                           <g class="notehead">
+                              <use href="#bincupcoming-E0A4-z1imyfaj" transform="translate(6752, 1530) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bincupcoming-jiiqs21" class="stem">
+                              <path d="M6969 1502 L6969 513" stroke-width="18" />
+                           </g>
+                           <g id="bincupcoming-g155hx5v" class="accid" />
+                        </g>
+                        <g id="bincupcoming-note-L24F1" class="note">
+                           <g class="notehead">
+                              <use href="#bincupcoming-E0A4-z1imyfaj" transform="translate(7068, 1350) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bincupcoming-kwkqqxd" class="stem">
+                              <path d="M7285 1322 L7285 513" stroke-width="18" />
+                           </g>
+                           <g id="bincupcoming-ieyco8j" class="accid" />
+                        </g>
+                        <g id="bincupcoming-note-L25F1" class="note">
+                           <g class="notehead">
+                              <use href="#bincupcoming-E0A4-z1imyfaj" transform="translate(7384, 1530) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bincupcoming-l1hakzk1" class="stem">
+                              <path d="M7601 1502 L7601 513" stroke-width="18" />
+                           </g>
+                           <g id="bincupcoming-k140fe0o" class="accid" />
+                        </g>
                      </g>
                   </g>
                </g>
-               <g id="bincupcoming-m1uttjmm" class="barLine">
-                  <path d="M13275 540 L13275 1260" stroke-width="27" />
-                  <path d="M13405 540 L13405 1260" stroke-width="90" />
+               <g id="bincupcoming-v1dp9yip" class="barLine">
+                  <path d="M7714 540 L7714 1260" stroke-width="27" />
                </g>
             </g>
-            <g id="bincupcoming-abcLine08" class="sb placeholder">
-               <ellipse cx="13450" cy="0" rx="90" ry="90" />
+            <g id="bincupcoming-measure-L26" class="measure">
+               <g id="bincupcoming-staff-L26F1N1" class="staff">
+                  <path d="M7727 540 L9992 540" stroke-width="13" />
+                  <path d="M7727 720 L9992 720" stroke-width="13" />
+                  <path d="M7727 900 L9992 900" stroke-width="13" />
+                  <path d="M7727 1080 L9992 1080" stroke-width="13" />
+                  <path d="M7727 1260 L9992 1260" stroke-width="13" />
+                  <g class="ledgerLines below">
+                     <path d="M7877 1440 L8163 1440" stroke-width="22" />
+                     <path d="M8193 1440 L8479 1440" stroke-width="22" />
+                     <path d="M7877 1620 L8163 1620" stroke-width="22" />
+                  </g>
+                  <g id="bincupcoming-layer-L26F1N1" class="layer">
+                     <g id="bincupcoming-beam-L27F1-L32F1" class="beam">
+                        <polygon points="8115,450 9713,90 9713,180 8115,540" />
+                        <polygon points="8115,585 8440,513 8440,603 8115,675" />
+                        <polygon points="8440,513 8756,441 8756,531 8440,603" />
+                        <polygon points="8756,441 9072,369 9072,459 8756,531" />
+                        <polygon points="9072,369 9388,297 9388,387 9072,459" />
+                        <polygon points="9388,297 9713,225 9713,315 9388,387" />
+                        <g id="bincupcoming-note-L27F1" class="note">
+                           <g class="notehead">
+                              <use href="#bincupcoming-E0A4-z1imyfaj" transform="translate(7907, 1710) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bincupcoming-muo0sz7" class="stem">
+                              <path d="M8124 1682 L8124 468" stroke-width="18" />
+                           </g>
+                           <g id="bincupcoming-yt4cvq" class="accid" />
+                        </g>
+                        <g id="bincupcoming-note-L28F1" class="note">
+                           <g class="notehead">
+                              <use href="#bincupcoming-E0A4-z1imyfaj" transform="translate(8223, 1530) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bincupcoming-ndrjr7v" class="stem">
+                              <path d="M8440 1502 L8440 396" stroke-width="18" />
+                           </g>
+                           <g id="bincupcoming-a1g9ejhg" class="accid" />
+                        </g>
+                        <g id="bincupcoming-note-L29F1" class="note">
+                           <g class="notehead">
+                              <use href="#bincupcoming-E0A4-z1imyfaj" transform="translate(8539, 1350) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bincupcoming-o1mrthp5" class="stem">
+                              <path d="M8756 1322 L8756 324" stroke-width="18" />
+                           </g>
+                           <g id="bincupcoming-c1ycg7sl" class="accid" />
+                        </g>
+                        <g id="bincupcoming-note-L30F1" class="note">
+                           <g class="notehead">
+                              <use href="#bincupcoming-E0A4-z1imyfaj" transform="translate(8855, 1080) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bincupcoming-pddnz1w" class="stem">
+                              <path d="M9072 1052 L9072 252" stroke-width="18" />
+                           </g>
+                           <g id="bincupcoming-e10i1uu8" class="accid" />
+                        </g>
+                        <g id="bincupcoming-note-L31F1" class="note">
+                           <g class="notehead">
+                              <use href="#bincupcoming-E0A4-z1imyfaj" transform="translate(9171, 900) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bincupcoming-q1yw6tbu" class="stem">
+                              <path d="M9388 872 L9388 180" stroke-width="18" />
+                           </g>
+                           <g id="bincupcoming-gk0ztof" class="accid" />
+                        </g>
+                        <g id="bincupcoming-note-L32F1" class="note">
+                           <g class="notehead">
+                              <use href="#bincupcoming-E0A4-z1imyfaj" transform="translate(9487, 720) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bincupcoming-ry7rat9" class="stem">
+                              <path d="M9704 692 L9704 108" stroke-width="18" />
+                           </g>
+                           <g id="bincupcoming-i13r5a81" class="accid" />
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="bincupcoming-tgyqotx" class="barLine">
+                  <path d="M9817 540 L9817 1260" stroke-width="27" />
+                  <path d="M9947 540 L9947 1260" stroke-width="90" />
+               </g>
             </g>
-            <g id="bincupcoming-c1eb4f13" class="systemMilestoneEnd s14nv91s" />
+            <g id="bincupcoming-q1osjfmx" class="systemMilestoneEnd section-L1F1" />
          </g>
-         <g id="bincupcoming-dewmjif" class="pageMilestoneEnd fy1vfl7" />
-         <g id="bincupcoming-ehlsf5e" class="pageMilestoneEnd b1gz27q" />
+         <g id="bincupcoming-r17lt5pr" class="pageMilestoneEnd j9cd4wn" />
+         <g id="bincupcoming-s17h9lis" class="pageMilestoneEnd ix8os7q" />
       </g>
    </svg>
 </svg>

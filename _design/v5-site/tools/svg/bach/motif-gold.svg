@@ -1,281 +1,710 @@
-<svg class="notation" style="width:calc(22px * 14.4722);max-width:100%;height:auto;display:inline-block;vertical-align:middle" viewBox="0 0 417 80" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" overflow="visible" id="bmotifgold">
+<svg class="notation" style="width:calc(22px * 24.0556);max-width:100%;height:auto;display:inline-block;vertical-align:middle" viewBox="0 0 693 122" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" overflow="visible" id="bmotifgold">
    <defs>
-      <g id="bmotifgold-E050-w1cpalv4">
+      <g id="bmotifgold-E050-v6ubxvy">
          <path transform="scale(1,-1)" d="M441 -245c-23 -4 -48 -6 -76 -6c-59 0 -102 7 -130 20c-88 42 -150 93 -187 154c-26 44 -43 103 -48 176c0 6 -1 13 -1 19c0 54 15 111 45 170c29 57 65 106 110 148s96 85 153 127c-3 16 -8 46 -13 92c-4 43 -5 73 -5 89c0 117 16 172 69 257c34 54 64 82 89 82 c21 0 43 -30 69 -92s39 -115 41 -159v-15c0 -109 -21 -162 -67 -241c-13 -20 -63 -90 -98 -118c-13 -9 -25 -19 -37 -29l31 -181c8 1 18 2 28 2c58 0 102 -12 133 -35c59 -43 92 -104 98 -184c1 -7 1 -15 1 -22c0 -123 -87 -209 -181 -248c8 -57 17 -110 25 -162 c5 -31 6 -58 6 -80c0 -30 -5 -53 -14 -70c-35 -64 -88 -99 -158 -103c-5 0 -11 -1 -16 -1c-37 0 -72 10 -108 27c-50 24 -77 59 -80 105v11c0 29 7 55 20 76c18 28 45 42 79 44h6c49 0 93 -42 97 -87v-9c0 -51 -34 -86 -105 -106c17 -24 51 -36 102 -36c62 0 116 43 140 85 c9 16 13 41 13 74c0 20 -1 42 -5 67c-8 53 -18 106 -26 159zM461 939c-95 0 -135 -175 -135 -286c0 -24 2 -48 5 -71c50 39 92 82 127 128c40 53 60 100 60 140v8c-4 53 -22 81 -55 81h-2zM406 119l54 -326c73 25 110 78 110 161c0 7 0 15 -1 23c-7 95 -57 142 -151 142h-12 zM382 117c-72 -2 -128 -47 -128 -120v-7c2 -46 43 -99 75 -115c-3 -2 -7 -5 -10 -10c-70 33 -116 88 -123 172v11c0 68 44 126 88 159c23 17 49 29 78 36l-29 170c-21 -13 -52 -37 -92 -73c-50 -44 -86 -84 -109 -119c-45 -69 -67 -130 -67 -182v-13c5 -68 35 -127 93 -176 s125 -73 203 -73c25 0 50 3 75 9c-19 111 -36 221 -54 331z" />
       </g>
-      <g id="bmotifgold-E260-w1cpalv4">
+      <g id="bmotifgold-E260-v6ubxvy">
          <path transform="scale(1,-1)" d="M20 110c32 16 54 27 93 27c26 0 35 -3 54 -13c13 -7 24 -20 27 -38l4 -25c0 -28 -16 -57 -45 -89c-23 -25 -39 -44 -65 -68l-88 -79v644h20v-359zM90 106c-32 0 -48 -10 -70 -29v-194c31 31 54 59 71 84c21 32 32 59 32 84c0 9 1 16 1 20c0 14 -3 21 -11 30l-8 3z" />
       </g>
-      <g id="bmotifgold-E08A-w1cpalv4">
+      <g id="bmotifgold-E08A-v6ubxvy">
          <path transform="scale(1,-1)" d="M340 179c-9 24 -56 41 -89 41c-46 0 -81 -28 -100 -58c-17 -28 -25 -78 -25 -150c0 -65 2 -111 8 -135c8 -31 18 -49 40 -67c20 -17 43 -25 70 -25c54 0 92 36 115 75c14 25 23 54 28 88h27c0 -63 -24 -105 -58 -141c-35 -38 -82 -56 -140 -56c-45 0 -83 13 -115 39 c-57 45 -101 130 -101 226c0 59 33 127 68 163c36 37 97 72 160 72c36 0 93 -21 121 -40c11 -8 23 -17 33 -30c19 -23 27 -48 27 -76c0 -51 -35 -88 -86 -88c-43 0 -76 27 -76 68c0 26 7 35 21 51c15 17 32 27 58 32c7 2 14 7 14 11z" />
       </g>
-      <g id="bmotifgold-E4E6-w1cpalv4">
-         <path transform="scale(1,-1)" d="M0 123c7 34 33 56 69 60c29 -3 43 -9 53 -29c4 -8 7 -15 10 -22c0 -21 -1 -25 -11 -35c-5 -8 -18 -14 -40 -20l12 -3l15 -1c44 0 97 26 122 56c10 11 18 26 24 42c7 1 15 2 22 3l-140 -424h-36l111 330c-10 -6 -27 -12 -53 -16l-52 -8h-10l-20 1c-1 0 -8 3 -21 6 c-37 9 -55 28 -55 60z" />
-      </g>
-      <g id="bmotifgold-E0A4-w1cpalv4">
+      <g id="bmotifgold-E0A4-v6ubxvy">
          <path transform="scale(1,-1)" d="M0 -39c0 68 73 172 200 172c66 0 114 -37 114 -95c0 -84 -106 -171 -218 -171c-64 0 -96 30 -96 94z" />
       </g>
-      <g id="bmotifgold-E261-w1cpalv4">
-         <path transform="scale(1,-1)" d="M0 -188v539h18v-191l139 22v-533h-17v186zM18 -100l122 17v176l-122 -19v-174z" />
+      <g id="bmotifgold-E262-v6ubxvy">
+         <path transform="scale(1,-1)" d="M136 186v169h17v-164l44 14v-91l-44 -14v-165l44 12v-91l-44 -13v-155h-17v150l-76 -22v-155h-17v149l-43 -13v90l43 14v167l-43 -14v92l43 13v169h17v-163zM60 73v-167l76 22v168z" />
+      </g>
+      <g id="bmotifgold-E240-v6ubxvy">
+         <path transform="scale(1,-1)" d="M179 -646c15 29 29 55 46 102c18 49 30 108 30 138c0 105 -80 173 -168 200c-18 5 -47 9 -87 16v190h22c8 0 33 -61 71 -95c4 -3 -2 3 61 -56c62 -58 122 -137 122 -241c0 -38 -13 -106 -35 -163c-20 -51 -43 -99 -66 -132c-6 -5 -10 -7 -13 -7s-5 2 -5 5l4 10 c1 3 14 25 18 33z" />
+      </g>
+      <g id="bmotifgold-E4E8-v6ubxvy">
+         <path transform="scale(1,-1)" d="M69 -54c44 -9 49 -10 63 -50c0 -14 -1 -24 -4 -29c-7 -11 -23 -20 -47 -26c6 -3 15 -4 25 -4c18 0 39 7 61 22c18 12 30 26 30 26l61 187c-22 -12 -48 -21 -81 -21c-18 0 -34 3 -46 9c-36 9 -54 29 -54 61c8 34 31 58 68 58c34 0 63 -24 63 -57c0 -11 -4 -21 -10 -30 c-4 -5 -16 -12 -39 -18c8 -3 16 -5 24 -5c35 0 71 25 88 45l66 198c-12 -11 -33 -12 -55 -17c-18 -4 -29 -8 -35 -8h-15l-28 2c-10 1 -17 3 -23 6c-37 7 -56 26 -56 59c9 33 33 59 72 59c33 0 53 -21 61 -49c0 -37 -17 -47 -51 -55c5 -4 13 -6 24 -6c14 0 29 3 45 8 c47 15 89 43 101 92l18 2l4 -1l-288 -889h-37l106 318c-17 -10 -43 -15 -72 -15c-22 0 -40 3 -52 9c-35 8 -55 23 -55 61c8 35 31 54 68 58z" />
+      </g>
+      <g id="bmotifgold-E241-v6ubxvy">
+         <path transform="scale(1,-1)" d="M179 646c-4 8 -17 30 -18 33l-4 10c0 3 2 5 5 5s7 -2 13 -7c23 -33 46 -81 66 -132c22 -57 35 -125 35 -163c0 -104 -60 -183 -122 -241c-63 -59 -57 -53 -61 -56c-38 -34 -63 -95 -71 -95h-22v190c40 7 69 11 87 16c88 27 168 95 168 200c0 30 -12 89 -30 138 c-17 47 -31 73 -46 102z" />
+      </g>
+      <g id="bmotifgold-E4E6-v6ubxvy">
+         <path transform="scale(1,-1)" d="M0 123c7 34 33 56 69 60c29 -3 43 -9 53 -29c4 -8 7 -15 10 -22c0 -21 -1 -25 -11 -35c-5 -8 -18 -14 -40 -20l12 -3l15 -1c44 0 97 26 122 56c10 11 18 26 24 42c7 1 15 2 22 3l-140 -424h-36l111 330c-10 -6 -27 -12 -53 -16l-52 -8h-10l-20 1c-1 0 -8 3 -21 6 c-37 9 -55 28 -55 60z" />
+      </g>
+      <g id="bmotifgold-E566-v6ubxvy">
+         <path transform="scale(1,-1)" d="M162 167l-36 -115l-1 -10c0 -10 5 -16 16 -19c32 18 48 43 48 75c0 20 -9 43 -27 69zM432 225c0 -21 -11 -36 -31 -37c-15 0 -20 10 -23 25l3 14l2 11l1 9l-4 4c-1 -1 -2 -1 -3 -1c-23 -13 -36 -24 -47 -48l-12 -27c-18 -50 -31 -105 -47 -157h-60l58 214c0 7 -3 5 -5 9 c-7 0 -25 -8 -51 -28l-37 -28c20 -34 31 -67 31 -97c0 -12 -1 -21 -4 -28l-6 -15c-1 -3 -5 -10 -12 -19c-14 -18 -30 -26 -49 -26c-30 0 -67 18 -67 52c1 1 1 6 3 15l20 84c-9 -5 -21 -8 -36 -8c-21 0 -29 7 -40 19c-10 12 -16 27 -16 47c0 23 6 33 17 45s25 18 46 18 c19 0 39 -8 60 -25l34 117h63l-46 -158l38 31l32 20c21 10 35 13 62 15c16 0 24 -7 24 -21l-1 -10l-6 -24c21 37 44 55 70 55c23 0 39 -23 39 -47zM18 208c0 -27 17 -47 45 -47l3 -2l13 4l23 9l14 55c-17 15 -35 22 -55 22c-26 0 -43 -17 -43 -41z" />
       </g>
    </defs>
    <style type="text/css">#bmotifgold g.ending, #bmotifgold g.fing, #bmotifgold g.reh, #bmotifgold g.tempo {font-weight:bold;}#bmotifgold g.dir, #bmotifgold g.dynam, #bmotifgold g.mNum {font-style:italic;}#bmotifgold g.label {font-weight:normal;}#bmotifgold ellipse, #bmotifgold path, #bmotifgold polygon, #bmotifgold polyline, #bmotifgold rect {stroke:currentColor}#bmotifgold g.cursor {fill:dodgerblue; color:dodgerblue;}#bmotifgold g.cursor.chord {fill:limegreen; color:limegreen;}#bmotifgold g.placeholder {visibility:hidden}#bmotifgold g.tempo{font-weight:normal} #bmotifgold g.mNum{font-style:normal} #bmotifgold g.fing{font-weight:bold} #bmotifgold g.reh{font-weight:bold}</style>
-   <svg class="definition-scale" color="#C9A46A" font-family="inherit" viewBox="0 0 10420 2000">
+   <svg class="definition-scale" color="#C9A46A" font-family="inherit" viewBox="0 0 17320 3030">
       <g class="page-margin" transform="translate(0, 100)">
-         <g id="bmotifgold-j1858u5w" class="mdiv pageMilestone" />
-         <g id="bmotifgold-n1rjlkt0" class="score pageMilestone" />
-         <g id="bmotifgold-z9ltwoa" class="system">
-            <g id="bmotifgold-a1e7rvd4" class="section placeholder systemMilestone">
-               <ellipse cx="0" cy="-270" rx="90" ry="90" />
-            </g>
-            <g id="bmotifgold-abcLine07" class="pb placeholder">
+         <g id="bmotifgold-q11evkg2" class="mdiv pageMilestone" />
+         <g id="bmotifgold-r183thxl" class="score pageMilestone" />
+         <g id="bmotifgold-s1k21zpe" class="system">
+            <g id="bmotifgold-section-L1F1" class="section placeholder systemMilestone">
                <ellipse cx="0" cy="0" rx="90" ry="90" />
             </g>
-            <g id="bmotifgold-u1gwzbkr" class="measure">
-               <g id="bmotifgold-deyxsyc" class="staff">
-                  <path d="M0 540 L6120 540" stroke-width="13" />
-                  <path d="M0 720 L6120 720" stroke-width="13" />
-                  <path d="M0 900 L6120 900" stroke-width="13" />
-                  <path d="M0 1080 L6120 1080" stroke-width="13" />
-                  <path d="M0 1260 L6120 1260" stroke-width="13" />
-                  <g id="bmotifgold-y1pyh4fv" class="clef">
-                     <use href="#bmotifgold-E050-w1cpalv4" transform="translate(90, 1080) scale(0.72, 0.72)" />
+            <g id="bmotifgold-measure-L1" class="measure">
+               <g id="bmotifgold-staff-L1F1" class="staff">
+                  <path d="M0 1112 L9277 1112" stroke-width="13" />
+                  <path d="M0 1292 L9277 1292" stroke-width="13" />
+                  <path d="M0 1472 L9277 1472" stroke-width="13" />
+                  <path d="M0 1652 L9277 1652" stroke-width="13" />
+                  <path d="M0 1832 L9277 1832" stroke-width="13" />
+                  <g id="bmotifgold-olujb8b" class="clef">
+                     <use href="#bmotifgold-E050-v6ubxvy" transform="translate(90, 1652) scale(0.72, 0.72)" />
                   </g>
-                  <g id="bmotifgold-zpafq6k" class="keySig">
-                     <g id="bmotifgold-axughh9" class="keyAccid">
-                        <use href="#bmotifgold-E260-w1cpalv4" transform="translate(735, 900) scale(0.72, 0.72)" />
-                     </g>
-                     <g id="bmotifgold-bwh7fns" class="keyAccid">
-                        <use href="#bmotifgold-E260-w1cpalv4" transform="translate(915, 630) scale(0.72, 0.72)" />
-                     </g>
-                     <g id="bmotifgold-c10sdm1g" class="keyAccid">
-                        <use href="#bmotifgold-E260-w1cpalv4" transform="translate(1095, 990) scale(0.72, 0.72)" />
+                  <g id="bmotifgold-p1hbhx73" class="keySig">
+                     <g id="bmotifgold-qh4pn0w" class="keyAccid">
+                        <use href="#bmotifgold-E260-v6ubxvy" transform="translate(735, 1472) scale(0.72, 0.72)" />
                      </g>
                   </g>
-                  <g id="bmotifgold-dprjn35" class="meterSig">
-                     <use href="#bmotifgold-E08A-w1cpalv4" transform="translate(1417, 900) scale(0.72, 0.72)" />
+                  <g id="bmotifgold-r35n2yn" class="meterSig">
+                     <use href="#bmotifgold-E08A-v6ubxvy" transform="translate(1057, 1472) scale(0.72, 0.72)" />
                   </g>
-                  <g id="bmotifgold-cqvj7be" class="layer">
-                     <g id="bmotifgold-d19ia025" class="rest">
-                        <use href="#bmotifgold-E4E6-w1cpalv4" transform="translate(1985, 900) scale(0.72, 0.72)" />
-                     </g>
-                     <g id="bmotifgold-hw4euog" class="beam">
-                        <polygon points="2435,1530 2927,1575 2927,1485 2435,1440" />
-                        <polygon points="2435,1395 2927,1440 2927,1350 2435,1305" />
-                        <g id="bmotifgold-e14r8kmn" class="note">
-                           <g class="notehead">
-                              <use href="#bmotifgold-E0A4-w1cpalv4" transform="translate(2435, 810) scale(0.72, 0.72)" />
-                           </g>
-                           <g id="bmotifgold-i14cdl7d" class="stem">
-                              <path d="M2444 838 L2444 1512" stroke-width="18" />
-                           </g>
-                        </g>
-                        <g id="bmotifgold-f1xff1xp" class="note">
-                           <g class="notehead">
-                              <use href="#bmotifgold-E0A4-w1cpalv4" transform="translate(2909, 900) scale(0.72, 0.72)" />
-                           </g>
-                           <g id="bmotifgold-jjz4rsv" class="stem">
-                              <path d="M2918 928 L2918 1557" stroke-width="18" />
-                           </g>
-                           <g id="bmotifgold-g1wdep54" class="accid">
-                              <use href="#bmotifgold-E261-w1cpalv4" transform="translate(2751, 900) scale(0.72, 0.72)" />
-                           </g>
-                        </g>
-                     </g>
-                     <g id="bmotifgold-k14y8cyj" class="beam">
-                        <polygon points="3433,225 3901,270 3901,360 3433,315" />
-                        <g id="bmotifgold-i17uo1mh" class="note">
-                           <g class="notehead">
-                              <use href="#bmotifgold-E0A4-w1cpalv4" transform="translate(3225, 810) scale(0.72, 0.72)" />
-                           </g>
-                           <g id="bmotifgold-k9o1jah" class="stem">
-                              <path d="M3442 782 L3442 243" stroke-width="18" />
-                           </g>
-                        </g>
-                        <g id="bmotifgold-j8ahgyz" class="note">
-                           <g class="notehead">
-                              <use href="#bmotifgold-E0A4-w1cpalv4" transform="translate(3675, 1080) scale(0.72, 0.72)" />
-                           </g>
-                           <g id="bmotifgold-l1oay4ve" class="stem">
-                              <path d="M3892 1052 L3892 288" stroke-width="18" />
-                           </g>
-                        </g>
-                     </g>
-                     <g id="bmotifgold-qif7ebd" class="beam">
-                        <polygon points="4125,1530 4909,1440 4909,1350 4125,1440" />
-                        <polygon points="4584,1343 4909,1305 4909,1215 4584,1253" />
-                        <g id="bmotifgold-l1xfe710" class="note">
-                           <g class="notehead">
-                              <use href="#bmotifgold-E0A4-w1cpalv4" transform="translate(4125, 990) scale(0.72, 0.72)" />
-                           </g>
-                           <g id="bmotifgold-m1rdhxnh" class="stem">
-                              <path d="M4134 1018 L4134 1512" stroke-width="18" />
-                           </g>
-                           <g id="bmotifgold-mw7w9av" class="accid" />
-                        </g>
-                        <g id="bmotifgold-n1t0h0jl" class="note">
-                           <g class="notehead">
-                              <use href="#bmotifgold-E0A4-w1cpalv4" transform="translate(4575, 810) scale(0.72, 0.72)" />
-                           </g>
-                           <g id="bmotifgold-n15gnuzx" class="stem">
-                              <path d="M4584 838 L4584 1460" stroke-width="18" />
-                           </g>
-                        </g>
-                        <g id="bmotifgold-o3uyzwg" class="note">
-                           <g class="notehead">
-                              <use href="#bmotifgold-E0A4-w1cpalv4" transform="translate(4891, 900) scale(0.72, 0.72)" />
-                           </g>
-                           <g id="bmotifgold-otln10v" class="stem">
-                              <path d="M4900 928 L4900 1422" stroke-width="18" />
-                           </g>
-                           <g id="bmotifgold-p16uu1im" class="accid" />
-                        </g>
-                     </g>
-                     <g id="bmotifgold-t1lan6vu" class="beam">
-                        <polygon points="5207,1485 5675,1440 5675,1350 5207,1395" />
-                        <g id="bmotifgold-rgg49lv" class="note">
-                           <g class="notehead">
-                              <use href="#bmotifgold-E0A4-w1cpalv4" transform="translate(5207, 810) scale(0.72, 0.72)" />
-                           </g>
-                           <g id="bmotifgold-p1x2q4ef" class="stem">
-                              <path d="M5216 838 L5216 1467" stroke-width="18" />
-                           </g>
-                        </g>
-                        <g id="bmotifgold-s16jta9d" class="note">
-                           <g class="notehead">
-                              <use href="#bmotifgold-E0A4-w1cpalv4" transform="translate(5657, 720) scale(0.72, 0.72)" />
-                           </g>
-                           <g id="bmotifgold-qcx5wt1" class="stem">
-                              <path d="M5666 748 L5666 1422" stroke-width="18" />
-                           </g>
-                        </g>
-                     </g>
+                  <g class="ledgerLines below">
+                     <path d="M1631 2012 L1953 2012" stroke-width="22" />
+                     <path d="M5406 2012 L5728 2012" stroke-width="22" />
+                     <path d="M1631 2192 L1953 2192" stroke-width="22" />
+                     <path d="M5406 2192 L5728 2192" stroke-width="22" />
                   </g>
-               </g>
-               <g id="bmotifgold-z16d1i9j" class="barLine">
-                  <path d="M6107 540 L6107 1260" stroke-width="27" />
-               </g>
-            </g>
-            <g id="bmotifgold-v1lj7tks" class="measure">
-               <g id="bmotifgold-e1lkamqp" class="staff">
-                  <path d="M6120 540 L10421 540" stroke-width="13" />
-                  <path d="M6120 720 L10421 720" stroke-width="13" />
-                  <path d="M6120 900 L10421 900" stroke-width="13" />
-                  <path d="M6120 1080 L10421 1080" stroke-width="13" />
-                  <path d="M6120 1260 L10421 1260" stroke-width="13" />
-                  <g id="bmotifgold-e1rterfr" class="layer">
-                     <g id="bmotifgold-j1twepih" class="beam">
-                        <polygon points="6508,225 7450,225 7450,315 6508,315" />
-                        <polygon points="6967,360 7450,360 7450,450 6967,450" />
-                        <g id="bmotifgold-fsh9aod" class="note">
-                           <g class="notehead">
-                              <use href="#bmotifgold-E0A4-w1cpalv4" transform="translate(6300, 1080) scale(0.72, 0.72)" />
-                           </g>
-                           <g id="bmotifgold-ravre9g" class="stem">
-                              <path d="M6517 1052 L6517 243" stroke-width="18" />
-                           </g>
-                        </g>
-                        <g id="bmotifgold-g1tl0y7c" class="note">
-                           <g class="notehead">
-                              <use href="#bmotifgold-E0A4-w1cpalv4" transform="translate(6750, 810) scale(0.72, 0.72)" />
-                           </g>
-                           <g id="bmotifgold-s1uphx79" class="stem">
-                              <path d="M6967 782 L6967 243" stroke-width="18" />
-                           </g>
-                        </g>
-                        <g id="bmotifgold-h1y5ltba" class="note">
-                           <g class="notehead">
-                              <use href="#bmotifgold-E0A4-w1cpalv4" transform="translate(7224, 900) scale(0.72, 0.72)" />
-                           </g>
-                           <g id="bmotifgold-tfx2aab" class="stem">
-                              <path d="M7441 872 L7441 243" stroke-width="18" />
-                           </g>
-                           <g id="bmotifgold-i1fi4a1i" class="accid">
-                              <use href="#bmotifgold-E261-w1cpalv4" transform="translate(7066, 900) scale(0.72, 0.72)" />
-                           </g>
-                        </g>
-                     </g>
-                     <g id="bmotifgold-m20bwrr" class="beam">
-                        <polygon points="7540,1485 8008,1440 8008,1350 7540,1395" />
-                        <g id="bmotifgold-kjki0q" class="note">
-                           <g class="notehead">
-                              <use href="#bmotifgold-E0A4-w1cpalv4" transform="translate(7540, 810) scale(0.72, 0.72)" />
-                           </g>
-                           <g id="bmotifgold-uyxhgah" class="stem">
-                              <path d="M7549 838 L7549 1467" stroke-width="18" />
-                           </g>
-                        </g>
-                        <g id="bmotifgold-lv95yx5" class="note">
-                           <g class="notehead">
-                              <use href="#bmotifgold-E0A4-w1cpalv4" transform="translate(7990, 720) scale(0.72, 0.72)" />
-                           </g>
-                           <g id="bmotifgold-v18lc95x" class="stem">
-                              <path d="M7999 748 L7999 1422" stroke-width="18" />
-                           </g>
-                        </g>
-                     </g>
-                     <g id="bmotifgold-pafmzog" class="beam">
-                        <polygon points="8648,450 8982,405 8982,495 8648,540" />
-                        <polygon points="8648,585 8982,540 8982,630 8648,675" />
-                        <g id="bmotifgold-ng79vh" class="note">
-                           <g class="notehead">
-                              <use href="#bmotifgold-E0A4-w1cpalv4" transform="translate(8440, 1170) scale(0.72, 0.72)" />
-                           </g>
-                           <g id="bmotifgold-w69305p" class="stem">
-                              <path d="M8657 1142 L8657 468" stroke-width="18" />
-                           </g>
-                        </g>
-                        <g id="bmotifgold-o1em9cuj" class="note">
-                           <g class="notehead">
-                              <use href="#bmotifgold-E0A4-w1cpalv4" transform="translate(8756, 1080) scale(0.72, 0.72)" />
-                           </g>
-                           <g id="bmotifgold-x1lrkb46" class="stem">
-                              <path d="M8973 1052 L8973 423" stroke-width="18" />
-                           </g>
-                        </g>
-                     </g>
-                     <g id="bmotifgold-q1rok99j" class="note">
+                  <g id="bmotifgold-layer-L1F1N1" class="layer">
+                     <g id="bmotifgold-note-L9F1" class="note placed">
                         <g class="notehead">
-                           <use href="#bmotifgold-E0A4-w1cpalv4" transform="translate(9072, 990) scale(0.72, 0.72)" />
+                           <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(1679, 1022) scale(0.72, 0.72)" />
                         </g>
-                        <g id="bmotifgold-ybccz5c" class="stem">
-                           <path d="M9289 962 L9289 360" stroke-width="18" />
+                        <g id="bmotifgold-z4xv7ey" class="stem">
+                           <path d="M1896 994 L1896 572" stroke-width="18" />
                         </g>
-                        <g id="bmotifgold-q5vncvd" class="accid" />
+                        <g id="bmotifgold-a1gw2nlu" class="accid" />
                      </g>
-                     <g id="bmotifgold-uagc6q0" class="beam">
-                        <polygon points="9970,405 10304,450 10304,540 9970,495" />
-                        <polygon points="9970,540 10304,585 10304,675 9970,630" />
-                        <g id="bmotifgold-sa01cvl" class="note">
+                     <g id="bmotifgold-beam-L10F1-L18F1" class="beam">
+                        <polygon points="2577,212 5310,572 5310,662 2577,302" />
+                        <polygon points="2577,362 2902,404 2902,494 2577,452" />
+                        <polygon points="2902,404 3405,471 3405,561 2902,494" />
+                        <polygon points="3405,471 3721,513 3721,603 3405,561" />
+                        <polygon points="3721,513 4037,555 4037,645 3721,603" />
+                        <polygon points="4037,555 4353,597 4353,687 4037,645" />
+                        <polygon points="4353,597 4669,639 4669,729 4353,687" />
+                        <polygon points="4669,639 4985,681 4985,771 4669,729" />
+                        <polygon points="4985,681 5310,722 5310,812 4985,771" />
+                        <polygon points="2577,512 2902,554 2902,644 2577,602" />
+                        <polygon points="2902,554 3405,621 3405,711 2902,644" />
+                        <polygon points="3405,621 3721,663 3721,753 3405,711" />
+                        <polygon points="3721,663 4037,705 4037,795 3721,753" />
+                        <polygon points="4037,705 4353,747 4353,837 4037,795" />
+                        <polygon points="4353,747 4669,789 4669,879 4353,837" />
+                        <polygon points="4669,789 4985,831 4985,921 4669,879" />
+                        <polygon points="4985,831 5310,872 5310,962 4985,921" />
+                        <polygon points="4985,981 5310,1022 5310,1112 4985,1071" />
+                        <g id="bmotifgold-note-L10F1" class="note placed">
                            <g class="notehead">
-                              <use href="#bmotifgold-E0A4-w1cpalv4" transform="translate(9762, 1080) scale(0.72, 0.72)" />
+                              <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(2369, 1022) scale(0.72, 0.72)" />
                            </g>
-                           <g id="bmotifgold-zg5wc9e" class="stem">
-                              <path d="M9979 1052 L9979 423" stroke-width="18" />
+                           <g id="bmotifgold-aqnqe8" class="stem">
+                              <path d="M2586 994 L2586 230" stroke-width="18" />
+                           </g>
+                           <g id="bmotifgold-d1ohalzh" class="accid" />
+                        </g>
+                        <g id="bmotifgold-note-L11F1" class="note placed">
+                           <g class="notehead">
+                              <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(2685, 1112) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bmotifgold-b1tutple" class="stem">
+                              <path d="M2902 1084 L2902 272" stroke-width="18" />
+                           </g>
+                           <g id="bmotifgold-fnt5h04" class="accid" />
+                        </g>
+                        <g id="bmotifgold-note-L12F1" class="note placed">
+                           <g class="notehead">
+                              <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(3188, 1202) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bmotifgold-ctw8cy2" class="stem">
+                              <path d="M3405 1174 L3405 339" stroke-width="18" />
+                           </g>
+                           <g id="bmotifgold-h7t2vqn" class="accid">
+                              <use href="#bmotifgold-E260-v6ubxvy" transform="translate(3001, 1202) scale(0.72, 0.72)" />
                            </g>
                         </g>
-                        <g id="bmotifgold-t1wuhehe" class="note">
+                        <g id="bmotifgold-note-L13F1" class="note placed">
                            <g class="notehead">
-                              <use href="#bmotifgold-E0A4-w1cpalv4" transform="translate(10078, 1170) scale(0.72, 0.72)" />
+                              <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(3504, 1292) scale(0.72, 0.72)" />
                            </g>
-                           <g id="bmotifgold-az6saf1" class="stem">
-                              <path d="M10295 1142 L10295 468" stroke-width="18" />
+                           <g id="bmotifgold-dtplgug" class="stem">
+                              <path d="M3721 1264 L3721 381" stroke-width="18" />
                            </g>
+                           <g id="bmotifgold-j1oqyhwv" class="accid" />
+                        </g>
+                        <g id="bmotifgold-note-L14F1" class="note placed">
+                           <g class="notehead">
+                              <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(3820, 1382) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bmotifgold-e16ujhvv" class="stem">
+                              <path d="M4037 1354 L4037 423" stroke-width="18" />
+                           </g>
+                           <g id="bmotifgold-l1dw964f" class="accid" />
+                        </g>
+                        <g id="bmotifgold-note-L15F1" class="note placed">
+                           <g class="notehead">
+                              <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(4136, 1472) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bmotifgold-ft41w5x" class="stem">
+                              <path d="M4353 1444 L4353 465" stroke-width="18" />
+                           </g>
+                           <g id="bmotifgold-n1aw4yfj" class="accid" />
+                        </g>
+                        <g id="bmotifgold-note-L16F1" class="note placed">
+                           <g class="notehead">
+                              <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(4452, 1562) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bmotifgold-g5wpuj6" class="stem">
+                              <path d="M4669 1534 L4669 507" stroke-width="18" />
+                           </g>
+                           <g id="bmotifgold-p1ty5945" class="accid" />
+                        </g>
+                        <g id="bmotifgold-note-L17F1" class="note placed">
+                           <g class="notehead">
+                              <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(4768, 1472) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bmotifgold-hed63rx" class="stem">
+                              <path d="M4985 1444 L4985 549" stroke-width="18" />
+                           </g>
+                           <g id="bmotifgold-rj60ruh" class="accid" />
+                        </g>
+                        <g id="bmotifgold-note-L18F1" class="note placed">
+                           <g class="notehead">
+                              <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(5084, 1652) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bmotifgold-ibpzdqq" class="stem">
+                              <path d="M5301 1624 L5301 590" stroke-width="18" />
+                           </g>
+                           <g id="bmotifgold-thgtu0m" class="accid" />
+                        </g>
+                     </g>
+                     <g id="bmotifgold-beam-L19F1-L20F1" class="beam">
+                        <polygon points="5662,977 6182,1022 6182,1112 5662,1067" />
+                        <g id="bmotifgold-note-L19F1" class="note placed">
+                           <g class="notehead">
+                              <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(5454, 1652) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bmotifgold-j154mu9h" class="stem">
+                              <path d="M5671 1624 L5671 995" stroke-width="18" />
+                           </g>
+                           <g id="bmotifgold-w1wtcui9" class="accid" />
+                        </g>
+                        <g id="bmotifgold-note-L20F1" class="note placed">
+                           <g class="notehead">
+                              <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(5956, 1742) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bmotifgold-kmd5puq" class="stem">
+                              <path d="M6173 1714 L6173 1040" stroke-width="18" />
+                           </g>
+                           <g id="bmotifgold-yf6gvv1" class="accid">
+                              <use href="#bmotifgold-E262-v6ubxvy" transform="translate(5770, 1742) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                     </g>
+                     <g id="bmotifgold-beam-L21F1-L29F1" class="beam">
+                        <polygon points="6614,482 9160,482 9160,572 6614,572" />
+                        <polygon points="6614,632 6939,632 6939,722 6614,722" />
+                        <polygon points="6939,632 7255,632 7255,722 6939,722" />
+                        <polygon points="7255,632 7571,632 7571,722 7255,722" />
+                        <polygon points="7571,632 7887,632 7887,722 7571,722" />
+                        <polygon points="7887,632 8203,632 8203,722 7887,722" />
+                        <polygon points="8203,632 8519,632 8519,722 8203,722" />
+                        <polygon points="8519,632 8835,632 8835,722 8519,722" />
+                        <polygon points="8835,632 9160,632 9160,722 8835,722" />
+                        <polygon points="6614,782 6939,782 6939,872 6614,872" />
+                        <polygon points="6939,782 7255,782 7255,872 6939,872" />
+                        <polygon points="7255,782 7571,782 7571,872 7255,872" />
+                        <polygon points="7571,782 7887,782 7887,872 7571,872" />
+                        <polygon points="7887,782 8203,782 8203,872 7887,872" />
+                        <polygon points="8203,782 8519,782 8519,872 8203,872" />
+                        <polygon points="8519,782 8835,782 8835,872 8519,872" />
+                        <polygon points="8835,782 9160,782 9160,872 8835,872" />
+                        <polygon points="8835,932 9160,932 9160,1022 8835,1022" />
+                        <g id="bmotifgold-note-L21F1" class="note placed">
+                           <g class="notehead">
+                              <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(6406, 1742) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bmotifgold-l1kt4epx" class="stem">
+                              <path d="M6623 1714 L6623 500" stroke-width="18" />
+                           </g>
+                           <g id="bmotifgold-bk6n5fq" class="accid" />
+                        </g>
+                        <g id="bmotifgold-note-L22F1" class="note placed">
+                           <g class="notehead">
+                              <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(6722, 1832) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bmotifgold-m17pelej" class="stem">
+                              <path d="M6939 1804 L6939 500" stroke-width="18" />
+                           </g>
+                           <g id="bmotifgold-d1m4onq9" class="accid" />
+                        </g>
+                        <g id="bmotifgold-note-L23F1" class="note placed">
+                           <g class="notehead">
+                              <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(7038, 1922) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bmotifgold-nlqa9z1" class="stem">
+                              <path d="M7255 1894 L7255 500" stroke-width="18" />
+                           </g>
+                           <g id="bmotifgold-f198215w" class="accid" />
+                        </g>
+                        <g id="bmotifgold-note-L24F1" class="note placed">
+                           <g class="notehead">
+                              <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(7354, 1832) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bmotifgold-oocwh1c" class="stem">
+                              <path d="M7571 1804 L7571 500" stroke-width="18" />
+                           </g>
+                           <g id="bmotifgold-h1mjqc65" class="accid" />
+                        </g>
+                        <g id="bmotifgold-note-L25F1" class="note placed">
+                           <g class="notehead">
+                              <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(7670, 1742) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bmotifgold-p1tkjulc" class="stem">
+                              <path d="M7887 1714 L7887 500" stroke-width="18" />
+                           </g>
+                           <g id="bmotifgold-j16cdecr" class="accid" />
+                        </g>
+                        <g id="bmotifgold-note-L26F1" class="note placed">
+                           <g class="notehead">
+                              <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(7986, 1652) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bmotifgold-qon8f47" class="stem">
+                              <path d="M8203 1624 L8203 500" stroke-width="18" />
+                           </g>
+                           <g id="bmotifgold-lxfxynk" class="accid" />
+                        </g>
+                        <g id="bmotifgold-note-L27F1" class="note placed">
+                           <g class="notehead">
+                              <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(8302, 1562) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bmotifgold-r10mfkh4" class="stem">
+                              <path d="M8519 1534 L8519 500" stroke-width="18" />
+                           </g>
+                           <g id="bmotifgold-n1ku41dz" class="accid" />
+                        </g>
+                        <g id="bmotifgold-note-L28F1" class="note placed">
+                           <g class="notehead">
+                              <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(8618, 1382) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bmotifgold-s9ptihz" class="stem">
+                              <path d="M8835 1354 L8835 500" stroke-width="18" />
+                           </g>
+                           <g id="bmotifgold-p1k2ii86" class="accid" />
+                        </g>
+                        <g id="bmotifgold-note-L29F1" class="note placed">
+                           <g class="notehead">
+                              <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(8934, 1472) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bmotifgold-tdewhwy" class="stem">
+                              <path d="M9151 1444 L9151 500" stroke-width="18" />
+                           </g>
+                           <g id="bmotifgold-r3utluq" class="accid" />
                         </g>
                      </g>
                   </g>
+                  <g id="bmotifgold-layer-L1F1N2" class="layer">
+                     <g id="bmotifgold-note-L9F2" class="note placed">
+                        <g class="notehead">
+                           <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(1679, 2282) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="bmotifgold-uv5pwt0" class="stem">
+                           <path d="M1688 2310 L1688 2732" stroke-width="18" />
+                        </g>
+                        <g id="bmotifgold-upttoga" class="accid" />
+                     </g>
+                     <g id="bmotifgold-space-L10F2" class="space" />
+                     <g id="bmotifgold-note-L19F2" class="note placed">
+                        <g class="notehead">
+                           <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(5454, 2192) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="bmotifgold-v1sglrax" class="stem">
+                           <path d="M5463 2220 L5463 2642" stroke-width="18" />
+                        </g>
+                        <g id="bmotifgold-x1buydu4" class="accid" />
+                     </g>
+                     <g id="bmotifgold-space-L21F2" class="space" />
+                  </g>
+                  <g id="bmotifgold-layer-L1F1N3" class="layer">
+                     <g id="bmotifgold-chord-L9F3" class="chord placed">
+                        <g id="bmotifgold-w1awwahv" class="stem">
+                           <path d="M1634 1500 L1634 2372" stroke-width="18" />
+                        </g>
+                        <g id="bmotifgold-note-L9F3S1" class="note">
+                           <g class="notehead">
+                              <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(1625, 1922) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bmotifgold-cvtnr0j" class="accid" />
+                        </g>
+                        <g id="bmotifgold-note-L9F3S2" class="note">
+                           <g class="notehead">
+                              <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(1625, 1472) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bmotifgold-e5oumge" class="accid" />
+                        </g>
+                     </g>
+                     <g id="bmotifgold-space-L10F3" class="space" />
+                     <g id="bmotifgold-note-L19F3" class="note placed">
+                        <g class="notehead">
+                           <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(5400, 1382) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="bmotifgold-xnyd1n0" class="stem">
+                           <path d="M5409 1410 L5409 2012" stroke-width="18" />
+                        </g>
+                        <g id="bmotifgold-hgyivvu" class="accid" />
+                     </g>
+                     <g id="bmotifgold-space-L21F3" class="space" />
+                  </g>
                </g>
-               <g id="bmotifgold-bae79ai" class="barLine">
-                  <path d="M10408 540 L10408 1260" stroke-width="27" />
+               <g id="bmotifgold-tie-L9F1-L10F1" class="tie">
+                  <path d="M1950,977 C2030,823 2241,823 2324,977 C2216,872 2055,872 1950,977" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+               </g>
+               <g id="bmotifgold-slur-L11F1-L18F1" class="slur">
+                  <path d="M2798,1314 C3478,1778 4380,1981 5195,1852 C4379,2043 3452,1836 2798,1314" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+               </g>
+               <g id="bmotifgold-tie-L20F1-L21F1" class="tie">
+                  <path d="M6069,1607 C6169,1453 6416,1453 6519,1607 C6393,1502 6192,1502 6069,1607" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+               </g>
+               <g id="bmotifgold-slur-L22F1-L29F1" class="slur">
+                  <path d="M6835,2048 C7536,2302 8424,2076 9045,1674 C8449,2133 7531,2363 6835,2048" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+               </g>
+               <g id="bmotifgold-wpbrk7x" class="barLine">
+                  <path d="M9264 1112 L9264 1832" stroke-width="27" />
                </g>
             </g>
-            <g id="bmotifgold-abcLine08" class="sb placeholder">
-               <ellipse cx="10421" cy="0" rx="90" ry="90" />
+            <g id="bmotifgold-measure-L30" class="measure">
+               <g id="bmotifgold-staff-L30F1N1" class="staff">
+                  <path d="M9277 1112 L17328 1112" stroke-width="13" />
+                  <path d="M9277 1292 L17328 1292" stroke-width="13" />
+                  <path d="M9277 1472 L17328 1472" stroke-width="13" />
+                  <path d="M9277 1652 L17328 1652" stroke-width="13" />
+                  <path d="M9277 1832 L17328 1832" stroke-width="13" />
+                  <g class="ledgerLines below">
+                     <path d="M13612 2012 L13934 2012" stroke-width="22" />
+                     <path d="M13612 2192 L13934 2192" stroke-width="22" />
+                  </g>
+                  <g id="bmotifgold-layer-L30F1N1" class="layer">
+                     <g id="bmotifgold-beam-L31F1-L36F1" class="beam">
+                        <polygon points="9905,392 11637,392 11637,482 9905,482" />
+                        <polygon points="10364,542 10680,542 10680,632 10364,632" />
+                        <polygon points="10680,542 10996,542 10996,632 10680,632" />
+                        <polygon points="10996,542 11312,542 11312,632 10996,632" />
+                        <polygon points="11312,542 11637,542 11637,632 11312,632" />
+                        <polygon points="10364,692 10680,692 10680,782 10364,782" />
+                        <polygon points="10680,692 10996,692 10996,782 10680,782" />
+                        <polygon points="10996,692 11312,692 11312,782 10996,782" />
+                        <polygon points="11312,692 11637,692 11637,782 11312,782" />
+                        <polygon points="10680,842 10996,842 10996,932 10680,932" />
+                        <g id="bmotifgold-note-L31F1" class="note placed">
+                           <g class="notehead">
+                              <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(9697, 1382) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bmotifgold-y1h1katm" class="stem">
+                              <path d="M9914 1354 L9914 410" stroke-width="18" />
+                           </g>
+                           <g id="bmotifgold-a3rgu89" class="accid" />
+                        </g>
+                        <g id="bmotifgold-note-L32F1" class="note placed">
+                           <g class="notehead">
+                              <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(10147, 1382) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bmotifgold-z5rf2sz" class="stem">
+                              <path d="M10364 1354 L10364 410" stroke-width="18" />
+                           </g>
+                           <g id="bmotifgold-c19u7hmx" class="accid" />
+                        </g>
+                        <g id="bmotifgold-note-L33F1" class="note placed">
+                           <g class="notehead">
+                              <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(10463, 1292) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bmotifgold-a13r0qn0" class="stem">
+                              <path d="M10680 1264 L10680 410" stroke-width="18" />
+                           </g>
+                           <g id="bmotifgold-e1vcfxro" class="accid" />
+                        </g>
+                        <g id="bmotifgold-note-L34F1" class="note placed">
+                           <g class="notehead">
+                              <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(10779, 1382) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bmotifgold-bpfem71" class="stem">
+                              <path d="M10996 1354 L10996 410" stroke-width="18" />
+                           </g>
+                           <g id="bmotifgold-ge6g2ns" class="accid" />
+                        </g>
+                        <g id="bmotifgold-note-L35F1" class="note placed">
+                           <g class="notehead">
+                              <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(11095, 1472) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bmotifgold-cz3dhrv" class="stem">
+                              <path d="M11312 1444 L11312 410" stroke-width="18" />
+                           </g>
+                           <g id="bmotifgold-imzgbsl" class="accid" />
+                        </g>
+                        <g id="bmotifgold-note-L36F1" class="note placed">
+                           <g class="notehead">
+                              <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(11411, 1382) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bmotifgold-d2wbilq" class="stem">
+                              <path d="M11628 1354 L11628 410" stroke-width="18" />
+                           </g>
+                           <g id="bmotifgold-k10cozf5" class="accid" />
+                        </g>
+                     </g>
+                     <g id="bmotifgold-beam-L37F1-L41F1" class="beam">
+                        <polygon points="11935,392 13318,392 13318,482 11935,482" />
+                        <polygon points="11935,542 12361,542 12361,632 11935,632" />
+                        <polygon points="12361,542 12677,542 12677,632 12361,632" />
+                        <polygon points="12677,542 12993,542 12993,632 12677,632" />
+                        <polygon points="12993,542 13318,542 13318,632 12993,632" />
+                        <polygon points="12361,692 12677,692 12677,782 12361,782" />
+                        <polygon points="12361,842 12677,842 12677,932 12361,932" />
+                        <g id="bmotifgold-note-L37F1" class="note placed">
+                           <g class="notehead">
+                              <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(11727, 1382) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bmotifgold-fl2h2xa" class="dots">
+                              <ellipse cx="12043" cy="1382" rx="36" ry="36" />
+                           </g>
+                           <g id="bmotifgold-e1l5bh2m" class="stem">
+                              <path d="M11944 1354 L11944 410" stroke-width="18" />
+                           </g>
+                           <g id="bmotifgold-nhfr8zo" class="accid" />
+                        </g>
+                        <g id="bmotifgold-note-L38F1" class="note placed">
+                           <g class="notehead">
+                              <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(12144, 1472) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bmotifgold-gv0bjfp" class="stem">
+                              <path d="M12361 1444 L12361 410" stroke-width="18" />
+                           </g>
+                           <g id="bmotifgold-p11f4cku" class="accid" />
+                        </g>
+                        <g id="bmotifgold-note-L39F1" class="note placed">
+                           <g class="notehead">
+                              <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(12460, 1382) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bmotifgold-h1l6izsi" class="stem">
+                              <path d="M12677 1354 L12677 410" stroke-width="18" />
+                           </g>
+                           <g id="bmotifgold-r8qfvji" class="accid" />
+                        </g>
+                        <g id="bmotifgold-note-L40F1" class="note placed">
+                           <g class="notehead">
+                              <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(12776, 1292) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bmotifgold-izx0te2" class="stem">
+                              <path d="M12993 1264 L12993 410" stroke-width="18" />
+                           </g>
+                           <g id="bmotifgold-tac9gea" class="accid" />
+                        </g>
+                        <g id="bmotifgold-note-L41F1" class="note placed">
+                           <g class="notehead">
+                              <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(13092, 1562) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bmotifgold-j1cy12xy" class="stem">
+                              <path d="M13309 1534 L13309 410" stroke-width="18" />
+                           </g>
+                           <g id="bmotifgold-vtfd77x" class="accid" />
+                        </g>
+                     </g>
+                     <g id="bmotifgold-note-L42F1" class="note placed">
+                        <g class="notehead">
+                           <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(13660, 1022) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="bmotifgold-k19d02gm" class="stem">
+                           <path d="M13877 994 L13877 512" stroke-width="18" />
+                           <g id="bmotifgold-l1s6b12g" class="flag">
+                              <use href="#bmotifgold-E240-v6ubxvy" transform="translate(13868, 512) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                        <g id="bmotifgold-xdmy0v4" class="accid" />
+                     </g>
+                     <g id="bmotifgold-rest-L43F1" class="rest">
+                        <use href="#bmotifgold-E4E8-v6ubxvy" transform="translate(14110, 1472) scale(0.72, 0.72)" />
+                     </g>
+                     <g id="bmotifgold-beam-L44F1-L48F1" class="beam">
+                        <polygon points="14694,482 15976,302 15976,392 14694,572" />
+                        <polygon points="14694,632 15019,587 15019,677 14694,722" />
+                        <polygon points="15019,587 15335,542 15335,632 15019,677" />
+                        <polygon points="15335,542 15651,497 15651,587 15335,632" />
+                        <polygon points="15651,497 15976,452 15976,542 15651,587" />
+                        <polygon points="14694,782 15019,737 15019,827 14694,872" />
+                        <polygon points="15019,737 15335,692 15335,782 15019,827" />
+                        <polygon points="15335,692 15651,647 15651,737 15335,782" />
+                        <polygon points="15651,647 15976,602 15976,692 15651,737" />
+                        <polygon points="15019,887 15335,842 15335,932 15019,977" />
+                        <polygon points="15335,842 15651,797 15651,887 15335,932" />
+                        <polygon points="15651,797 15976,752 15976,842 15651,887" />
+                        <g id="bmotifgold-note-L44F1" class="note placed">
+                           <g class="notehead">
+                              <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(14486, 1652) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bmotifgold-mix8vl2" class="stem">
+                              <path d="M14703 1624 L14703 500" stroke-width="18" />
+                           </g>
+                           <g id="bmotifgold-b1itabyw" class="accid" />
+                        </g>
+                        <g id="bmotifgold-note-L45F1" class="note placed">
+                           <g class="notehead">
+                              <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(14802, 1562) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bmotifgold-n1rbdzgl" class="stem">
+                              <path d="M15019 1534 L15019 455" stroke-width="18" />
+                           </g>
+                           <g id="bmotifgold-d1hxaoj7" class="accid" />
+                        </g>
+                        <g id="bmotifgold-note-L46F1" class="note placed">
+                           <g class="notehead">
+                              <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(15118, 1472) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bmotifgold-oxjkw8c" class="stem">
+                              <path d="M15335 1444 L15335 410" stroke-width="18" />
+                           </g>
+                           <g id="bmotifgold-f15q2r5p" class="accid" />
+                        </g>
+                        <g id="bmotifgold-note-L47F1" class="note placed">
+                           <g class="notehead">
+                              <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(15434, 1382) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bmotifgold-p1tz8v2o" class="stem">
+                              <path d="M15651 1354 L15651 365" stroke-width="18" />
+                           </g>
+                           <g id="bmotifgold-h18rxe2l" class="accid" />
+                        </g>
+                        <g id="bmotifgold-note-L48F1" class="note placed">
+                           <g class="notehead">
+                              <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(15750, 1292) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bmotifgold-q1p7gmzo" class="stem">
+                              <path d="M15967 1264 L15967 320" stroke-width="18" />
+                           </g>
+                           <g id="bmotifgold-jvawtxl" class="accid" />
+                        </g>
+                     </g>
+                     <g id="bmotifgold-beam-L49F1-L50F1" class="beam">
+                        <polygon points="16461,707 16929,752 16929,842 16461,797" />
+                        <g id="bmotifgold-note-L49F1" class="note placed">
+                           <g class="notehead">
+                              <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(16253, 1202) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bmotifgold-rrmbfkv" class="stem">
+                              <path d="M16470 1174 L16470 725" stroke-width="18" />
+                           </g>
+                           <g id="bmotifgold-m1poj4wj" class="accid">
+                              <use href="#bmotifgold-E260-v6ubxvy" transform="translate(16066, 1202) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                        <g id="bmotifgold-note-L50F1" class="note placed">
+                           <g class="notehead">
+                              <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(16703, 1472) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bmotifgold-s18w4a5" class="stem">
+                              <path d="M16920 1444 L16920 770" stroke-width="18" />
+                           </g>
+                           <g id="bmotifgold-ojnwbio" class="accid" />
+                        </g>
+                     </g>
+                  </g>
+                  <g id="bmotifgold-layer-L30F2N2" class="layer">
+                     <g id="bmotifgold-note-L31F2" class="note placed">
+                        <g class="notehead">
+                           <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(9697, 1922) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="bmotifgold-t1can6am" class="stem">
+                           <path d="M9706 1950 L9706 2462" stroke-width="18" />
+                           <g id="bmotifgold-u1rm586r" class="flag">
+                              <use href="#bmotifgold-E241-v6ubxvy" transform="translate(9697, 2462) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                        <g id="bmotifgold-rhziumc" class="accid" />
+                     </g>
+                     <g id="bmotifgold-space-L32F2" class="space" />
+                     <g id="bmotifgold-space-L37F2" class="space" />
+                     <g id="bmotifgold-note-L42F2" class="note placed">
+                        <g class="notehead">
+                           <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(13660, 2282) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="bmotifgold-v1vb8f3a" class="stem">
+                           <path d="M13669 2310 L13669 2822" stroke-width="18" />
+                           <g id="bmotifgold-wtqpc1g" class="flag">
+                              <use href="#bmotifgold-E241-v6ubxvy" transform="translate(13660, 2822) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                        <g id="bmotifgold-vy34gra" class="accid" />
+                     </g>
+                     <g id="bmotifgold-space-L43F2" class="space" />
+                     <g id="bmotifgold-rest-L49F2" class="rest">
+                        <use href="#bmotifgold-E4E6-v6ubxvy" transform="translate(16253, 2012) scale(0.72, 0.72)" />
+                     </g>
+                     <g id="bmotifgold-note-L50F2" class="note placed">
+                        <g class="notehead">
+                           <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(16703, 1652) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="bmotifgold-x1orfhvw" class="stem">
+                           <path d="M16712 1680 L16712 2192" stroke-width="18" />
+                           <g id="bmotifgold-y1a3l59w" class="flag">
+                              <use href="#bmotifgold-E241-v6ubxvy" transform="translate(16703, 2192) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                        <g id="bmotifgold-zp0spac" class="accid" />
+                     </g>
+                  </g>
+                  <g id="bmotifgold-layer-L30F3N3" class="layer">
+                     <g id="bmotifgold-note-L31F3" class="note placed">
+                        <g class="notehead">
+                           <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(9643, 1112) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="bmotifgold-z13mtdo4" class="stem">
+                           <path d="M9652 1140 L9652 1742" stroke-width="18" />
+                        </g>
+                        <g id="bmotifgold-c16ludce" class="accid">
+                           <use href="#bmotifgold-E262-v6ubxvy" transform="translate(9457, 1112) scale(0.72, 0.72)" />
+                        </g>
+                     </g>
+                     <g id="bmotifgold-space-L37F3" class="space" />
+                     <g id="bmotifgold-chord-L42F3" class="chord placed">
+                        <g id="bmotifgold-ar73ih5" class="stem">
+                           <path d="M13417 1500 L13417 2462" stroke-width="18" />
+                           <g id="bmotifgold-b41ptjm" class="flag">
+                              <use href="#bmotifgold-E241-v6ubxvy" transform="translate(13408, 2462) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                        <g id="bmotifgold-note-L42F3S1" class="note">
+                           <g class="notehead">
+                              <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(13408, 1922) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bmotifgold-g104l1hg" class="accid" />
+                        </g>
+                        <g id="bmotifgold-note-L42F3S2" class="note">
+                           <g class="notehead">
+                              <use href="#bmotifgold-E0A4-v6ubxvy" transform="translate(13408, 1472) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bmotifgold-iwroedz" class="accid" />
+                        </g>
+                     </g>
+                     <g id="bmotifgold-space-L43F3" class="space" />
+                  </g>
+               </g>
+               <g id="bmotifgold-tie-L31F1-L32F1" class="tie">
+                  <path d="M9810,1247 C9910,1093 10157,1093 10260,1247 C10134,1142 9933,1142 9810,1247" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+               </g>
+               <g id="bmotifgold-trill-L37F1" class="trill">
+                  <use href="#bmotifgold-E566-v6ubxvy" transform="translate(11684, 347) scale(0.72, 0.72)" />
+               </g>
+               <g id="bmotifgold-slur-L33F1-L41F1" class="slur">
+                  <path d="M10671,280 C11503,-93 12467,-93 13300,280 C12456,-34 11514,-34 10671,280" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+               </g>
+               <g id="bmotifgold-slur-L44F1-L49F1" class="slur">
+                  <path d="M14599,1854 C15151,1978 15936,1778 16364,1404 C15967,1833 15150,2039 14599,1854" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+               </g>
+               <g id="bmotifgold-v6gp8lm" class="barLine">
+                  <path d="M17153 1112 L17153 1832" stroke-width="27" />
+                  <path d="M17283 1112 L17283 1832" stroke-width="90" />
+               </g>
             </g>
-            <g id="bmotifgold-c1um6ujv" class="systemMilestoneEnd a1e7rvd4" />
+            <g id="bmotifgold-v7229h6" class="systemMilestoneEnd section-L1F1" />
          </g>
-         <g id="bmotifgold-d1ldg6n5" class="pageMilestoneEnd n1rjlkt0" />
-         <g id="bmotifgold-ev3ji1w" class="pageMilestoneEnd j1858u5w" />
+         <g id="bmotifgold-w1iw04zz" class="pageMilestoneEnd r183thxl" />
+         <g id="bmotifgold-x19xzim7" class="pageMilestoneEnd q11evkg2" />
       </g>
    </svg>
 </svg>

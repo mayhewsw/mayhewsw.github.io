@@ -29,13 +29,13 @@ PIECES = {
             contact=("Je t&rsquo;appelle, ô nuit", "bars 34&ndash;38")),
    lyric=True),
  "bach": dict(
-   title="Fuga a 3 voci", short="Bach, Fuga 2, BWV 847",
-   credit="J. S. Bach, <i>Das wohltemperirte Clavier</i> I, Fuga 2 in C minor, BWV 847.",
-   head="subject, alto, bars 1&ndash;3", system="alto, bars 1&ndash;6",
-   sec=dict(up=("Third entry, bass", "bars 7&ndash;9"),
-            bio=("Answer, soprano", "bars 3&ndash;5"),
-            listen=("Countersubject, alto", "bars 3&ndash;5"),
-            contact=("Final entry, soprano", "bars 29&ndash;31")),
+   title="Sonata I", short="Bach, Sonata No. 1, BWV 1001",
+   credit="J. S. Bach, Sonata No. 1 in G minor for solo violin, BWV 1001, after the Bach-Gesellschaft edition (1879), with Bach&rsquo;s one-flat key signature.",
+   head="Adagio, bars 1&ndash;2", system="Presto, bars 1&ndash;24",
+   sec=dict(up=("Presto", "bars 1&ndash;4"),
+            bio=("Siciliana", "bar 1"),
+            listen=("Fuga", "bars 1&ndash;2"),
+            contact=("Fuga, third entry", "bars 3&ndash;4")),
    lyric=False),
 }
 PC = PIECES[MUSIC]
