@@ -64,12 +64,12 @@ a{{color:inherit;text-decoration:none}}
 </head>
 <body>
 <main class="door">
- <a class="half violin" href="violin.html" aria-label="Violin: concerts, recordings and teaching">
+ <a class="half violin" href="violin.html" aria-label="Violin: recordings and writing">
   <img src="{ASSETS}/portrait.jpg" alt="">
   <div class="shade"></div>
   <div class="copy">
    <span class="kicker">Violin</span>
-   <span class="big">Concerts, recordings<br>&amp; teaching</span>
+   <span class="big">Recordings<br>&amp; writing</span>
    <span class="motif" aria-hidden="true">{MOTIF}</span>
    <span class="enter">Open the edition&#160;&#160;&#8594;</span>
   </div>
