@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Ten Urtext-edition options for the violin side. usage: gen4.py OUT_DIR ASSET_PREFIX RESEARCH_HREF"""
+"""Shortlisted Urtext-edition options (01, 02, 03, 04, 09) for the violin side. usage: gen4.py OUT_DIR ASSET_PREFIX RESEARCH_HREF"""
 import re, sys
 from pathlib import Path
 
@@ -70,8 +70,6 @@ BIO_FR = ("Stephen Mayhew est violoniste et vit à Pittsburgh. De 2005 à 2012, 
 VOICE = "[One sentence in your own voice: what you play, who you play with, and what draws you to it.]"
 TEACH = "[Who you teach, where, and how to enquire about lessons or engagements.]"
 EMAIL = "[email address]"
-CIPHER_NOTE = ("M-A-Y-H-E-W in the French system (as in Ravel&rsquo;s <i>Menuet sur le nom d&rsquo;Haydn</i>): "
-               "letters H&ndash;N, O&ndash;U and V&ndash;Z wrap onto A&ndash;G, so M&nbsp;A&nbsp;Y&nbsp;H&nbsp;E&nbsp;W gives F&nbsp;A&nbsp;D&nbsp;A&nbsp;E&nbsp;B.")
 COPY = "&copy; 2026 Stephen Mayhew"
 
 def photo_slot(w, h, label="[performance photo]", style=""):
@@ -110,7 +108,6 @@ body{{background:{BLUE}}}
   <div class="fn">STEPHEN</div>
   <div class="work">Konzerte &middot; Kammermusik &middot; Unterricht</div>
   <div class="inst">CONCERTS &middot; CHAMBER MUSIC &middot; TEACHING</div>
-  <div style="margin:26px auto 0;color:#0e1418">{svg("name", 22)}</div>
   <div class="credits">Violine / Violin<br>Fingersatz und Strichbezeichnung / Fingering and bowing<br><span class="sc">Stephen Mayhew</span></div>
  </div>
  <div class="foot"><span>EDITION MAYHEW</span><span>SM 1</span></div>
@@ -171,8 +168,6 @@ h2{{font-weight:500;font-size:24px;margin:0 0 12px}} h2 .bar{{font-style:italic;
  </div>
  <div style="height:150px"></div>
  <div class="foot">
-  <div class="fn"></div>
-  <p style="margin:0 0 16px">1) {CIPHER_NOTE}</p>
   <div class="bot"><span>{COPY} &middot; Edition Mayhew SM 2</span><a class="vs" href="#p2">V.S.</a></div>
  </div>
 </div>
@@ -255,7 +250,7 @@ body{{background:{PAPER}}}
 <div class="c">
  <h1>STEPHEN MAYHEW</h1><div class="who">VIOLINE &middot; VIOLIN</div>
  <div class="hd"><span>INHALT &middot; CONTENTS &middot; TABLE DES MATIÈRES</span><span>Seite / Page</span></div>
- <a class="e" href="#bio"><span class="t">Vorwort &middot; Preface<i>Préface</i></span><span class="inc">{svg("name", 22)}</span><span class="p">III</span></a>
+ <a class="e" href="#bio"><span class="t">Vorwort &middot; Preface<i>Préface</i></span><span class="inc">{svg("theme", 22)}</span><span class="p">III</span></a>
  {rows}
 </div>
 <div class="int">
@@ -265,188 +260,6 @@ body{{background:{PAPER}}}
  <section id="contact"><h2>10 &nbsp;Contact</h2><p>{TEACH}</p><p>{EMAIL}</p><p style="font-size:13px;margin-top:40px">{COPY} &middot; Edition Mayhew SM 4</p></section>
 </div>"""
     return page("Mayhew: Violin (Urtext) · 04 Contents", css, body)
-
-# ================================================================== 05 critical report as CV
-def opt05():
-    css = f"""
-body{{background:{PAPER}}}
-.r{{width:1180px;margin:0 auto;padding:80px 0 60px}}
-.r h1{{text-align:center;font-weight:500;font-size:40px;margin:0;letter-spacing:.04em}}
-.r .tri{{text-align:center;letter-spacing:.24em;font-size:15px;margin:6px 0 46px}}
-.cols{{column-count:2;column-gap:64px;font-size:17px;line-height:1.42}}
-.cols h2{{font-size:15px;letter-spacing:.2em;font-weight:600;margin:0 0 8px;break-after:avoid}}
-.cols p{{margin:0 0 10px}}
-.src{{display:grid;grid-template-columns:44px 1fr;gap:6px 10px;margin-bottom:22px}}
-.src b{{font-style:italic;font-weight:600}}
-.note{{display:grid;grid-template-columns:78px 1fr;gap:10px;padding:3px 0}}
-.note .m{{font-variant-numeric:lining-nums}}
-.ab{{display:grid;grid-template-columns:80px 1fr;gap:2px 10px;margin-bottom:22px;font-size:16px}}
-"""
-    body = f"""{switch()}
-<div class="r">
- <h1>Bemerkungen &middot; Comments</h1>
- <div class="tri">KRITISCHER BERICHT ZU &nbsp;STEPHEN MAYHEW, VIOLINE</div>
- <div style="display:grid;grid-template-columns:240px 1fr 300px;gap:48px;margin-bottom:46px;align-items:start">
-  <img src="{PHOTO}" alt="Portrait of Stephen Mayhew" style="width:240px;filter:grayscale(1)">
-  <div style="font-size:20px"><p style="margin-top:0">{BIO_EN}</p><p>{VOICE}</p></div>
-  <div style="font-size:16px"><p style="margin-top:0"><b>Abkürzungen / Abbreviations</b></p>
-   <div class="ab"><span>Vl</span><span>Violine / violin</span><span>T / M</span><span>Takt / measure (here: year)</span><span>[ ]</span><span>Ergänzung des Herausgebers / editorial addition, to be supplied</span><span>SM</span><span>Edition Mayhew</span></div></div>
- </div>
- <div class="cols">
-  <h2>QUELLEN &middot; SOURCES</h2>
-  <div class="src">
-   <b>A</b><span>Terre Haute Symphony Orchestra, violin section (semi-professional), <span class="lining">2005&ndash;2012</span>. Principal source for the early readings.</span>
-   <b>B</b><span>Rose-Hulman Institute of Technology, B.S. in Computer Science with a Minor in Music, <span class="lining">2012</span>.</span>
-   <b>C</b><span><span class="lining">Pittsburgh, PA</span>, present day: concerts, chamber music and teaching. [Ensembles to be supplied.]</span>
-   <b>D</b><span>Companion source: <a href="{RESEARCH}">research side</a>, machine learning engineer at Duolingo. Consulted for the cipher in T&nbsp;1.</span>
-  </div>
-  <h2>EINZELBEMERKUNGEN &middot; INDIVIDUAL COMMENTS</h2>
-  <div class="note"><span class="m">T 1 Vl</span><span>Theme on the name: {CIPHER_NOTE}</span></div>
-  <div class="note"><span class="m">M 2005 Vl</span><span>A: first concerts with the Terre Haute Symphony Orchestra.</span></div>
-  <div class="note"><span class="m">M 2012 Vl</span><span>A ends; B: minor in music completed alongside computer science.</span></div>
-  <div class="note"><span class="m">M [year] Vl</span><span>C: [teacher, ensemble or competition: one line each, from your own records].</span></div>
-  <h2 style="margin-top:22px">AUFFÜHRUNGEN &middot; PERFORMANCES</h2>
-  {"".join(f'<div class="note"><span class="m">{d}</span><span>{v}: {w}. [Programme note.]</span></div>' for d,v,w in CONCERTS)}
-  <h2 style="margin-top:22px">TONTRÄGER &middot; RECORDINGS</h2>
-  {"".join(f'<div class="note"><span class="m">{m}</span><span>{t}, <i>{c}</i>.</span></div>' for t,c,m in RECORDINGS)}
-  <h2 style="margin-top:22px">KORRESPONDENZ &middot; CORRESPONDENCE</h2>
-  <p>{TEACH} {EMAIL}</p>
-  <p style="font-size:14px;margin-top:20px">{COPY} &middot; Edition Mayhew SM 5</p>
- </div>
-</div>"""
-    return page("Mayhew: Violin (Urtext) · 05 Comments", css, body)
-
-# ================================================================== 06 trilingual preface
-def opt06():
-    css = f"""
-body{{background:#e6e1d6}}
-.spread{{display:grid;grid-template-columns:1fr 1fr;width:1360px;margin:30px auto;box-shadow:0 10px 40px rgba(0,0,0,.18)}}
-.l,.r{{background:{PAPER};padding:60px 56px 50px;min-height:860px;position:relative}}
-.l{{background:linear-gradient(to right,{PAPER} 92%,#ece6d8)}} .r{{background:linear-gradient(to left,{PAPER} 92%,#ece6d8)}}
-.l h1{{text-align:center;font-weight:500;letter-spacing:.06em;font-size:21px;margin:0 0 26px}}
-.tri3{{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;font-size:15.5px;line-height:1.42;text-align:justify;hyphens:auto}}
-.tri3 h2{{font-size:15px;letter-spacing:.2em;text-align:center;font-weight:600;margin:0 0 10px}}
-.tri3 p{{margin:0 0 9px}}
-.sig{{text-align:right;font-style:italic;margin-top:14px}}
-.fol{{position:absolute;bottom:22px;font-size:16px}}
-.r .tt{{text-align:center;font-size:40px;font-weight:500;margin:6px 0 0}}
-"""
-    body = f"""{switch()}
-<div class="spread" id="top">
- <div class="l">
-  <h1>VORWORT &nbsp;&middot;&nbsp; PREFACE &nbsp;&middot;&nbsp; PRÉFACE</h1>
-  <div class="tri3">
-   <div lang="de"><h2>VORWORT</h2><p>{BIO_DE}</p><p>[Ein Satz in eigener Stimme.]</p><p class="sig"><span class="lining">Pittsburgh</span>, [Frühjahr 2026]<br>Stephen Mayhew</p></div>
-   <div><h2>PREFACE</h2><p>{BIO_EN}</p><p>{VOICE}</p><p class="sig"><span class="lining">Pittsburgh</span>, [Spring 2026]<br>Stephen Mayhew</p></div>
-   <div lang="fr"><h2>PRÉFACE</h2><p>{BIO_FR}</p><p>[Une phrase personnelle.]</p><p class="sig"><span class="lining">Pittsburgh</span>, [printemps 2026]<br>Stephen Mayhew</p></div>
-  </div>
-  <p style="font-size:13px;margin-top:22px">German and French texts are translations of the English.</p>
-  <span class="fol" style="left:56px">IV</span>
- </div>
- <div class="r">
-  <div class="tt">Stephen Mayhew</div>
-  <div style="text-align:center;font-size:18px;margin-bottom:22px">Konzerte &middot; Concerts</div>
-  <div style="margin-left:-6px">{svg("theme", 34)}</div>
-  {"".join(f"<p style='margin:10px 0;display:grid;grid-template-columns:96px 1fr;font-size:18px'><span class='lining'>{d}</span><span>{v}<br><i>{w}</i></span></p>" for d,v,w in CONCERTS)}
-  <h3 style="font-weight:500;font-size:20px;margin:26px 0 6px">Hören &middot; Listen &middot; Écouter</h3>
-  {"".join(f"<p style='margin:6px 0;font-size:17px'>{t}, <i>{c}</i> <span style='float:right'>{m}</span></p>" for t,c,m in RECORDINGS)}
-  <p style="margin-top:22px;font-size:17px">{TEACH} {EMAIL}</p>
-  <p style="font-size:13px;position:absolute;bottom:22px;left:56px">{COPY} &middot; Edition Mayhew SM 6</p>
-  <span class="fol" style="right:56px">1</span>
- </div>
-</div>
-<div style="width:1360px;margin:0 auto 40px;display:grid;grid-template-columns:360px 1fr;gap:40px;align-items:center">
- <img src="{PHOTO}" alt="Portrait of Stephen Mayhew" style="width:360px;filter:grayscale(1)">{photo_slot("100%","360px")}
-</div>"""
-    return page("Mayhew: Violin (Urtext) · 06 Preface", css, body)
-
-# ================================================================== 07 open edition on the stand
-def opt07():
-    css = f"""
-body{{background:#1f1c1a;background-image:linear-gradient(#2a2522,#151312)}}
-.stand{{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:70px 0 40px}}
-.spread{{display:none;width:1240px;height:780px;grid-template-columns:1fr 1fr;filter:drop-shadow(0 26px 40px rgba(0,0,0,.6))}}
-.spread:target, body:not(:has(.spread:target)) #s1{{display:grid}}
-.pg{{background:{PAPER};padding:50px 54px 44px;position:relative;overflow:hidden}}
-.pg.l{{background:linear-gradient(to right,{PAPER} 0,{PAPER} 86%,#e3dccb 97%,#cfc6b2);border-radius:3px 0 0 3px}}
-.pg.r{{background:linear-gradient(to left,{PAPER} 0,{PAPER} 86%,#e3dccb 97%,#cfc6b2);border-radius:0 3px 3px 0}}
-.fol{{position:absolute;bottom:22px;font-size:16px}} .pg.l .fol{{left:54px}} .pg.r .fol{{right:54px}}
-.vs{{position:absolute;right:54px;bottom:48px;font-weight:700;font-size:21px;text-decoration:none}}
-.back{{position:absolute;left:54px;bottom:48px;font-style:italic;text-decoration:none;font-size:17px}}
-h1{{font-weight:500;font-size:40px;text-align:center;margin:12px 0 0}} h2{{font-weight:500;font-size:24px;margin:0 0 14px;text-align:center}}
-.sub{{text-align:center;font-size:17px;margin-bottom:24px}}
-.row{{display:grid;grid-template-columns:96px 1fr;padding:7px 0;border-bottom:1px solid #ddd6c7;font-size:18px}}
-.lamp{{position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 10%,rgba(255,236,200,.12),transparent 60%)}}
-"""
-    body = f"""{switch(dark=True)}<div class="lamp"></div>
-<main class="stand">
- <div class="spread" id="s1">
-  <div class="pg l"><h2 style="letter-spacing:.2em;font-size:17px">VORWORT &middot; PREFACE</h2>
-   <img src="{PHOTO}" alt="Portrait of Stephen Mayhew" style="width:230px;float:right;margin:0 0 14px 22px;filter:grayscale(1)">
-   <p style="margin-top:0;font-size:18px">{BIO_EN}</p><p style="font-size:18px">{VOICE}</p><span class="fol">IV</span></div>
-  <div class="pg r"><h1>Stephen Mayhew</h1><div class="sub">für Violine &middot; for Violin</div>
-   <div style="margin:0 -10px">{svg("theme", 38)}</div><div style="margin:16px -10px 0">{svg("system3", 24)}</div>
-   <p style="font-size:13px;margin-top:28px">1) {CIPHER_NOTE}</p>
-   <a class="vs" href="#s2">V.S.</a><span class="fol">1</span></div>
- </div>
- <div class="spread" id="s2">
-  <div class="pg l"><h2>Demnächst &middot; Upcoming</h2>{"".join(f"<div class='row'><span class='lining'>{d}</span><span>{v}<br><i>{w}</i></span></div>" for d,v,w in CONCERTS)}
-   {photo_slot("100%","250px",style="margin-top:26px")}<a class="back" href="#s1">&larr; zurück</a><span class="fol">2</span></div>
-  <div class="pg r"><h2>Hören &middot; Listen</h2>{svg("inc-listen", 30)}{"".join(f"<div class='row'><span>{m}</span><span>{t}<br><i>{c}</i></span></div>" for t,c,m in RECORDINGS)}
-   <a class="vs" href="#s3">V.S.</a><span class="fol">3</span></div>
- </div>
- <div class="spread" id="s3">
-  <div class="pg l"><h2>Unterricht &middot; Teaching</h2><p style="font-size:19px">{TEACH}</p><p style="font-size:19px">{EMAIL}</p><a class="back" href="#s2">&larr; zurück</a><span class="fol">4</span></div>
-  <div class="pg r" style="display:flex;flex-direction:column;align-items:center;justify-content:center"><p style="font-size:40px;font-style:italic;margin:0">Fine</p>
-   <p style="font-size:13px;position:absolute;bottom:22px;left:54px">{COPY} &middot; Edition Mayhew SM 7</p><a class="vs" href="#s1" style="font-weight:400;font-style:italic">D.C.</a><span class="fol">5</span></div>
- </div>
-</main>"""
-    return page("Mayhew: Violin (Urtext) · 07 On the stand", css, body)
-
-# ================================================================== 08 navigation markings
-def opt08():
-    css = f"""
-body{{background:{PAPER}}}
-.bar{{position:sticky;top:0;z-index:10;background:{PAPER};display:flex;gap:30px;align-items:center;padding:14px 40px;border-bottom:1px solid #cfc8b8;font-size:17px}}
-.bar a{{text-decoration:none;display:inline-flex;gap:8px;align-items:center}} .bar .sym{{font-size:28px;line-height:1}}
-.hero{{text-align:center;padding:96px 0 40px}}
-.ferm{{font-size:110px;line-height:.6;display:block}}
-.hero h1{{font-size:84px;font-weight:500;margin:0;letter-spacing:.01em}}
-.hero p{{font-size:21px;margin:10px 0 0}}
-.w{{width:1100px;margin:0 auto}}
-.volta{{display:grid;grid-template-columns:1fr 1fr;gap:0;margin:40px 0}}
-.volta>div{{border-top:1.6px solid;border-left:1.6px solid;padding:10px 24px 8px}}
-.volta>div:last-child{{border-right:none}}
-.volta .n{{font-weight:600;font-size:18px}}
-.rep{{display:grid;grid-template-columns:40px 1fr 40px;align-items:center;margin:40px 0}}
-.rep .sym{{font-size:90px;line-height:1}}
-.mark{{display:flex;align-items:center;gap:16px;margin:54px 0 10px}} .mark .sym{{font-size:44px}} .mark h2{{margin:0;font-weight:500;font-size:28px}}
-.fine{{text-align:right;font-style:italic;font-size:30px;margin:40px 0 80px}}
-"""
-    body = f"""{switch()}
-<nav class="bar" aria-label="Road map"><a href="#top"><span class="sym">&#119051;</span> Segno</a><a href="#bio">Biography</a><a href="#listen">Listen</a><a href="#coda"><span class="sym" style="font-size:40px">&#119052;</span> To Coda</a></nav>
-<header class="hero" id="top"><span class="ferm sym" aria-hidden="true">&#119056;</span><h1>Stephen Mayhew</h1><p>Violinist &middot; concerts, chamber music and teaching &middot; <span class="lining">Pittsburgh, PA</span></p>
- <div style="margin-top:30px">{svg("name", 30)}</div></header>
-<div class="w">
- <div class="mark"><span class="sym">&#119051;</span><h2>Concerts</h2></div>
- <div class="volta">
-  <div><span class="n">1.</span> <i>Past</i><p>Terre Haute Symphony Orchestra, violin, <span class="lining">2005&ndash;2012</span>.<br>[Selected past concerts.]</p></div>
-  <div><span class="n">2.</span> <i>Upcoming</i>{"".join(f"<p style='margin:6px 0'><span class='lining'>{d}</span> &middot; {v} &middot; <i>{w}</i></p>" for d,v,w in CONCERTS)}</div>
- </div>
- <div class="mark" id="bio"><h2>Biography</h2></div>
- <div style="display:grid;grid-template-columns:300px 1fr;gap:40px"><img src="{PHOTO}" alt="Portrait of Stephen Mayhew" style="width:300px;filter:grayscale(1)"><div><p style="margin-top:0;font-size:21px">{BIO_EN}</p><p style="font-size:21px">{VOICE}</p></div></div>
- <div class="mark"><h2>Teaching</h2><span style="font-style:italic">[repeat as scheduled]</span></div>
- <div class="rep"><span class="sym" aria-hidden="true">&#119046;</span><p style="font-size:21px;text-align:center;margin:0">{TEACH}</p><span class="sym" aria-hidden="true">&#119047;</span></div>
- <div class="mark" id="listen"><h2>Listen</h2></div>
- {photo_slot("100%","300px")}
- {"".join(f"<p style='font-size:19px;margin:8px 0'>{t}, <i>{c}</i> <span style='float:right'>{m}</span></p>" for t,c,m in RECORDINGS)}
- <p style="text-align:right;font-style:italic;font-size:20px;margin-top:30px">D.S. al Coda</p>
- <div class="mark" id="coda"><span class="sym" style="font-size:62px">&#119052;</span><h2>Coda: Contact</h2></div>
- <p style="font-size:21px">{EMAIL}</p>
- <p class="fine"><a href="#top" style="text-decoration:none">Fine</a></p>
- <p style="font-size:13px;margin-bottom:40px">{COPY} &middot; Edition Mayhew SM 8</p>
-</div>"""
-    return page("Mayhew: Violin (Urtext) · 08 Road map", css, body)
 
 # ================================================================== 09 theme and variations
 def opt09():
@@ -461,84 +274,28 @@ h1{{text-align:center;font-weight:500;font-size:48px;margin:0;line-height:1.1}}
 .var h2{{font-weight:500;font-size:26px;margin:0}} .var .tempo{{font-weight:600;font-size:17px;margin:2px 0 14px}}
 """
     vs = [("Var. I", "Upcoming", "Allegretto", "var1", "".join(f"<p style='margin:6px 0'><span class='lining'>{d}</span> &middot; {v} &middot; <i>{w}</i></p>" for d,v,w in CONCERTS)),
-          ("Var. II", "Biography", "Maggiore", "var2", f"<div style='display:grid;grid-template-columns:200px 1fr;gap:26px'><img src='{PHOTO}' alt='Portrait of Stephen Mayhew' style='width:200px;filter:grayscale(1)'><div><p style='margin-top:0'>{BIO_EN}</p><p>{VOICE}</p></div></div>"),
-          ("Var. III", "Listen", "Lento (in inversione)", "var3", photo_slot("100%","150px") + "".join(f"<p style='margin:6px 0'>{t}, <i>{c}</i> <span style='float:right'>{m}</span></p>" for t,c,m in RECORDINGS)),
+          ("Var. II", "Biography", "Minore", "var2", f"<div style='display:grid;grid-template-columns:200px 1fr;gap:26px'><img src='{PHOTO}' alt='Portrait of Stephen Mayhew' style='width:200px;filter:grayscale(1)'><div><p style='margin-top:0'>{BIO_EN}</p><p>{VOICE}</p></div></div>"),
+          ("Var. III", "Listen", "Lento", "var3", photo_slot("100%","150px") + "".join(f"<p style='margin:6px 0'>{t}, <i>{c}</i> <span style='float:right'>{m}</span></p>" for t,c,m in RECORDINGS)),
           ("Coda", "Contact", "Tempo I", "inc-contact", f"<p style='margin-top:0'>{TEACH}</p><p>{EMAIL}</p>")]
     blocks = "".join(f'<section class="var"><div><h2>{n}</h2><div class="tempo">{t}</div>{svg(s, 26)}</div><div><h2 style="font-size:22px;margin-bottom:10px">{h}</h2>{b}</div></section>' for n, h, t, s, b in vs)
     body = f"""{switch()}
 <div class="w">
  <h1>Thema mit Variationen</h1>
- <div class="over">über den Namen M-A-Y-H-E-W &middot; on the name M-A-Y-H-E-W</div>
  <div class="comp">Stephen Mayhew<br><span style="font-size:15px">Violine &middot; <span class="lining">Pittsburgh, PA</span></span></div>
  <div class="th">{svg("theme", 46)}</div>
- <p style="font-size:14px;margin:0 0 36px">1) {CIPHER_NOTE}</p>
+ <div style="height:36px"></div>
  {blocks}
  <p style="font-size:13px;margin-top:30px">{COPY} &middot; Edition Mayhew SM 9</p>
 </div>"""
     return page("Mayhew: Violin (Urtext) · 09 Variations", css, body)
 
-# ================================================================== 10 editorial apparatus
-def opt10():
-    css = f"""
-body{{background:{PAPER}}}
-.w{{width:1240px;margin:0 auto;padding:70px 0 50px;display:grid;grid-template-columns:1fr 260px;gap:60px}}
-.main h1{{font-weight:500;font-size:70px;margin:0;line-height:1.05;position:relative}}
-.fg{{position:relative;display:inline-block}} .fg i{{position:absolute;top:-.95em;left:50%;transform:translateX(-50%);font-style:normal;font-size:16px;font-weight:700}}
-.main .lead{{font-size:24px;margin:16px 0 30px;max-width:720px}}
-.fn{{font-size:13px;vertical-align:super;font-style:normal}}
-.margin{{font-size:15px;line-height:1.4;border-left:1px solid #cfc8b8;padding-left:20px}}
-.margin p{{margin:0 0 18px}}
-.cat{{width:1240px;margin:20px auto 60px;border-top:3px double;padding-top:24px}}
-.cat h2{{text-align:center;letter-spacing:.24em;font-weight:500;font-size:17px;margin:0 0 18px}}
-.cat .grid{{column-count:3;column-gap:50px;font-size:16px}}
-.cat .grid p{{margin:0 0 8px;break-inside:avoid}}
-.notes{{border-top:1px solid;width:240px;margin-top:40px}}
-"""
-    body = f"""{switch()}
-<div class="w">
- <div class="main">
-  <h1><span class="fg"><i>2</i>S</span>tephen <span class="fg"><i>1</i>M</span>ayhew</h1>
-  <p class="lead">Violinist in <span class="lining">Pittsburgh</span>: concerts, chamber music and teaching.<span class="fn">1)</span></p>
-  <svg width="720" height="40" viewBox="0 0 720 40" aria-hidden="true" style="display:block;margin:-6px 0 4px"><path d="M20 30 C 200 -4, 520 -4, 700 30" fill="none" stroke="{INK}" stroke-width="1.4" stroke-dasharray="7 6"/></svg>
-  <div style="display:grid;grid-template-columns:280px 1fr;gap:36px">
-   <img src="{PHOTO}" alt="Portrait of Stephen Mayhew" style="width:280px;filter:grayscale(1)">
-   <div style="font-size:19px"><p style="margin-top:0">{BIO_EN}<span class="fn">2)</span></p><p>{VOICE}</p>
-    <p style="margin-top:20px">{svg("theme", 30)}</p></div>
-  </div>
-  <h2 style="font-weight:500;font-size:26px;margin:44px 0 8px">Upcoming<span class="fn">3)</span></h2>
-  {"".join(f"<p style='margin:6px 0;font-size:19px'><span class='lining'>{d}</span> &middot; {v} &middot; <i>{w}</i></p>" for d,v,w in CONCERTS)}
-  <h2 style="font-weight:500;font-size:26px;margin:34px 0 8px">Listen</h2>
-  {"".join(f"<p style='margin:6px 0;font-size:19px'>{t}, <i>{c}</i> &middot; {m}</p>" for t,c,m in RECORDINGS)}
-  <h2 style="font-weight:500;font-size:26px;margin:34px 0 8px">Contact</h2><p style="font-size:19px">{TEACH} {EMAIL}</p>
-  <div class="notes"></div>
-  <p style="font-size:14px;margin:6px 0">1) Square brackets mark editorial additions still to be supplied from the sources.</p>
-  <p style="font-size:14px;margin:6px 0">2) Source A: Terre Haute Symphony Orchestra, <span class="lining">2005&ndash;2012</span>. Source B: Rose-Hulman, minor in music, <span class="lining">2012</span>.</p>
-  <p style="font-size:14px;margin:6px 0">3) Dates follow the performers&rsquo; announcements; none supplied yet.</p>
- </div>
- <aside class="margin">
-  <p><b>Fingering</b> above the name follows the editor: 1 on M, 2 on S.</p>
-  <p><b>Dashed slur:</b> editorial; connects the name to its biography.</p>
-  <p><b>Theme</b>: {CIPHER_NOTE}</p>
-  <p>{photo_slot("100%","200px")}</p>
- </aside>
-</div>
-<section class="cat">
- <h2>EDITION MAYHEW &middot; VERZEICHNIS &middot; CATALOGUE</h2>
- <div class="grid">
-  <p><b>SM 1</b> [Repertoire: composer, work]</p><p><b>SM 2</b> [Repertoire: composer, work]</p><p><b>SM 3</b> [Repertoire: composer, work]</p>
-  <p><b>SM 4</b> [Chamber music: work, ensemble]</p><p><b>SM 5</b> [Chamber music: work, ensemble]</p><p><b>SM 6</b> [Orchestral: Terre Haute Symphony Orchestra, <span class="lining">2005&ndash;2012</span>]</p>
- </div>
- <p style="font-size:13px;margin-top:20px">{COPY}</p>
-</section>"""
-    return page("Mayhew: Violin (Urtext) · 10 Apparatus", css, body)
-
-OPTS = [opt01, opt02, opt03, opt04, opt05, opt06, opt07, opt08, opt09, opt10]
+OPTS = {1: opt01, 2: opt02, 3: opt03, 4: opt04, 9: opt09}  # shortlist; 05-08 and 10 were rejected
 if ONLY:
     OUT.mkdir(parents=True, exist_ok=True)
-    (OUT / "violin.html").write_text(OPTS[int(ONLY) - 1]())
+    (OUT / "violin.html").write_text(OPTS[int(ONLY)]())
     print("wrote violin.html from option", ONLY)
     sys.exit()
-for i, f in enumerate(OPTS, 1):
+for i, f in OPTS.items():
     d = OUT / f"opt{i:02d}"
     d.mkdir(parents=True, exist_ok=True)
     (d / "index.html").write_text(f())
