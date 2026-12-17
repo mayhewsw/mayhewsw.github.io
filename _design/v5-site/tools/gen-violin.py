@@ -321,20 +321,37 @@ h1{{text-align:center;font-weight:500;font-size:48px;margin:0;line-height:1.1}}
 
 
 # ------------------------------------------------------------------ round 5: new home-page ideas (11-15)
-SECS = [("up", "Upcoming", "Prochainement"), ("bio", "Biography", "Biographie"),
+# No "Upcoming": few concerts are announced. Photos, biography, recordings, contact.
+VIDEO = "YqLzZbpvyS8"   # Telemann, Fantasia No. 10 in D major, TWV 40:23 (to be confirmed by Stephen)
+VIDEO_CAP = ("G. P. Telemann, Fantasia No. 10 in D major for violin without bass, TWV 40:23: "
+             "<i>Presto</i>, <i>Largo</i>, <i>Allegro</i>. [Year, venue.]")
+LINKS = [("YouTube", "https://www.youtube.com/@mayhewsw"), ("SoundCloud", "#"), ("[Other recordings]", "#")]
+INC = {"photos": "inc-upcoming", "bio": "inc-bio", "listen": "inc-listen", "contact": "inc-contact"}
+PSEC = lambda k: PC["sec"]["up" if k == "photos" else k]
+def plab(k):
+    t = PSEC(k)[0]
+    return f"<i>{t}</i>" if PC["lyric"] else t
+SECS = [("photos", "Photos", "Photos"), ("bio", "Biography", "Biographie"),
         ("listen", "Listen", "Écouter"), ("contact", "Contact", "Contact")]
 def body_of(k):
-    if k == "up":
-        return "".join(f"<p class='ln'><span class='lining'>{d}</span> &middot; {v} &middot; <i>{w}</i></p>" for d, v, w in CONCERTS)
+    if k == "photos":
+        return "<div class='ph'>" + "".join(f"<div class='slot'>[photo {i}]</div>" for i in (1, 2, 3, 4)) + "</div>"
     if k == "bio":
         return (f"<div class='bio'><img src='{PHOTO}' alt='Portrait of Stephen Mayhew'>"
                 f"<div><p style='margin-top:0'>{BIO_EN}</p><p>{VOICE}</p></div></div>")
     if k == "listen":
-        return "".join(f"<p class='ln'>{t}, <i>{c}</i> <span style='float:right' class='lining'>{m}</span></p>" for t, c, m in RECORDINGS)
+        return (f"<div class='vid'><iframe src='https://www.youtube-nocookie.com/embed/{VIDEO}' loading='lazy' "
+                f"title='Telemann, Fantasia No. 10 in D major, played by Stephen Mayhew' allow='encrypted-media; picture-in-picture' allowfullscreen></iframe></div>"
+                f"<p class='vcap'>{VIDEO_CAP}</p>"
+                f"<p class='links'>{' &middot; '.join(f'<a href={chr(39)}{u}{chr(39)}>{t}</a>' for t, u in LINKS)}</p>")
     return f"<p style='margin-top:0'>{TEACH}</p><p>{EMAIL}</p>"
 COMMON = """
 .ln{margin:6px 0}
 .bio{display:grid;grid-template-columns:190px 1fr;gap:26px;align-items:start} .bio img{width:190px;filter:grayscale(1)}
+.ph{display:grid;grid-template-columns:repeat(4,1fr);gap:12px} .ph img,.ph .slot{width:100%;aspect-ratio:4/5;object-fit:cover}
+.ph img{filter:grayscale(1)} .ph .slot{border:1px solid currentColor;display:flex;align-items:center;justify-content:center;font-style:italic;opacity:.6}
+.vid{position:relative;aspect-ratio:16/9;max-width:820px} .vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vcap{font-size:16px;margin:10px 0 4px} .links{font-size:17px;letter-spacing:.03em}
 """
 
 # ================================================================== 11 blue edition: the cover colour carries the page
@@ -384,8 +401,8 @@ h1{{font-weight:500;font-size:64px;margin:0;line-height:1}}
 .mv .inc{{margin:14px 0 16px}}
 """
     roman = ["I", "II", "III", "IV"]
-    mvs = "".join(f'<section class="mv" id="{k}"><div class="num">{roman[i]}</div><div><h2>{en}<span class="lab">{lab(k)}</span><span class="bars">{PC["sec"][k][1]}</span></h2>'
-                  f'<div class="inc">{svg("inc-" + ("upcoming" if k == "up" else k), 34)}</div>{body_of(k)}</div></section>' for i, (k, en, _) in enumerate(SECS))
+    mvs = "".join(f'<section class="mv" id="{k}"><div class="num">{roman[i]}</div><div><h2>{en}<span class="lab">{plab(k)}</span><span class="bars">{PSEC(k)[1]}</span></h2>'
+                  f'<div class="inc">{svg(INC[k], 34)}</div>{body_of(k)}</div></section>' for i, (k, en, _) in enumerate(SECS))
     body = f"""{switch()}
 <div class="w">
  <header><h1>Stephen Mayhew</h1><div class="who">Violin<br><span class="lining">Pittsburgh, PA</span></div></header>
@@ -409,15 +426,15 @@ body{{background:{PAPER}}}
 dl{{display:grid;grid-template-columns:150px 1fr;gap:4px 18px;font-size:17px;margin:8px 0 0}} dt{{font-variant:small-caps;letter-spacing:.06em}} dd{{margin:0}}
 """
     fields = {
-      "up": [("Scoring", "Violin; [ensemble]"), ("Performances", body_of("up"))],
+      "photos": [("Images", body_of("photos"))],
       "bio": [("Orchestral", "Terre Haute Symphony Orchestra, <span class='lining'>2005&ndash;2012</span>"),
               ("Education", "B.S., computer science, minor in music, Rose-Hulman Institute of Technology, <span class='lining'>2012</span>"),
               ("Residence", "Pittsburgh, PA"), ("Note", BIO_EN + " " + VOICE)],
-      "listen": [("Recordings", body_of("listen"))],
+      "listen": [("Recording", body_of("listen"))],
       "contact": [("Teaching", TEACH), ("Address", EMAIL)],
     }
-    ents = "".join(f'<section class="ent" id="{k}"><div class="eh"><b>SM {i + 1}</b><h2>{en}</h2><span>{PC["short"]}, {lab(k)}, {PC["sec"][k][1]}</span></div>'
-                   f'<div class="inc">{svg("inc-" + ("upcoming" if k == "up" else k), 30)}</div>'
+    ents = "".join(f'<section class="ent" id="{k}"><div class="eh"><b>SM {i + 1}</b><h2>{en}</h2><span>{PC["short"]}, {plab(k)}, {PSEC(k)[1]}</span></div>'
+                   f'<div class="inc">{svg(INC[k], 30)}</div>'
                    f'<dl>{"".join(f"<dt>{a}</dt><dd>{b}</dd>" for a, b in fields[k])}</dl></section>' for i, (k, en, _) in enumerate(SECS))
     body = f"""{switch()}
 <div class="w">
@@ -441,8 +458,8 @@ h1{{font-weight:500;font-size:44px;margin:30px 0 0 0;letter-spacing:.02em}}
 .sys .m h2{{font-weight:500;font-size:24px;margin:0 0 10px}} .sys .m .lab{{font-size:15px;opacity:.8;margin-bottom:8px}}
 .sys .b{{max-width:720px}}
 """
-    rows = "".join(f'<section class="sys" id="{k}"><div class="m"><h2>{en}</h2><div class="lab">{lab(k)}, {PC["sec"][k][1]}</div>'
-                   f'{svg("inc-" + ("upcoming" if k == "up" else k), 22)}</div><div class="b">{body_of(k)}</div></section>' for k, en, _ in SECS)
+    rows = "".join(f'<section class="sys" id="{k}"><div class="m"><h2>{en}</h2><div class="lab">{plab(k)}, {PSEC(k)[1]}</div>'
+                   f'{svg(INC[k], 22)}</div><div class="b">{body_of(k)}</div></section>' for k, en, _ in SECS)
     body = f"""{switch()}
 <div class="rh">STEPHEN MAYHEW &middot; VIOLIN</div>
 <header class="hero"><div class="sv">{svg("theme", 60)}</div><h1>Stephen Mayhew</h1><div class="cr">{credit(PC["head"] + ".")}</div></header>
