@@ -21,6 +21,7 @@ r = lambda a, b: [B[i] for i in range(a, b + 1)]
 files = {
  "theme": kern(2, r(2, 4), "Andantino"),
  "motif-gold": kern(2, r(2, 4)),
+ "hero": kern(2, r(2, 3)),
  "system3": kern(5, r(5, 15)),
  "inc-bio": kern(5, r(5, 8)),
  "inc-listen": kern(9, r(9, 11)),

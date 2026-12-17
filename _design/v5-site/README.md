@@ -37,3 +37,13 @@ Navigation: the door links to both sides. Each side has a violin | research swit
   - The pitches were checked against the sources (`tools/music/`).
 - Beams follow the beat: quarter-note groups in the fugue's common time; triplet and dotted groups in the Fauré's 3/4.
 - Alto clef is the viola's clef, while the page copy says violin. Open question.
+
+## Review notes (round 5)
+
+- German removed everywhere. English stays, with French as the second language where there was one.
+- New home-page ideas, alongside the shortlist (each works with MUSIC=faure|bach):
+  - **11 Blue edition**: the cover blue carries the page. One cream panel holds the head excerpt and the sections; no shadow.
+  - **12 Movements**: the site set out as a work in four movements (I Upcoming … IV Contact). Each opens with its passage.
+  - **13 Thematic catalogue**: entries SM 1–4, each with an incipit and catalogue fields (scoring, orchestral service, education, recordings).
+  - **14 Running staff**: the head excerpt engraved full-width as the hero. Sections run as "systems", with their incipits in the margin like instrument names.
+  - **15 One bar on blue**: one bar engraved in cream on the cover blue, with the name in spaced capitals (`svg/<piece>/hero.svg`).

@@ -20,6 +20,7 @@ for p in faure bach; do
   e $p inc-listen --bar-numbers none --staff-height 26px 
   e $p inc-upcoming --bar-numbers none --staff-height 26px 
   e $p inc-contact --bar-numbers none --staff-height 26px 
+  e $p hero --bar-numbers none --staff-height 60px
   e $p motif-gold --bar-numbers none --staff-height 22px --color '#C9A46A'
   # system3 keeps bar numbers: widen its viewBox so the first number is not clipped
   python3 - svg/$p/system3.svg <<'PY'

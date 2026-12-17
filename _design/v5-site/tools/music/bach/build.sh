@@ -6,6 +6,7 @@
 set -e; D=$1; cd "$(dirname "$0")"; K="python3 -I ly2kern.py"
 $K $D/m1.ly 1 2 melodyOne,melodyTwo,melodyThree 4/4 Adagio > theme.krn
 $K $D/m1.ly 1 2 melodyOne,melodyTwo,melodyThree 4/4 > motif-gold.krn
+$K $D/m1.ly 1 1 melodyOne,melodyTwo,melodyThree 4/4 > hero.krn
 $K $D/m4.ly 1 24 melody 3/8 Presto > system3.krn
 $K $D/m4.ly 1 4 melody 3/8 > inc-upcoming.krn
 $K $D/m3.ly 1 1 melodyOne,melodyTwo,melodyThree 12/8 > inc-bio.krn

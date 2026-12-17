@@ -90,9 +90,6 @@ RECORDINGS = [("[Work title]", "[Composer], [year]", "[mm:ss]") for _ in range(3
 BIO_EN = ("Stephen Mayhew is a violinist in Pittsburgh. From 2005 to 2012 he played with the Terre Haute Symphony Orchestra, "
           "and in 2012 he graduated from Rose-Hulman Institute of Technology with a B.S. in computer science and a minor in music. "
           "By day he is a machine learning engineer at Duolingo.")
-BIO_DE = ("Stephen Mayhew ist Geiger und lebt in Pittsburgh. Von 2005 bis 2012 spielte er im Terre Haute Symphony Orchestra; "
-          "2012 schloss er am Rose-Hulman Institute of Technology einen B.S. in Informatik mit Musik im Nebenfach ab. "
-          "Tagsüber arbeitet er als Ingenieur für maschinelles Lernen bei Duolingo.")
 BIO_FR = ("Stephen Mayhew est violoniste et vit à Pittsburgh. De 2005 à 2012, il a joué au sein du Terre Haute Symphony Orchestra ; "
           "en 2012, il est diplômé du Rose-Hulman Institute of Technology (B.S. en informatique, mineure en musique). "
           "Le jour, il est ingénieur en apprentissage automatique chez Duolingo.")
@@ -135,29 +132,29 @@ body{{background:{BLUE}}}
   <span class="ur">URTEXT</span>
   <h1>MAYHEW</h1>
   <div class="fn">STEPHEN</div>
-  <div class="work">Konzerte &middot; Kammermusik &middot; Unterricht</div>
-  <div class="inst">CONCERTS &middot; CHAMBER MUSIC &middot; TEACHING</div>
-  <div class="credits">Violine / Violin<br>Fingersatz und Strichbezeichnung / Fingering and bowing<br><span class="sc">Stephen Mayhew</span></div>
+  <div class="work">Concerts &middot; Chamber music &middot; Teaching</div>
+  <div class="inst">CONCERTS &middot; MUSIQUE DE CHAMBRE &middot; ENSEIGNEMENT</div>
+  <div class="credits">Violin / Violon<br>Fingering and bowing / Doigtés et coups d&rsquo;archet<br><span class="sc">Stephen Mayhew</span></div>
  </div>
  <div class="foot"><span>EDITION MAYHEW</span><span>SM 1</span></div>
- <a class="open" href="#p1">Aufschlagen &middot; Open</a>
+ <a class="open" href="#p1">Open &middot; Ouvrir</a>
 </header>
 <main>
  <section class="sheet" id="p1"><span class="folio l">II</span>
-  <h2>Vorwort &middot; Preface</h2><div class="tri">VORWORT &nbsp;&middot;&nbsp; PREFACE &nbsp;&middot;&nbsp; PRÉFACE</div>
+  <h2>Preface</h2><div class="tri">PREFACE &nbsp;&middot;&nbsp; PRÉFACE</div>
   <div style="display:grid;grid-template-columns:300px 1fr;gap:44px;align-items:start">
    <img src="{PHOTO}" alt="Portrait of Stephen Mayhew" style="width:300px;filter:grayscale(1) contrast(1.05)">
    <div><p style="margin-top:0">{BIO_EN}</p><p>{VOICE}</p><p style="font-size:16px">{photo_slot("100%","150px")}</p></div>
   </div>
  </section>
  <section class="sheet" id="p2"><span class="folio r">1</span>
-  <h2>Konzerte &middot; Concerts</h2><div class="tri">DEMNÄCHST &nbsp;&middot;&nbsp; UPCOMING &nbsp;&middot;&nbsp; PROCHAINEMENT</div>
+  <h2>Concerts</h2><div class="tri">UPCOMING &nbsp;&middot;&nbsp; PROCHAINEMENT</div>
   {rows}
-  <h2 style="margin-top:60px">Aufnahmen &middot; Recordings</h2><div class="tri">HÖREN &nbsp;&middot;&nbsp; LISTEN &nbsp;&middot;&nbsp; ÉCOUTER</div>
+  <h2 style="margin-top:60px">Recordings</h2><div class="tri">LISTEN &nbsp;&middot;&nbsp; ÉCOUTER</div>
   {recs}
-  <h2 style="margin-top:60px">Unterricht &middot; Contact</h2><div class="tri">KONTAKT &nbsp;&middot;&nbsp; CONTACT &nbsp;&middot;&nbsp; CONTACT</div>
+  <h2 style="margin-top:60px">Teaching &middot; Contact</h2><div class="tri">CONTACT</div>
   <p style="text-align:center">{TEACH}<br>{EMAIL}</p>
-  <p class="copy">{COPY} &middot; Edition Mayhew SM 1 &middot; Alle Rechte vorbehalten / All rights reserved</p>
+  <p class="copy">{COPY} &middot; Edition Mayhew SM 1 &middot; All rights reserved / Tous droits réservés</p>
  </section>
 </main>"""
     return page("Mayhew: Violin (Urtext) · 01 Cover", css, body)
@@ -187,7 +184,7 @@ h2{{font-weight:500;font-size:24px;margin:0 0 12px}} h2 .bar{{font-style:italic;
 <div class="pg" id="top">
  <nav class="nav" aria-label="Sections"><a href="#p2"><sup>1</sup>Upcoming</a><a href="#p2"><sup>5</sup>Biography</a><a href="#p2"><sup>9</sup>Listen</a><a href="#p2"><sup>13</sup>Contact</a></nav>
  <h1>Stephen Mayhew</h1>
- <div class="sub">für Violine &middot; for Violin</div>
+ <div class="sub">for Violin &middot; pour violon</div>
  <div class="head"><span class="ded">[Dedication: to my teachers]</span><span class="comp">Violinist<br><span class="lining">Pittsburgh, PA</span></span></div>
  <div class="sys">{svg("theme", 46)}</div>
  <div class="sys" style="margin-top:22px">{svg("system3", 34)}</div>
@@ -272,16 +269,16 @@ body{{background:{PAPER}}}
 .int{{width:1040px;margin:60px auto;display:grid;grid-template-columns:1fr 1fr;gap:70px}}
 .int h2{{font-weight:500;font-size:26px;margin:0 0 10px;border-bottom:1px solid;padding-bottom:6px}}
 """
-    ents = [("#up", "Demnächst &middot; Upcoming", "Prochainement", "inc-upcoming", "1"),
-            ("#bio", "Biographie &middot; Biography", "Biographie", "inc-bio", "4"),
-            ("#listen", "Hören &middot; Listen", "Écouter", "inc-listen", "7"),
-            ("#contact", "Kontakt &middot; Contact", "Contact", "inc-contact", "10")]
+    ents = [("#up", "Upcoming", "Prochainement", "inc-upcoming", "1"),
+            ("#bio", "Biography", "Biographie", "inc-bio", "4"),
+            ("#listen", "Listen", "Écouter", "inc-listen", "7"),
+            ("#contact", "Contact", "Contact", "inc-contact", "10")]
     rows = "".join(f'<a class="e" href="{h}"><span class="t">{a}<i>{b}</i></span><span class="inc">{svg(s, 24)}</span><span class="p">{p}</span></a>' for h, a, b, s, p in ents)
     body = f"""{switch()}
 <div class="c">
- <h1>STEPHEN MAYHEW</h1><div class="who">VIOLINE &middot; VIOLIN</div>
- <div class="hd"><span>INHALT &middot; CONTENTS &middot; TABLE DES MATIÈRES</span><span>Seite / Page</span></div>
- <a class="e" href="#bio"><span class="t">Vorwort &middot; Preface<i>Préface</i></span><span class="inc">{svg("theme", 22)}</span><span class="p">III</span></a>
+ <h1>STEPHEN MAYHEW</h1><div class="who">VIOLIN &middot; VIOLON</div>
+ <div class="hd"><span>CONTENTS &middot; TABLE DES MATIÈRES</span><span>Page</span></div>
+ <a class="e" href="#bio"><span class="t">Preface<i>Préface</i></span><span class="inc">{svg("theme", 22)}</span><span class="p">III</span></a>
  {rows}
  {credit("Incipits, in order: " + "; ".join(f"{PC['sec'][k][0]} ({PC['sec'][k][1]})" for k in ("up", "bio", "listen", "contact")) + ".")}
 </div>
@@ -313,7 +310,7 @@ h1{{text-align:center;font-weight:500;font-size:48px;margin:0;line-height:1.1}}
     body = f"""{switch()}
 <div class="w">
  <h1>{PC["title"]}</h1>
- <div class="comp">Stephen Mayhew<br><span style="font-size:15px">Violine &middot; <span class="lining">Pittsburgh, PA</span></span></div>
+ <div class="comp">Stephen Mayhew<br><span style="font-size:15px">Violin &middot; <span class="lining">Pittsburgh, PA</span></span></div>
  <div class="th">{svg("theme", 46)}</div>
  <div style="text-align:center">{credit(PC["head"] + ".")}</div>
  <div style="height:30px"></div>
@@ -322,7 +319,157 @@ h1{{text-align:center;font-weight:500;font-size:48px;margin:0;line-height:1.1}}
 </div>"""
     return page("Mayhew: Violin (Urtext) · 09 " + PC["title"], css, body)
 
-OPTS = {1: opt01, 2: opt02, 3: opt03, 4: opt04, 9: opt09}  # shortlist; 05-08 and 10 were rejected
+
+# ------------------------------------------------------------------ round 5: new home-page ideas (11-15)
+SECS = [("up", "Upcoming", "Prochainement"), ("bio", "Biography", "Biographie"),
+        ("listen", "Listen", "Écouter"), ("contact", "Contact", "Contact")]
+def body_of(k):
+    if k == "up":
+        return "".join(f"<p class='ln'><span class='lining'>{d}</span> &middot; {v} &middot; <i>{w}</i></p>" for d, v, w in CONCERTS)
+    if k == "bio":
+        return (f"<div class='bio'><img src='{PHOTO}' alt='Portrait of Stephen Mayhew'>"
+                f"<div><p style='margin-top:0'>{BIO_EN}</p><p>{VOICE}</p></div></div>")
+    if k == "listen":
+        return "".join(f"<p class='ln'>{t}, <i>{c}</i> <span style='float:right' class='lining'>{m}</span></p>" for t, c, m in RECORDINGS)
+    return f"<p style='margin-top:0'>{TEACH}</p><p>{EMAIL}</p>"
+COMMON = """
+.ln{margin:6px 0}
+.bio{display:grid;grid-template-columns:190px 1fr;gap:26px;align-items:start} .bio img{width:190px;filter:grayscale(1)}
+"""
+
+# ================================================================== 11 blue edition: the cover colour carries the page
+def opt11():
+    css = COMMON + f"""
+body{{background:{BLUE}}}
+.panel{{width:880px;margin:90px auto 70px;background:#f3efe4;padding:64px 80px 56px;color:#0e1418}}
+.top{{display:flex;justify-content:space-between;font-size:14px;letter-spacing:.22em}}
+h1{{text-align:center;font-weight:500;font-size:54px;letter-spacing:.14em;margin:44px 0 4px;padding-left:.14em}}
+.inst{{text-align:center;font-size:17px;letter-spacing:.3em;padding-left:.3em}}
+.rule{{width:120px;border-top:1px solid;margin:34px auto}}
+.head{{display:flex;justify-content:center}}
+.cr{{text-align:center}}
+nav.toc{{display:flex;justify-content:center;gap:34px;margin:40px 0 10px;font-size:18px;letter-spacing:.06em}}
+nav.toc a{{text-decoration:none;border-bottom:1px solid transparent}} nav.toc a:hover{{border-color:currentColor}}
+section{{border-top:1px solid #cfc8b8;padding:30px 0 8px;margin-top:30px}}
+section h2{{font-weight:500;font-size:26px;margin:0}} section .fr{{font-style:italic;font-size:16px;opacity:.75;margin-bottom:14px}}
+.foot{{display:flex;justify-content:space-between;font-size:13px;letter-spacing:.12em;margin-top:46px}}
+"""
+    secs = "".join(f'<section id="{k}"><h2>{en}</h2><div class="fr">{fr}</div>{body_of(k)}</section>' for k, en, fr in SECS)
+    body = f"""{switch(dark=True)}
+<div class="panel">
+ <div class="top"><span>URTEXT</span><span>EDITION MAYHEW</span></div>
+ <h1>STEPHEN MAYHEW</h1>
+ <div class="inst">VIOLIN</div>
+ <div class="rule"></div>
+ <div class="head">{svg("theme", 40)}</div>
+ <div class="cr">{credit(PC["head"] + ".")}</div>
+ <nav class="toc" aria-label="Sections">{"".join(f'<a href="#{k}">{en}</a>' for k, en, _ in SECS)}</nav>
+ {secs}
+ <div class="foot"><span>{COPY}</span><span>SM 11</span></div>
+</div>"""
+    return page("Mayhew: Violin (Urtext) · 11 Blue edition", css, body)
+
+# ================================================================== 12 movements: the site laid out as a work
+def opt12():
+    css = COMMON + f"""
+body{{background:{PAPER}}}
+.w{{width:1060px;margin:0 auto;padding:90px 0 60px}}
+header{{display:grid;grid-template-columns:1fr auto;align-items:end;border-bottom:2px solid;padding-bottom:16px}}
+h1{{font-weight:500;font-size:64px;margin:0;line-height:1}}
+.who{{text-align:right;font-size:18px;line-height:1.35}}
+.mv{{display:grid;grid-template-columns:90px 1fr;gap:20px;padding:34px 0;border-bottom:1px solid #d8d1c2}}
+.num{{font-size:44px;font-weight:500;line-height:1}}
+.mv h2{{font-weight:500;font-size:30px;margin:0;display:flex;gap:16px;align-items:baseline}}
+.mv h2 .lab{{font-size:20px;opacity:.8}} .mv h2 .bars{{font-size:14px;opacity:.6;margin-left:auto}}
+.mv .inc{{margin:14px 0 16px}}
+"""
+    roman = ["I", "II", "III", "IV"]
+    mvs = "".join(f'<section class="mv" id="{k}"><div class="num">{roman[i]}</div><div><h2>{en}<span class="lab">{lab(k)}</span><span class="bars">{PC["sec"][k][1]}</span></h2>'
+                  f'<div class="inc">{svg("inc-" + ("upcoming" if k == "up" else k), 34)}</div>{body_of(k)}</div></section>' for i, (k, en, _) in enumerate(SECS))
+    body = f"""{switch()}
+<div class="w">
+ <header><h1>Stephen Mayhew</h1><div class="who">Violin<br><span class="lining">Pittsburgh, PA</span></div></header>
+ {credit("Each movement opens with a passage from it.")}
+ {mvs}
+ <p style="font-size:13px;margin-top:30px">{COPY}</p>
+</div>"""
+    return page("Mayhew: Violin (Urtext) · 12 Movements", css, body)
+
+# ================================================================== 13 thematic catalogue
+def opt13():
+    css = COMMON + f"""
+body{{background:{PAPER}}}
+.w{{width:1000px;margin:0 auto;padding:86px 0 60px}}
+.t{{text-align:center}} .t h1{{font-weight:500;font-size:40px;letter-spacing:.08em;margin:0}}
+.t .s{{font-size:18px;font-style:italic;margin-top:4px}}
+.ent{{border-top:1px solid;margin-top:40px;padding-top:12px}}
+.eh{{display:flex;align-items:baseline;gap:18px}} .eh b{{font-size:26px;font-weight:600}} .eh h2{{font-size:26px;font-weight:500;margin:0}}
+.eh span{{margin-left:auto;font-size:15px}}
+.inc{{margin:12px 0 10px}}
+dl{{display:grid;grid-template-columns:150px 1fr;gap:4px 18px;font-size:17px;margin:8px 0 0}} dt{{font-variant:small-caps;letter-spacing:.06em}} dd{{margin:0}}
+"""
+    fields = {
+      "up": [("Scoring", "Violin; [ensemble]"), ("Performances", body_of("up"))],
+      "bio": [("Orchestral", "Terre Haute Symphony Orchestra, <span class='lining'>2005&ndash;2012</span>"),
+              ("Education", "B.S., computer science, minor in music, Rose-Hulman Institute of Technology, <span class='lining'>2012</span>"),
+              ("Residence", "Pittsburgh, PA"), ("Note", BIO_EN + " " + VOICE)],
+      "listen": [("Recordings", body_of("listen"))],
+      "contact": [("Teaching", TEACH), ("Address", EMAIL)],
+    }
+    ents = "".join(f'<section class="ent" id="{k}"><div class="eh"><b>SM {i + 1}</b><h2>{en}</h2><span>{PC["short"]}, {lab(k)}, {PC["sec"][k][1]}</span></div>'
+                   f'<div class="inc">{svg("inc-" + ("upcoming" if k == "up" else k), 30)}</div>'
+                   f'<dl>{"".join(f"<dt>{a}</dt><dd>{b}</dd>" for a, b in fields[k])}</dl></section>' for i, (k, en, _) in enumerate(SECS))
+    body = f"""{switch()}
+<div class="w">
+ <div class="t"><h1>STEPHEN MAYHEW</h1><div class="s">Thematic catalogue of a violinist&rsquo;s work</div></div>
+ {ents}
+ {credit()}
+ <p style="font-size:13px;margin-top:20px">{COPY}</p>
+</div>"""
+    return page("Mayhew: Violin (Urtext) · 13 Catalogue", css, body)
+
+# ================================================================== 14 running staff
+def opt14():
+    css = COMMON + f"""
+body{{background:{PAPER}}}
+.hero{{padding:110px 56px 30px}}
+.hero .sv{{width:100%}} .hero .sv svg{{width:100%!important;height:auto!important}}
+.rh{{position:fixed;top:20px;left:28px;font-size:16px;letter-spacing:.16em;z-index:20}}
+h1{{font-weight:500;font-size:44px;margin:30px 0 0 0;letter-spacing:.02em}}
+.hero .cr{{max-width:900px}}
+.sys{{display:grid;grid-template-columns:300px 1fr;gap:46px;padding:34px 56px;border-top:1px solid #ddd6c7}}
+.sys .m h2{{font-weight:500;font-size:24px;margin:0 0 10px}} .sys .m .lab{{font-size:15px;opacity:.8;margin-bottom:8px}}
+.sys .b{{max-width:720px}}
+"""
+    rows = "".join(f'<section class="sys" id="{k}"><div class="m"><h2>{en}</h2><div class="lab">{lab(k)}, {PC["sec"][k][1]}</div>'
+                   f'{svg("inc-" + ("upcoming" if k == "up" else k), 22)}</div><div class="b">{body_of(k)}</div></section>' for k, en, _ in SECS)
+    body = f"""{switch()}
+<div class="rh">STEPHEN MAYHEW &middot; VIOLIN</div>
+<header class="hero"><div class="sv">{svg("theme", 60)}</div><h1>Stephen Mayhew</h1><div class="cr">{credit(PC["head"] + ".")}</div></header>
+{rows}
+<p style="font-size:13px;padding:20px 56px">{COPY}</p>"""
+    return page("Mayhew: Violin (Urtext) · 14 Running staff", css, body)
+
+# ================================================================== 15 one bar on blue
+def opt15():
+    css = COMMON + f"""
+body{{background:{PAPER}}}
+.hero{{background:{BLUE};height:100vh;min-height:640px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#f3efe4;position:relative}}
+.hero .bar svg, .hero .bar svg *{{fill:#f3efe4;stroke:#f3efe4;color:#f3efe4}}
+.hero h1{{font-weight:500;font-size:30px;letter-spacing:.42em;padding-left:.42em;margin:46px 0 6px}}
+.hero .s{{font-size:16px;letter-spacing:.24em;padding-left:.24em;opacity:.85}}
+.hero .cr{{position:absolute;bottom:26px;left:0;right:0;text-align:center}} .hero .cr p{{color:#f3efe4;opacity:.75}}
+.w{{width:860px;margin:0 auto;padding:60px 0}}
+section{{padding:26px 0;border-bottom:1px solid #ddd6c7}} section h2{{font-weight:500;font-size:26px;margin:0 0 12px}}
+"""
+    secs = "".join(f'<section id="{k}"><h2>{en}</h2>{body_of(k)}</section>' for k, en, _ in SECS)
+    body = f"""{switch(dark=True)}
+<header class="hero"><div class="bar">{svg("hero", 76)}</div><h1>STEPHEN MAYHEW</h1><div class="s">VIOLIN &middot; PITTSBURGH</div>
+ <div class="cr">{credit("Bar" + ("s 2&ndash;3." if MUSIC == "faure" else " 1, Adagio."))}</div></header>
+<div class="w">{secs}<p style="font-size:13px;margin-top:30px">{COPY}</p></div>"""
+    return page("Mayhew: Violin (Urtext) · 15 One bar", css, body)
+
+OPTS = {1: opt01, 2: opt02, 3: opt03, 4: opt04, 9: opt09, 11: opt11, 12: opt12, 13: opt13, 14: opt14, 15: opt15}  # shortlist; 05-08 and 10 were rejected
 if ONLY:
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "violin.html").write_text(OPTS[int(ONLY)]())
