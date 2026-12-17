@@ -9,7 +9,7 @@ The [Universal NER](https://www.universalner.org/) project hit the ground runnin
 
 For 2024, we've set a target of adding 7 new languages, bringing us to 20 unique languages in the dataset.
 
-While UNER is open to annotations on any UD dataset in any new language, this year we are focusing specifically on the Parallel Universal Dependencies (PUD) datasets. Their parallel nature makes analysis and quality control very nice, and the datasets are a pretty manageable size for annotation.
+While UNER is open to annotations on any UD dataset in any new language, this year we are focusing specifically on the Parallel Universal Dependencies (PUD) datasets. Their parallel nature makes analysis and quality control easier, and the datasets are a pretty manageable size for annotation.
 
 There are [24 PUD datasets](https://github.com/orgs/UniversalDependencies/repositories?language=&q=-PUD&sort=&type=all) (23 unique: 1 is a variant of the Japanese), and we currently have 6 of these datasets annotated already. The remaining languages, in no particular order, are:
 Hindi, Turkish, Thai, Spanish, Polish, Korean, Japanese, Italian, Indonesian, Icelandic, Galician, French, Finnish, Czech, Arabic, Magahi, Bengali.

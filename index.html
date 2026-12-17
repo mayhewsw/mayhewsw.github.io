@@ -1,90 +1,25 @@
 ---
-layout: default
+layout: landing
 title: Home
 ---
 
-<script type="text/javascript">
+<header class="landing-header">
+  <img src="{{ site.baseurl }}/assets/portrait.jpg" class="landing-photo" alt="Stephen Mayhew">
+  <h1 class="landing-name">Stephen Mayhew</h1>
+</header>
 
-  function showthing(id){
-    console.log(id);
-    $( "#" + id ).toggle( "slow", function() {
-      // Animation complete.
-      console.log("done");
-    });
-  };
+<main class="landing-sections">
+  <a class="landing-card landing-cs" href="{{ site.baseurl }}/cs/">
+    <span class="landing-kicker">Computer Scientist</span>
+    <h2>Machine learning &amp; NLP</h2>
+    <p>Machine learning engineer at Duolingo. PhD from Penn on low-resource named entity recognition. Publications, blog, and resume.</p>
+    <span class="landing-more">Enter &rarr;</span>
+  </a>
 
-</script>
-
-<script type="text/javascript" src="https://cdn.jsdelivr.net/gh/pcooksey/bibtex-js/src/bibtex_js.js"></script>
-
-
-
-<style type="text/css">
-  .bib { display: none; }
-  .pub {padding-bottom: 10px}
-  a {cursor: pointer}
-</style>
-
-
-  <div class="row">
-    <div class="col-xs-6 col-md-3">
-      <img src="{{ site.baseurl }}assets/biopic-square-best.jpg" class="img-thumbnail" alt="Headshot" width="300" height="300">
-      <small>Image: Rob Mayhew / <a href="http://www.ashlaureenphoto.com/">ashlaureen photography</a></small>
-    </div>
-
-    <br />
-
-    <p>I'm a machine learning engineer at <a href="https://research.duolingo.com/">Duolingo</a> in Pittsburgh.</p> 
-    
-
-    <p>My PhD is from University of Pennsylvania, with Dan Roth and the <a href="http://cogcomp.org">Cognitive Computation Group</a>. My thesis was on Low-Resource Named Entity Recognition. Previously, I 
-    have been at University of Illinois, Microsoft Research, MIT Lincoln Labs,
-    and Johns Hopkins University.</p>
-
-    Check out my: 
-    <ul>
-        <li><a href="{{ site.baseurl }}/blog/">Blog</a></li>
-        <li><a href="{{ site.baseurl }}assets/resume.pdf">Resume</a></li>
-    </ul>
-
-    <hr>
-
-    <h3>Publications <a href="https://scholar.google.com/citations?user=-uLaJq4AAAAJ">(Google Scholar)</a></h3>
-
-    <bibtex src="https://raw.githubusercontent.com/mayhewsw/mayhewsw.github.io/master/publications.bib"></bibtex>
-    <div id="bibtex_display"></div>
-
-    <div class="bibtex_structure">
-        <div class="sort year" extra="DESC string">
-            <div class="templates"></div>
-        </div>
-    </div>
-    
-    <div class="bibtex_template">
-        <div class="if author" style="font-weight: bold;">
-            <span class="if year">
-            <span class="year"></span>, 
-            </span>
-            <span class="author"></span>
-
-        </div>
-
-        <div style="margin-left: 10px; margin-bottom:10px;">
-            <a class="url">
-                <span class="title"></span>
-            </a>
-            <br />
-            <span class="booktitle"></span>
-        </div>
-    
-    </div>
-
-    <!-- <h3>Unpublished</h3>
-    <div class="pub">
-        Masters Thesis: Trustworthiness and the Importance of Structure<br />
-        <a href="http://cogcomp.org/~mayhew2/papers/Mayhew_Stephen.pdf">(PDF)</a>
-        <a href="http://cogcomp.org/~mayhew2/papers/Mayhew_Stephen.tex">(LaTeX</a> -- <a href="https://github.com/mayhewsw/uiucthesis2014">see here</a> for uiucthesis class)
-    </div> -->
-
-</div>
-
+  <a class="landing-card landing-violin" href="{{ site.baseurl }}/violin/">
+    <span class="landing-kicker">Violinist</span>
+    <h2>Performance &amp; teaching</h2>
+    <p>Concerts, recordings, and ensembles. <!-- TODO: replace with a real one-line violin bio --></p>
+    <span class="landing-more">Enter &rarr;</span>
+  </a>
+</main>
