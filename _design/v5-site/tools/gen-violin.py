@@ -94,7 +94,7 @@ BIO_FR = ("Stephen Mayhew est violoniste et vit à Pittsburgh. De 2005 à 2012, 
           "en 2012, il est diplômé du Rose-Hulman Institute of Technology (B.S. en informatique, mineure en musique). "
           "Le jour, il est ingénieur en apprentissage automatique chez Duolingo.")
 VOICE = "[One sentence in your own voice: what you play, who you play with, and what draws you to it.]"
-TEACH = "[Who you teach, where, and how to enquire about lessons or engagements.]"
+TEACH = "[How to get in touch about performances.]"   # Stephen does not teach
 EMAIL = "[email address]"
 COPY = "&copy; 2026 Stephen Mayhew"
 
@@ -132,8 +132,8 @@ body{{background:{BLUE}}}
   <span class="ur">URTEXT</span>
   <h1>MAYHEW</h1>
   <div class="fn">STEPHEN</div>
-  <div class="work">Concerts &middot; Chamber music &middot; Teaching</div>
-  <div class="inst">CONCERTS &middot; MUSIQUE DE CHAMBRE &middot; ENSEIGNEMENT</div>
+  <div class="work">Concerts &middot; Chamber music &middot; Recordings</div>
+  <div class="inst">CONCERTS &middot; MUSIQUE DE CHAMBRE &middot; ENREGISTREMENTS</div>
   <div class="credits">Violin / Violon<br>Fingering and bowing / Doigtés et coups d&rsquo;archet<br><span class="sc">Stephen Mayhew</span></div>
  </div>
  <div class="foot"><span>EDITION MAYHEW</span><span>SM 1</span></div>
@@ -152,7 +152,7 @@ body{{background:{BLUE}}}
   {rows}
   <h2 style="margin-top:60px">Recordings</h2><div class="tri">LISTEN &nbsp;&middot;&nbsp; ÉCOUTER</div>
   {recs}
-  <h2 style="margin-top:60px">Teaching &middot; Contact</h2><div class="tri">CONTACT</div>
+  <h2 style="margin-top:60px">Contact</h2><div class="tri">CONTACT</div>
   <p style="text-align:center">{TEACH}<br>{EMAIL}</p>
   <p class="copy">{COPY} &middot; Edition Mayhew SM 1 &middot; All rights reserved / Tous droits réservés</p>
  </section>
@@ -234,7 +234,7 @@ section{{margin-top:34px;scroll-margin-top:20px}}
 <div class="part" id="top">
  <div class="top"><span class="vl">VIOLINO</span><span style="font-size:15px">Edition Mayhew SM 3</span></div>
  <div class="t">Stephen Mayhew</div>
- <div class="tsub">Concerts &middot; chamber music &middot; teaching &middot; <span class="lining">Pittsburgh, PA</span></div>
+ <div class="tsub">Concerts &middot; chamber music &middot; <span class="lining">Pittsburgh, PA</span></div>
  <nav class="reh" aria-label="Rehearsal letters"><a href="#A" aria-label="A, upcoming">A</a><a href="#B" aria-label="B, biography">B</a><a href="#C" aria-label="C, listen">C</a><a href="#D" aria-label="D, contact">D</a></nav>
  <div style="display:flex;justify-content:center">{svg("theme", 40)}</div>
  <div style="text-align:center">{credit()}</div>
@@ -322,16 +322,16 @@ h1{{text-align:center;font-weight:500;font-size:48px;margin:0;line-height:1.1}}
 
 # ------------------------------------------------------------------ round 5: new home-page ideas (11-15)
 # No "Upcoming": few concerts are announced. Photos, biography, recordings, contact.
-VIDEO = "YqLzZbpvyS8"   # Telemann, Fantasia No. 10 in D major, TWV 40:23 (to be confirmed by Stephen)
+VIDEO = "YqLzZbpvyS8"   # Stephen plays Telemann, Fantasia No. 10 in D major, TWV 40:23 (confirmed; posted by David McWilliams)
 VIDEO_CAP = ("G. P. Telemann, Fantasia No. 10 in D major for violin without bass, TWV 40:23: "
-             "<i>Presto</i>, <i>Largo</i>, <i>Allegro</i>. [Year, venue.]")
+             "<i>Presto</i>, <i>Largo</i>, <i>Allegro</i>. Stephen Mayhew, violin. [Year, venue.]")
 LINKS = [("YouTube", "https://www.youtube.com/@mayhewsw"), ("SoundCloud", "#"), ("[Other recordings]", "#")]
 INC = {"photos": "inc-upcoming", "bio": "inc-bio", "listen": "inc-listen", "contact": "inc-contact"}
 PSEC = lambda k: PC["sec"]["up" if k == "photos" else k]
 def plab(k):
     t = PSEC(k)[0]
     return f"<i>{t}</i>" if PC["lyric"] else t
-SECS = [("photos", "Photos", "Photos"), ("bio", "Biography", "Biographie"),
+SECS = [("bio", "Biography", "Biographie"),
         ("listen", "Listen", "Écouter"), ("contact", "Contact", "Contact")]
 def body_of(k):
     if k == "photos":
@@ -348,7 +348,7 @@ def body_of(k):
 COMMON = """
 .ln{margin:6px 0}
 .bio{display:grid;grid-template-columns:190px 1fr;gap:26px;align-items:start} .bio img{width:190px;filter:grayscale(1)}
-.ph{display:grid;grid-template-columns:repeat(4,1fr);gap:12px} .ph img,.ph .slot{width:100%;aspect-ratio:4/5;object-fit:cover}
+.ph{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:0 0 10px} .ph img,.ph .slot{width:100%;aspect-ratio:4/5;object-fit:cover}
 .ph img{filter:grayscale(1)} .ph .slot{border:1px solid currentColor;display:flex;align-items:center;justify-content:center;font-style:italic;opacity:.6}
 .vid{position:relative;aspect-ratio:16/9;max-width:820px} .vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .vcap{font-size:16px;margin:10px 0 4px} .links{font-size:17px;letter-spacing:.03em}
@@ -381,6 +381,7 @@ section h2{{font-weight:500;font-size:26px;margin:0}} section .fr{{font-style:it
  <div class="head">{svg("theme", 40)}</div>
  <div class="cr">{credit(PC["head"] + ".")}</div>
  <nav class="toc" aria-label="Sections">{"".join(f'<a href="#{k}">{en}</a>' for k, en, _ in SECS)}</nav>
+ <div style="margin-top:30px">{body_of("photos")}</div>
  {secs}
  <div class="foot"><span>{COPY}</span><span>SM 11</span></div>
 </div>"""
@@ -407,6 +408,7 @@ h1{{font-weight:500;font-size:64px;margin:0;line-height:1}}
 <div class="w">
  <header><h1>Stephen Mayhew</h1><div class="who">Violin<br><span class="lining">Pittsburgh, PA</span></div></header>
  {credit("Each movement opens with a passage from it.")}
+ <div style="margin-top:34px">{body_of("photos")}</div>
  {mvs}
  <p style="font-size:13px;margin-top:30px">{COPY}</p>
 </div>"""
@@ -431,7 +433,7 @@ dl{{display:grid;grid-template-columns:150px 1fr;gap:4px 18px;font-size:17px;mar
               ("Education", "B.S., computer science, minor in music, Rose-Hulman Institute of Technology, <span class='lining'>2012</span>"),
               ("Residence", "Pittsburgh, PA"), ("Note", BIO_EN + " " + VOICE)],
       "listen": [("Recording", body_of("listen"))],
-      "contact": [("Teaching", TEACH), ("Address", EMAIL)],
+      "contact": [("Engagements", TEACH), ("Address", EMAIL)],
     }
     ents = "".join(f'<section class="ent" id="{k}"><div class="eh"><b>SM {i + 1}</b><h2>{en}</h2><span>{PC["short"]}, {plab(k)}, {PSEC(k)[1]}</span></div>'
                    f'<div class="inc">{svg(INC[k], 30)}</div>'
@@ -439,6 +441,7 @@ dl{{display:grid;grid-template-columns:150px 1fr;gap:4px 18px;font-size:17px;mar
     body = f"""{switch()}
 <div class="w">
  <div class="t"><h1>STEPHEN MAYHEW</h1><div class="s">Thematic catalogue of a violinist&rsquo;s work</div></div>
+ <div style="margin-top:34px">{body_of("photos")}</div>
  {ents}
  {credit()}
  <p style="font-size:13px;margin-top:20px">{COPY}</p>
@@ -463,6 +466,7 @@ h1{{font-weight:500;font-size:44px;margin:30px 0 0 0;letter-spacing:.02em}}
     body = f"""{switch()}
 <div class="rh">STEPHEN MAYHEW &middot; VIOLIN</div>
 <header class="hero"><div class="sv">{svg("theme", 60)}</div><h1>Stephen Mayhew</h1><div class="cr">{credit(PC["head"] + ".")}</div></header>
+<div style="padding:10px 56px 24px">{body_of("photos")}</div>
 {rows}
 <p style="font-size:13px;padding:20px 56px">{COPY}</p>"""
     return page("Mayhew: Violin (Urtext) · 14 Running staff", css, body)
@@ -483,7 +487,7 @@ section{{padding:26px 0;border-bottom:1px solid #ddd6c7}} section h2{{font-weigh
     body = f"""{switch(dark=True)}
 <header class="hero"><div class="bar">{svg("hero", 76)}</div><h1>STEPHEN MAYHEW</h1><div class="s">VIOLIN &middot; PITTSBURGH</div>
  <div class="cr">{credit("Bar" + ("s 2&ndash;3." if MUSIC == "faure" else " 1, Adagio."))}</div></header>
-<div class="w">{secs}<p style="font-size:13px;margin-top:30px">{COPY}</p></div>"""
+<div class="w"><div style="margin:10px 0 16px">{body_of("photos")}</div>{secs}<p style="font-size:13px;margin-top:30px">{COPY}</p></div>"""
     return page("Mayhew: Violin (Urtext) · 15 One bar", css, body)
 
 OPTS = {1: opt01, 2: opt02, 3: opt03, 4: opt04, 9: opt09, 11: opt11, 12: opt12, 13: opt13, 14: opt14, 15: opt15}  # shortlist; 05-08 and 10 were rejected
