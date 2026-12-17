@@ -331,7 +331,9 @@ INC = {"notes": "inc-upcoming", "bio": "inc-bio", "listen": "inc-listen", "conta
 PSEC = lambda k: PC["sec"]["up" if k in ("photos", "notes") else k]
 # Blog posts on music (a Jekyll category on the real site). Titles in [brackets] are placeholders.
 POSTS = [("[Date]", "Why the viola should be in a different clef", "[One line: the outrageous idea, in brief.]"),
-         ("[Date]", "[Next post]", "")]
+         ("[Date]", "Every Golden Scale",
+          "An iPad and iPhone app that plays scales and arpeggios along with you, for intonation practice. "
+          "<a href='https://apps.apple.com/us/app/every-golden-scale/id6804267323'>App Store</a>.")]
 def plab(k):
     t = PSEC(k)[0]
     return f"<i>{t}</i>" if PC["lyric"] else t
@@ -345,8 +347,8 @@ def body_of(k):
                 f"<div><p style='margin-top:0'>{BIO_EN}</p><p>{VOICE}</p></div></div>"
                 f"<div style='margin-top:26px'>{body_of('photos')}</div>")
     if k == "notes":
-        return "".join(f"<a class='post' href='#'><span class='d lining'>{d}</span><span class='pt'>{t}</span>"
-                       f"{f'<span class=dek>{x}</span>' if x else ''}</a>" for d, t, x in POSTS)
+        return "".join(f"<div class='post'><span class='d lining'>{d}</span><a class='pt' href='#'>{t}</a>"
+                       f"{f'<span class=dek>{x}</span>' if x else ''}</div>" for d, t, x in POSTS)
     if k == "listen":
         return (f"<div class='vid'><iframe src='https://www.youtube-nocookie.com/embed/{VIDEO}' loading='lazy' "
                 f"title='Telemann, Fantasia No. 10 in D major, played by Stephen Mayhew' allow='encrypted-media; picture-in-picture' allowfullscreen></iframe></div>"
@@ -361,7 +363,7 @@ COMMON = """
 .vid{position:relative;aspect-ratio:16/9;max-width:820px} .vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .vcap{font-size:16px;margin:10px 0 4px}
 .post{display:grid;grid-template-columns:110px 1fr;column-gap:18px;padding:10px 0;border-bottom:1px solid #ddd6c7;text-decoration:none}
-.post .pt{font-size:21px} .post .dek{grid-column:2;font-style:italic;font-size:16px;opacity:.8} .post:hover .pt{text-decoration:underline} .links{font-size:17px;letter-spacing:.03em}
+.post .pt{font-size:21px;text-decoration:none} .post .dek{grid-column:2;font-style:italic;font-size:16px;opacity:.8} .post .pt:hover{text-decoration:underline} .links{font-size:17px;letter-spacing:.03em}
 """
 
 # ================================================================== 11 blue edition: the cover colour carries the page
