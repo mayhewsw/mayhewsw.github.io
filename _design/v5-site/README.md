@@ -5,8 +5,8 @@ The three pieces wired together as one site:
 | Page | What it is | Built from |
 | --- | --- | --- |
 | `index.html` | Main door: the v1 "classic" split. The left half is violin (photo plus the M-A-Y-H-E-W motif engraved in gold); the right half is computer science (a faint ghost of the paper's title block). The hovered half widens; on phones the halves stack. The name's colour inverts across the seam (`mix-blend-mode: difference`). | `tools/home.py` |
-| `violin.html` | The Urtext violin side. **Option 01 (Cover) is a placeholder until one is chosen.** | `tools/gen-violin.py` (v4) |
-| `research.html`, `research-phone.html` | The NeurIPS paper research side. | `tools/gen-research.py` + `tools/lines.py` (v3) |
+| `violin.html` | The Urtext violin side. **Option 01 (Cover) is a placeholder until one is chosen from the shortlist 01, 02, 03, 04, 09.** | `tools/gen-violin.py` (v4) |
+| `research.html`, `research-phone.html` | The NeurIPS paper research side. | `tools/gen-research.py` (v3, camera-ready only: the Submission toggle and its line numbers were removed after review) |
 
 Navigation: the door links to both sides. Each side has a violin | research switch and a link back home: "← home" on the violin side, "← Stephen Mayhew" in the research side's toolbar. No page uses JavaScript.
 
@@ -15,5 +15,9 @@ Navigation: the door links to both sides. Each side has a violin | research swit
     python3 tools/home.py . ../../assets tools/svg/motif-gold.svg
     python3 tools/gen-research.py ../.. /tmp/r ../../assets violin.html index.html
     mv /tmp/r/paper.html research.html; mv /tmp/r/paper-phone.html research-phone.html
-    python3 tools/lines.py "$PWD/research.html" 1440; python3 tools/lines.py "$PWD/research-phone.html" 390
-    python3 tools/gen-violin.py . ../../assets research.html index.html 01   # 01-10 picks the violin option
+    python3 tools/gen-violin.py . ../../assets research.html index.html 01   # picks the violin option: shortlist 01, 02, 03, 04, 09
+
+## Review notes (round 1)
+
+- Research side: drop the Camera-ready/Submission toggle; camera-ready only.
+- Violin side: options 05, 06, 07, 08 and 10 are out. Avoid a fake gutter shadow between two pages (06, 07), and avoid a fermata over the name (08): it reads as "at rest".

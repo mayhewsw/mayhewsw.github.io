@@ -2,7 +2,7 @@
 """Generate the NeurIPS-paper research page from the repo's publications.bib and _posts.
 
 usage: gen.py REPO OUT_DIR ASSET_PREFIX VIOLIN_HREF
-writes OUT_DIR/paper.html and OUT_DIR/paper-phone.html (line numbers added later by lines.py)
+writes OUT_DIR/paper.html and OUT_DIR/paper-phone.html 
 """
 import html, json, re, sys
 from pathlib import Path
@@ -244,16 +244,10 @@ CSS = r"""
 *{box-sizing:border-box}
 html,body{margin:0}
 body{background:#3b3d40;font-family:var(--rm);color:#000}
-.mode{position:absolute;opacity:0;pointer-events:none}
 .bar{position:sticky;top:0;z-index:10;height:48px;display:flex;align-items:center;gap:18px;padding:0 20px;background:#2a2b2e;color:#e6e6e6;font:13px/1 var(--sf);border-bottom:1px solid #1c1d1f}
 .bar .doc{font-family:var(--rm);font-size:15px;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .bar .doc b{font-weight:700}
 .bar .doc a.home{color:#c9cacd;text-decoration:none}.bar .doc a.home:hover{color:#fff}
-.seg{display:inline-flex;border:1px solid #5d6066;border-radius:3px;overflow:hidden}
-.seg label{display:inline-flex;align-items:center;min-height:30px;padding:0 11px;cursor:pointer;color:#c9cacd;white-space:nowrap}
-.seg label+label{border-left:1px solid #5d6066}
-body:not(:has(#m-sub:checked)) label[for=m-cr], body:has(#m-sub:checked) label[for=m-sub]{background:#e6e6e6;color:#111}
-.mode:focus-visible + .mode + .bar .seg, .mode:focus-visible + .bar .seg{outline:2px solid #8ab4ff;outline-offset:2px}
 .switch{margin-left:auto;display:flex;gap:4px;font:15px/1 var(--rm)}
 .switch a{display:inline-flex;align-items:center;min-height:30px;padding:0 8px;color:#c9cacd;text-decoration:none}
 .switch a:hover{color:#fff}
@@ -280,9 +274,6 @@ body:not(:has(#m-sub:checked)) label[for=m-cr], body:has(#m-sub:checked) label[f
 .authors{display:grid;margin-top:calc(27.16*var(--pt));text-align:center;hyphens:manual}
 .author{grid-area:1/1}
 .author .name{font-weight:700}
-.author.anon{visibility:hidden}
-body:has(#m-sub:checked) .author.anon{visibility:visible}
-body:has(#m-sub:checked) .author.real{visibility:hidden}
 .paper .abstract>h2{display:block;margin:calc(28.18*var(--pt)) 0 0;font-size:calc(12*var(--pt));line-height:calc(14*var(--pt));font-weight:700;text-align:center}
 .abstract>p{margin:calc(11.9*var(--pt)) calc(36*var(--pt)) 0}
 .paper h2{display:flex;column-gap:1em;font-size:calc(12*var(--pt));line-height:calc(14*var(--pt));margin:calc(15.35*var(--pt)) 0 calc(11.4*var(--pt));font-weight:700;text-align:left;hyphens:manual}
@@ -325,9 +316,6 @@ table.booktabs .r{text-align:right}
 .fnmark{display:inline-block;width:1.8em;text-align:right}
 .fnmark sup,sup.fn{font-size:.75em;vertical-align:.55em;line-height:0}
 .notice{margin-top:calc(20*var(--pt));font-size:calc(8*var(--pt));line-height:calc(9.5*var(--pt))}
-.notice .sub{display:none}
-body:has(#m-sub:checked) .notice .sub{display:inline}
-body:has(#m-sub:checked) .notice .cr{display:none}
 .pageno{text-align:center;margin-top:calc(30*var(--pt));font-size:calc(10*var(--pt))}
 .citewrap{white-space:nowrap}
 .cite{position:relative}
@@ -337,12 +325,6 @@ body:has(#m-sub:checked) .notice .cr{display:none}
 .ans-yes{color:#0000ff}.ans-no{color:#ff8000}.ans-na{color:#808080}
 .check .q{display:block}
 .paper .applist{text-align:left;hyphens:manual}
-.lns{position:absolute;top:0;right:calc(100% + 10*var(--pt));width:40px;display:none;font:calc(6*var(--pt))/1 var(--sf);text-align:right;font-variant-numeric:tabular-nums;text-align:right}
-.lns span{position:absolute;right:0}
-body:has(#m-sub:checked) .lns{display:block}
-.mark-anon{display:none}
-body:has(#m-sub:checked) .mark-real{display:none}
-body:has(#m-sub:checked) .mark-anon{display:inline}
 """
 
 PHONE_CSS = r"""
@@ -353,13 +335,11 @@ body{background:#3b3d40}
 .phone .paper .abstract>p{text-align:justify}
 .phone .bar{position:sticky;height:auto;flex-wrap:wrap;gap:8px 10px;padding:10px 12px}
 .phone .bar .doc{flex-basis:100%;font-size:14px}
-.phone .seg label{min-height:44px;padding:0 10px}
 .phone .switch a,.phone .switch span[aria-current]{min-height:44px}
 .phone .sheet{padding:calc(26*var(--pt)) calc(14*var(--pt)) calc(22*var(--pt)) calc(26*var(--pt));margin:12px 8px 24px;box-shadow:0 2px 10px rgba(0,0,0,.4)}
 .phone .abstract>p{margin-left:calc(10*var(--pt));margin-right:calc(10*var(--pt))}
 .phone .paper ul,.phone .paper ol{padding-left:calc(20*var(--pt))}
 .phone .refs ol{padding-left:calc(20*var(--pt))}
-.phone .lns{right:calc(100% + 4*var(--pt))}
 .phone .paper .wrapfig{float:none;width:62%;margin:calc(10*var(--pt)) auto 0}
 .phone .paper .wrapfig figcaption{text-align:center}
 .phone .card{width:250px}
@@ -400,28 +380,23 @@ def page(phone):
               f'<figcaption><span class="caption-label">Figure 1:</span> The author, 2016.</figcaption></figure>')
     s = n_last = LAST_SEC
     body = f'''
-<input class="mode" type="radio" name="mode" id="m-cr" checked>
-<input class="mode" type="radio" name="mode" id="m-sub">
 <header class="bar">
   <span class="doc">{(f'<a class="home" href="{HOME}" title="Home">&larr; Stephen Mayhew</a> &nbsp;&middot;&nbsp; ' if HOME else "")}<b>mayhew.pdf</b> &nbsp;Stephen Mayhew: Computer Scientist</span>
-  <span class="seg" role="group" aria-label="Version"><label for="m-cr">Camera-ready</label><label for="m-sub">Submission</label></span>
   <nav class="switch" aria-label="Side"><a href="{VIOLIN}">violin</a><span class="sep">|</span><span aria-current="page">research</span></nav>
 </header>
 <main class="viewer">
 {outline}
 <div class="sheet">
 <article class="paper" lang="en" id="paper">
-<div class="lns" aria-hidden="true"></div>
 <header class="title-box">
 <h1>Stephen Mayhew: Computer Scientist</h1>
 <div class="authors">
 <div class="author real"><div class="name">Stephen Mayhew<a class="ref" href="#fn-star"><sup class="fn">&lowast;</sup></a></div><div>Duolingo</div><div>Pittsburgh, PA</div><div class="tt">github.com/mayhewsw</div></div>
-<div class="author anon" aria-hidden="true"><div class="name">Anonymous Author(s)</div><div>Affiliation</div><div>Address</div><div class="tt">email</div></div>
 </div>
 </header>
 <section class="abstract">
 <h2>Abstract</h2>
-<p><span class="mark-real">Stephen Mayhew</span><span class="mark-anon">The author</span> is a machine learning engineer at Duolingo in Pittsburgh. He received his PhD in computer science from the University of Pennsylvania, advised by Dan Roth, with a thesis on low-resource named entity recognition. His research covers natural language processing, especially named entity recognition, transliteration, and multilingual and cross-lingual methods for languages with little data. Before Duolingo he worked at the University of Illinois, Microsoft Research, MIT Lincoln Laboratory and Johns Hopkins University. He also plays the violin, which is the subject of a companion paper.</p>
+<p><span class="mark-real">Stephen Mayhew</span> is a machine learning engineer at Duolingo in Pittsburgh. He received his PhD in computer science from the University of Pennsylvania, advised by Dan Roth, with a thesis on low-resource named entity recognition. His research covers natural language processing, especially named entity recognition, transliteration, and multilingual and cross-lingual methods for languages with little data. Before Duolingo he worked at the University of Illinois, Microsoft Research, MIT Lincoln Laboratory and Johns Hopkins University. He also plays the violin, which is the subject of a companion paper.</p>
 </section>
 <section id="intro">
 <h2><span class="secnum">1</span><span>Introduction</span></h2>
@@ -438,14 +413,13 @@ def page(phone):
 </ul>
 </section>
 <footer>
-<div class="footnotes"><p id="fn-star"><span class="fnmark"><sup>&lowast;</sup></span><span class="mark-real">Also a violinist: Terre Haute Symphony Orchestra, 2005&ndash;2012. The companion paper is at <a class="url" href="{VIOLIN}">violin</a>.</span><span class="mark-anon">Use footnote for providing further information about author (webpage, alternative address).</span></p></div>
-<p class="notice"><span class="cr">Homepage. Continuously revised.</span><span class="sub">Submitted to the Internet. Do not distribute.</span></p>
+<div class="footnotes"><p id="fn-star"><span class="fnmark"><sup>&lowast;</sup></span><span class="mark-real">Also a violinist: Terre Haute Symphony Orchestra, 2005&ndash;2012. The companion paper is at <a class="url" href="{VIOLIN}">violin</a>.</span></p></div>
+<p class="notice"><span class="cr">Homepage. Continuously revised.</span></p>
 </footer>
 </article>
 </div>
 <div class="sheet">
 <article class="paper" lang="en">
-<div class="lns" aria-hidden="true"></div>
 {contents}
 <section id="related">
 <h2><span class="secnum">2</span><span>Related work</span></h2>
@@ -458,7 +432,7 @@ def page(phone):
 </section>
 <section id="ack">
 <h2><span>Acknowledgments and Disclosure of Funding</span></h2>
-<p><span class="mark-real">Figure&nbsp;<a class="ref" href="#intro">1</a>: Rob Mayhew / ashlaureen photography.</span><span class="mark-anon">Acknowledgments are withheld for anonymity.</span> This homepage received no external funding.</p>
+<p><span class="mark-real">Figure&nbsp;<a class="ref" href="#intro">1</a>: Rob Mayhew / ashlaureen photography.</span> This homepage received no external funding.</p>
 </section>
 <section id="refs" class="refsec">
 <h2><span>References</span></h2>

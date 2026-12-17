@@ -10,16 +10,10 @@
 *{box-sizing:border-box}
 html,body{margin:0}
 body{background:#3b3d40;font-family:var(--rm);color:#000}
-.mode{position:absolute;opacity:0;pointer-events:none}
 .bar{position:sticky;top:0;z-index:10;height:48px;display:flex;align-items:center;gap:18px;padding:0 20px;background:#2a2b2e;color:#e6e6e6;font:13px/1 var(--sf);border-bottom:1px solid #1c1d1f}
 .bar .doc{font-family:var(--rm);font-size:15px;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .bar .doc b{font-weight:700}
 .bar .doc a.home{color:#c9cacd;text-decoration:none}.bar .doc a.home:hover{color:#fff}
-.seg{display:inline-flex;border:1px solid #5d6066;border-radius:3px;overflow:hidden}
-.seg label{display:inline-flex;align-items:center;min-height:30px;padding:0 11px;cursor:pointer;color:#c9cacd;white-space:nowrap}
-.seg label+label{border-left:1px solid #5d6066}
-body:not(:has(#m-sub:checked)) label[for=m-cr], body:has(#m-sub:checked) label[for=m-sub]{background:#e6e6e6;color:#111}
-.mode:focus-visible + .mode + .bar .seg, .mode:focus-visible + .bar .seg{outline:2px solid #8ab4ff;outline-offset:2px}
 .switch{margin-left:auto;display:flex;gap:4px;font:15px/1 var(--rm)}
 .switch a{display:inline-flex;align-items:center;min-height:30px;padding:0 8px;color:#c9cacd;text-decoration:none}
 .switch a:hover{color:#fff}
@@ -46,9 +40,6 @@ body:not(:has(#m-sub:checked)) label[for=m-cr], body:has(#m-sub:checked) label[f
 .authors{display:grid;margin-top:calc(27.16*var(--pt));text-align:center;hyphens:manual}
 .author{grid-area:1/1}
 .author .name{font-weight:700}
-.author.anon{visibility:hidden}
-body:has(#m-sub:checked) .author.anon{visibility:visible}
-body:has(#m-sub:checked) .author.real{visibility:hidden}
 .paper .abstract>h2{display:block;margin:calc(28.18*var(--pt)) 0 0;font-size:calc(12*var(--pt));line-height:calc(14*var(--pt));font-weight:700;text-align:center}
 .abstract>p{margin:calc(11.9*var(--pt)) calc(36*var(--pt)) 0}
 .paper h2{display:flex;column-gap:1em;font-size:calc(12*var(--pt));line-height:calc(14*var(--pt));margin:calc(15.35*var(--pt)) 0 calc(11.4*var(--pt));font-weight:700;text-align:left;hyphens:manual}
@@ -91,9 +82,6 @@ table.booktabs .r{text-align:right}
 .fnmark{display:inline-block;width:1.8em;text-align:right}
 .fnmark sup,sup.fn{font-size:.75em;vertical-align:.55em;line-height:0}
 .notice{margin-top:calc(20*var(--pt));font-size:calc(8*var(--pt));line-height:calc(9.5*var(--pt))}
-.notice .sub{display:none}
-body:has(#m-sub:checked) .notice .sub{display:inline}
-body:has(#m-sub:checked) .notice .cr{display:none}
 .pageno{text-align:center;margin-top:calc(30*var(--pt));font-size:calc(10*var(--pt))}
 .citewrap{white-space:nowrap}
 .cite{position:relative}
@@ -103,38 +91,27 @@ body:has(#m-sub:checked) .notice .cr{display:none}
 .ans-yes{color:#0000ff}.ans-no{color:#ff8000}.ans-na{color:#808080}
 .check .q{display:block}
 .paper .applist{text-align:left;hyphens:manual}
-.lns{position:absolute;top:0;right:calc(100% + 10*var(--pt));width:40px;display:none;font:calc(6*var(--pt))/1 var(--sf);text-align:right;font-variant-numeric:tabular-nums;text-align:right}
-.lns span{position:absolute;right:0}
-body:has(#m-sub:checked) .lns{display:block}
-.mark-anon{display:none}
-body:has(#m-sub:checked) .mark-real{display:none}
-body:has(#m-sub:checked) .mark-anon{display:inline}
 </style>
 </head>
 <body>
 
-<input class="mode" type="radio" name="mode" id="m-cr" checked>
-<input class="mode" type="radio" name="mode" id="m-sub">
 <header class="bar">
   <span class="doc"><a class="home" href="index.html" title="Home">&larr; Stephen Mayhew</a> &nbsp;&middot;&nbsp; <b>mayhew.pdf</b> &nbsp;Stephen Mayhew: Computer Scientist</span>
-  <span class="seg" role="group" aria-label="Version"><label for="m-cr">Camera-ready</label><label for="m-sub">Submission</label></span>
   <nav class="switch" aria-label="Side"><a href="violin.html">violin</a><span class="sep">|</span><span aria-current="page">research</span></nav>
 </header>
 <main class="viewer">
 <nav class="outline" aria-label="Outline"><p class="h">Outline</p><a href="#intro"><span>1</span><span>Introduction</span></a><a href="#related"><span>2</span><span>Related work</span></a><a href="#s3"><span>3</span><span>Three letters, two letters, one letter?</span></a><a href="#s4"><span>4</span><span>Universal NER -- The next steps</span></a><a href="#s5"><span>5</span><span>What&#x27;s the big deal with LLaMa and Alpaca?</span></a><a href="#s6"><span>6</span><span>ACL Reference Age</span></a><a href="#s7"><span>7</span><span>NLP Conference Rankings</span></a><a href="#s8"><span>8</span><span>Visualizing CoNLL NER Embeddings</span></a><a href="#s9"><span>9</span><span>Multilingual Data Stats</span></a><a href="#s10"><span>10</span><span>XNLI, Cross-lingual Natural Language Inference</span></a><a href="#conclusion"><span>11</span><span>Conclusion</span></a><a href="#refs"><span></span><span>References</span></a><a href="#appA"><span>A</span><span>Additional sections</span></a><a href="#appB"><span>B</span><span>Additional results</span></a><a href="#checklist"><span></span><span>Paper checklist</span></a></nav>
 <div class="sheet">
 <article class="paper" lang="en" id="paper">
-<div class="lns" aria-hidden="true"><span style="top:294.5px">1</span><span style="top:313.1px">2</span><span style="top:331.7px">3</span><span style="top:350.4px">4</span><span style="top:369.0px">5</span><span style="top:387.6px">6</span><span style="top:406.2px">7</span><span style="top:424.8px">8</span><span style="top:443.4px">9</span><span style="top:499.9px">10</span><span style="top:539.8px">11</span><span style="top:558.4px">12</span><span style="top:577.0px">13</span><span style="top:595.6px">14</span><span style="top:614.2px">15</span><span style="top:632.8px">16</span><span style="top:651.4px">17</span><span style="top:679.4px">18</span><span style="top:698.0px">19</span><span style="top:716.6px">20</span><span style="top:735.2px">21</span><span style="top:753.8px">22</span><span style="top:772.4px">23</span><span style="top:791.0px">24</span><span style="top:809.6px">25</span><span style="top:828.3px">26</span><span style="top:846.9px">27</span><span style="top:866.5px">28</span><span style="top:894.4px">29</span><span style="top:913.0px">30</span><span style="top:1124.3px">31</span><span style="top:1159.0px">32</span><span style="top:1177.6px">33</span><span style="top:1203.0px">34</span><span style="top:1221.6px">35</span><span style="top:1247.1px">36</span><span style="top:1266.7px">37</span></div>
 <header class="title-box">
 <h1>Stephen Mayhew: Computer Scientist</h1>
 <div class="authors">
 <div class="author real"><div class="name">Stephen Mayhew<a class="ref" href="#fn-star"><sup class="fn">&lowast;</sup></a></div><div>Duolingo</div><div>Pittsburgh, PA</div><div class="tt">github.com/mayhewsw</div></div>
-<div class="author anon" aria-hidden="true"><div class="name">Anonymous Author(s)</div><div>Affiliation</div><div>Address</div><div class="tt">email</div></div>
 </div>
 </header>
 <section class="abstract">
 <h2>Abstract</h2>
-<p><span class="mark-real">Stephen Mayhew</span><span class="mark-anon">The author</span> is a machine learning engineer at Duolingo in Pittsburgh. He received his PhD in computer science from the University of Pennsylvania, advised by Dan Roth, with a thesis on low-resource named entity recognition. His research covers natural language processing, especially named entity recognition, transliteration, and multilingual and cross-lingual methods for languages with little data. Before Duolingo he worked at the University of Illinois, Microsoft Research, MIT Lincoln Laboratory and Johns Hopkins University. He also plays the violin, which is the subject of a companion paper.</p>
+<p><span class="mark-real">Stephen Mayhew</span> is a machine learning engineer at Duolingo in Pittsburgh. He received his PhD in computer science from the University of Pennsylvania, advised by Dan Roth, with a thesis on low-resource named entity recognition. His research covers natural language processing, especially named entity recognition, transliteration, and multilingual and cross-lingual methods for languages with little data. Before Duolingo he worked at the University of Illinois, Microsoft Research, MIT Lincoln Laboratory and Johns Hopkins University. He also plays the violin, which is the subject of a companion paper.</p>
 </section>
 <section id="intro">
 <h2><span class="secnum">1</span><span>Introduction</span></h2>
@@ -151,14 +128,13 @@ body:has(#m-sub:checked) .mark-anon{display:inline}
 </ul>
 </section>
 <footer>
-<div class="footnotes"><p id="fn-star"><span class="fnmark"><sup>&lowast;</sup></span><span class="mark-real">Also a violinist: Terre Haute Symphony Orchestra, 2005&ndash;2012. The companion paper is at <a class="url" href="violin.html">violin</a>.</span><span class="mark-anon">Use footnote for providing further information about author (webpage, alternative address).</span></p></div>
-<p class="notice"><span class="cr">Homepage. Continuously revised.</span><span class="sub">Submitted to the Internet. Do not distribute.</span></p>
+<div class="footnotes"><p id="fn-star"><span class="fnmark"><sup>&lowast;</sup></span><span class="mark-real">Also a violinist: Terre Haute Symphony Orchestra, 2005&ndash;2012. The companion paper is at <a class="url" href="violin.html">violin</a>.</span></p></div>
+<p class="notice"><span class="cr">Homepage. Continuously revised.</span></p>
 </footer>
 </article>
 </div>
 <div class="sheet">
 <article class="paper" lang="en">
-<div class="lns" aria-hidden="true"><span style="top:9.0px">38</span><span style="top:48.9px">39</span><span style="top:67.5px">40</span><span style="top:86.1px">41</span><span style="top:104.7px">42</span><span style="top:123.3px">43</span><span style="top:141.9px">44</span><span style="top:160.6px">45</span><span style="top:179.2px">46</span><span style="top:197.8px">47</span><span style="top:237.2px">48</span><span style="top:255.8px">49</span><span style="top:295.2px">50</span><span style="top:313.8px">51</span><span style="top:332.4px">52</span><span style="top:351.1px">53</span><span style="top:390.5px">54</span><span style="top:409.1px">55</span><span style="top:427.7px">56</span><span style="top:446.3px">57</span><span style="top:464.9px">58</span><span style="top:504.3px">59</span><span style="top:522.9px">60</span><span style="top:541.6px">61</span><span style="top:560.2px">62</span><span style="top:608.1px">63</span><span style="top:648.0px">64</span><span style="top:676.0px">65</span><span style="top:694.6px">66</span><span style="top:713.2px">67</span><span style="top:731.8px">68</span><span style="top:750.4px">69</span><span style="top:778.4px">70</span><span style="top:798.0px">71</span><span style="top:847.0px">72</span><span style="top:886.9px">73</span><span style="top:914.8px">74</span><span style="top:933.4px">75</span><span style="top:952.0px">76</span><span style="top:970.6px">77</span><span style="top:998.6px">78</span><span style="top:1018.2px">79</span><span style="top:1067.2px">80</span><span style="top:1107.1px">81</span><span style="top:1135.0px">82</span><span style="top:1153.6px">83</span><span style="top:1181.6px">84</span><span style="top:1201.2px">85</span><span style="top:1250.2px">86</span><span style="top:1290.1px">87</span><span style="top:1318.0px">88</span><span style="top:1336.6px">89</span><span style="top:1355.3px">90</span><span style="top:1769.3px">91</span><span style="top:1788.9px">92</span><span style="top:1837.9px">93</span><span style="top:1877.8px">94</span><span style="top:1905.8px">95</span><span style="top:1924.4px">96</span><span style="top:1943.0px">97</span><span style="top:1970.9px">98</span><span style="top:1990.5px">99</span><span style="top:2039.5px">100</span><span style="top:2079.4px">101</span><span style="top:2107.4px">102</span><span style="top:2126.0px">103</span><span style="top:2144.6px">104</span><span style="top:2663.0px">105</span><span style="top:2682.6px">106</span><span style="top:2731.6px">107</span><span style="top:2771.5px">108</span><span style="top:2799.4px">109</span><span style="top:2818.0px">110</span><span style="top:2836.6px">111</span><span style="top:2864.6px">112</span><span style="top:2884.2px">113</span><span style="top:2933.2px">114</span><span style="top:2973.1px">115</span><span style="top:3001.0px">116</span><span style="top:3019.6px">117</span><span style="top:3038.3px">118</span><span style="top:3056.9px">119</span><span style="top:3583.7px">120</span><span style="top:3603.3px">121</span><span style="top:3652.2px">122</span><span style="top:3692.1px">123</span><span style="top:3710.8px">124</span><span style="top:3729.4px">125</span><span style="top:3749.0px">126</span><span style="top:3796.9px">127</span><span style="top:3836.9px">128</span><span style="top:3884.8px">129</span><span style="top:3924.1px">130</span><span style="top:3941.1px">131</span><span style="top:3972.7px">132</span><span style="top:3989.7px">133</span><span style="top:4021.3px">134</span><span style="top:4038.3px">135</span><span style="top:4069.9px">136</span><span style="top:4086.9px">137</span><span style="top:4103.9px">138</span><span style="top:4135.5px">139</span><span style="top:4152.5px">140</span><span style="top:4170.5px">141</span><span style="top:4202.1px">142</span><span style="top:4219.1px">143</span><span style="top:4237.1px">144</span><span style="top:4268.7px">145</span><span style="top:4285.7px">146</span><span style="top:4302.7px">147</span><span style="top:4320.7px">148</span><span style="top:4352.3px">149</span><span style="top:4369.3px">150</span><span style="top:4399.8px">151</span><span style="top:4416.8px">152</span><span style="top:4448.4px">153</span><span style="top:4465.4px">154</span><span style="top:4497.0px">155</span><span style="top:4514.0px">156</span><span style="top:4531.0px">157</span><span style="top:4548.0px">158</span><span style="top:4566.0px">159</span><span style="top:4597.6px">160</span><span style="top:4614.6px">161</span><span style="top:4632.6px">162</span><span style="top:4664.2px">163</span><span style="top:4681.2px">164</span><span style="top:4712.8px">165</span><span style="top:4729.8px">166</span><span style="top:4760.4px">167</span><span style="top:4777.4px">168</span><span style="top:4808.0px">169</span><span style="top:4825.0px">170</span><span style="top:4842.0px">171</span><span style="top:4873.6px">172</span><span style="top:4890.6px">173</span><span style="top:4908.6px">174</span><span style="top:4940.2px">175</span><span style="top:4957.2px">176</span><span style="top:4974.2px">177</span><span style="top:5005.8px">178</span><span style="top:5022.8px">179</span><span style="top:5039.8px">180</span><span style="top:5071.4px">181</span><span style="top:5088.4px">182</span><span style="top:5105.4px">183</span><span style="top:5137.0px">184</span><span style="top:5154.0px">185</span><span style="top:5171.0px">186</span><span style="top:5201.6px">187</span><span style="top:5218.6px">188</span><span style="top:5235.6px">189</span><span style="top:5267.2px">190</span><span style="top:5284.2px">191</span><span style="top:5302.2px">192</span><span style="top:5333.8px">193</span><span style="top:5350.8px">194</span><span style="top:5382.3px">195</span><span style="top:5399.3px">196</span><span style="top:5417.3px">197</span><span style="top:5448.9px">198</span><span style="top:5465.9px">199</span><span style="top:5482.9px">200</span><span style="top:5500.9px">201</span><span style="top:5548.9px">202</span><span style="top:5588.8px">203</span><span style="top:5623.6px">204</span><span style="top:5650.0px">205</span><span style="top:5676.4px">206</span><span style="top:5702.8px">207</span><span style="top:5729.2px">208</span><span style="top:5755.6px">209</span><span style="top:5774.2px">210</span><span style="top:5800.6px">211</span><span style="top:5827.0px">212</span><span style="top:5853.4px">213</span><span style="top:5879.9px">214</span><span style="top:5906.3px">215</span><span style="top:5932.7px">216</span><span style="top:5959.1px">217</span><span style="top:5985.5px">218</span><span style="top:6011.9px">219</span><span style="top:6038.3px">220</span><span style="top:6064.7px">221</span><span style="top:6091.1px">222</span><span style="top:6140.1px">223</span><span style="top:6180.0px">224</span><span style="top:6198.6px">225</span><span style="top:6411.2px">226</span><span style="top:6451.1px">227</span><span style="top:6469.7px">228</span><span style="top:6488.4px">229</span><span style="top:6507.0px">230</span><span style="top:6525.6px">231</span><span style="top:6544.2px">232</span><span style="top:6569.6px">233</span><span style="top:6588.2px">234</span><span style="top:6606.8px">235</span><span style="top:6625.4px">236</span><span style="top:6644.0px">237</span><span style="top:6669.4px">238</span><span style="top:6688.0px">239</span><span style="top:6706.6px">240</span><span style="top:6725.3px">241</span><span style="top:6743.9px">242</span><span style="top:6769.3px">243</span><span style="top:6787.9px">244</span><span style="top:6806.5px">245</span><span style="top:6825.1px">246</span><span style="top:6843.7px">247</span><span style="top:6869.1px">248</span><span style="top:6887.7px">249</span><span style="top:6906.3px">250</span><span style="top:6924.9px">251</span><span style="top:6951.4px">252</span><span style="top:6970.0px">253</span><span style="top:6988.6px">254</span><span style="top:7007.2px">255</span><span style="top:7025.8px">256</span><span style="top:7044.4px">257</span></div>
 
 <section id="related">
 <h2><span class="secnum">2</span><span>Related work</span></h2>
@@ -214,7 +190,7 @@ body:has(#m-sub:checked) .mark-anon{display:inline}
 </section>
 <section id="ack">
 <h2><span>Acknowledgments and Disclosure of Funding</span></h2>
-<p><span class="mark-real">Figure&nbsp;<a class="ref" href="#intro">1</a>: Rob Mayhew / ashlaureen photography.</span><span class="mark-anon">Acknowledgments are withheld for anonymity.</span> This homepage received no external funding.</p>
+<p><span class="mark-real">Figure&nbsp;<a class="ref" href="#intro">1</a>: Rob Mayhew / ashlaureen photography.</span> This homepage received no external funding.</p>
 </section>
 <section id="refs" class="refsec">
 <h2><span>References</span></h2>
