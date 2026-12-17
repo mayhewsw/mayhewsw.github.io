@@ -10,3 +10,4 @@ repository root and visit `/_design/<version>/`.
 | --- | --- | --- |
 | [v1 · Classic](v1-classic/) | Two rooms joined by an EN / DE-style focus selector; photo-led violin page modelled on professional violinists' sites. | Superseded: too generic. |
 | [v2 · Two readings](v2-two-readings/) | One name marked up two ways: score markings in red pencil for violin, NER annotation in blue pencil for research. | Exploration. |
+| [v3 · NeurIPS paper](v3-neurips-paper/) | The research side typeset as a NeurIPS paper: abstract = bio, related work = all publications, blog posts = numbered sections, with a submission mode (line numbers, anonymous authors) and a paper checklist. | Exploration. |
