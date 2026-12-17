@@ -87,9 +87,10 @@ def page(title, css, body):
 # ------------------------------------------------------------------ shared content
 CONCERTS = [("[DD Mon]", "[City], [Venue]", "[Composer: Work]") for _ in range(3)]
 RECORDINGS = [("[Work title]", "[Composer], [year]", "[mm:ss]") for _ in range(3)]
+# No computer science here: the day job lives on the research side.
 BIO_EN = ("Stephen Mayhew is a violinist in Pittsburgh. From 2005 to 2012 he played with the Terre Haute Symphony Orchestra, "
-          "and in 2012 he graduated from Rose-Hulman Institute of Technology with a B.S. in computer science and a minor in music. "
-          "By day he is a machine learning engineer at Duolingo.")
+          "and in 2012 he completed a minor in music at Rose-Hulman Institute of Technology. "
+          f"For his day job, see <a href=\"{RESEARCH}\">research</a>.")
 BIO_FR = ("Stephen Mayhew est violoniste et vit à Pittsburgh. De 2005 à 2012, il a joué au sein du Terre Haute Symphony Orchestra ; "
           "en 2012, il est diplômé du Rose-Hulman Institute of Technology (B.S. en informatique, mineure en musique). "
           "Le jour, il est ingénieur en apprentissage automatique chez Duolingo.")
@@ -326,19 +327,26 @@ VIDEO = "YqLzZbpvyS8"   # Stephen plays Telemann, Fantasia No. 10 in D major, TW
 VIDEO_CAP = ("G. P. Telemann, Fantasia No. 10 in D major for violin without bass, TWV 40:23: "
              "<i>Presto</i>, <i>Largo</i>, <i>Allegro</i>. Stephen Mayhew, violin. [Year, venue.]")
 LINKS = [("YouTube", "https://www.youtube.com/@mayhewsw"), ("SoundCloud", "#"), ("[Other recordings]", "#")]
-INC = {"photos": "inc-upcoming", "bio": "inc-bio", "listen": "inc-listen", "contact": "inc-contact"}
-PSEC = lambda k: PC["sec"]["up" if k == "photos" else k]
+INC = {"notes": "inc-upcoming", "bio": "inc-bio", "listen": "inc-listen", "contact": "inc-contact"}
+PSEC = lambda k: PC["sec"]["up" if k in ("photos", "notes") else k]
+# Blog posts on music (a Jekyll category on the real site). Titles in [brackets] are placeholders.
+POSTS = [("[Date]", "Why the viola should be in a different clef", "[One line: the outrageous idea, in brief.]"),
+         ("[Date]", "[Next post]", "")]
 def plab(k):
     t = PSEC(k)[0]
     return f"<i>{t}</i>" if PC["lyric"] else t
-SECS = [("bio", "Biography", "Biographie"),
-        ("listen", "Listen", "Écouter"), ("contact", "Contact", "Contact")]
+SECS = [("bio", "Biography", "Biographie"), ("listen", "Listen", "Écouter"), ("notes", "Notes", "Notes"),
+        ("contact", "Contact", "Contact")]
 def body_of(k):
     if k == "photos":
         return "<div class='ph'>" + "".join(f"<div class='slot'>[photo {i}]</div>" for i in (1, 2, 3, 4)) + "</div>"
     if k == "bio":
         return (f"<div class='bio'><img src='{PHOTO}' alt='Portrait of Stephen Mayhew'>"
-                f"<div><p style='margin-top:0'>{BIO_EN}</p><p>{VOICE}</p></div></div>")
+                f"<div><p style='margin-top:0'>{BIO_EN}</p><p>{VOICE}</p></div></div>"
+                f"<div style='margin-top:26px'>{body_of('photos')}</div>")
+    if k == "notes":
+        return "".join(f"<a class='post' href='#'><span class='d lining'>{d}</span><span class='pt'>{t}</span>"
+                       f"{f'<span class=dek>{x}</span>' if x else ''}</a>" for d, t, x in POSTS)
     if k == "listen":
         return (f"<div class='vid'><iframe src='https://www.youtube-nocookie.com/embed/{VIDEO}' loading='lazy' "
                 f"title='Telemann, Fantasia No. 10 in D major, played by Stephen Mayhew' allow='encrypted-media; picture-in-picture' allowfullscreen></iframe></div>"
@@ -351,7 +359,9 @@ COMMON = """
 .ph{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:0 0 10px} .ph img,.ph .slot{width:100%;aspect-ratio:4/5;object-fit:cover}
 .ph img{filter:grayscale(1)} .ph .slot{border:1px solid currentColor;display:flex;align-items:center;justify-content:center;font-style:italic;opacity:.6}
 .vid{position:relative;aspect-ratio:16/9;max-width:820px} .vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.vcap{font-size:16px;margin:10px 0 4px} .links{font-size:17px;letter-spacing:.03em}
+.vcap{font-size:16px;margin:10px 0 4px}
+.post{display:grid;grid-template-columns:110px 1fr;column-gap:18px;padding:10px 0;border-bottom:1px solid #ddd6c7;text-decoration:none}
+.post .pt{font-size:21px} .post .dek{grid-column:2;font-style:italic;font-size:16px;opacity:.8} .post:hover .pt{text-decoration:underline} .links{font-size:17px;letter-spacing:.03em}
 """
 
 # ================================================================== 11 blue edition: the cover colour carries the page
@@ -381,7 +391,6 @@ section h2{{font-weight:500;font-size:26px;margin:0}} section .fr{{font-style:it
  <div class="head">{svg("theme", 40)}</div>
  <div class="cr">{credit(PC["head"] + ".")}</div>
  <nav class="toc" aria-label="Sections">{"".join(f'<a href="#{k}">{en}</a>' for k, en, _ in SECS)}</nav>
- <div style="margin-top:30px">{body_of("photos")}</div>
  {secs}
  <div class="foot"><span>{COPY}</span><span>SM 11</span></div>
 </div>"""
@@ -408,7 +417,6 @@ h1{{font-weight:500;font-size:64px;margin:0;line-height:1}}
 <div class="w">
  <header><h1>Stephen Mayhew</h1><div class="who">Violin<br><span class="lining">Pittsburgh, PA</span></div></header>
  {credit("Each movement opens with a passage from it.")}
- <div style="margin-top:34px">{body_of("photos")}</div>
  {mvs}
  <p style="font-size:13px;margin-top:30px">{COPY}</p>
 </div>"""
@@ -428,9 +436,9 @@ body{{background:{PAPER}}}
 dl{{display:grid;grid-template-columns:150px 1fr;gap:4px 18px;font-size:17px;margin:8px 0 0}} dt{{font-variant:small-caps;letter-spacing:.06em}} dd{{margin:0}}
 """
     fields = {
-      "photos": [("Images", body_of("photos"))],
+      "notes": [("Writings", body_of("notes"))],
       "bio": [("Orchestral", "Terre Haute Symphony Orchestra, <span class='lining'>2005&ndash;2012</span>"),
-              ("Education", "B.S., computer science, minor in music, Rose-Hulman Institute of Technology, <span class='lining'>2012</span>"),
+              ("Study", "Minor in music, Rose-Hulman Institute of Technology, <span class='lining'>2012</span>"),
               ("Residence", "Pittsburgh, PA"), ("Note", BIO_EN + " " + VOICE)],
       "listen": [("Recording", body_of("listen"))],
       "contact": [("Engagements", TEACH), ("Address", EMAIL)],
@@ -441,7 +449,6 @@ dl{{display:grid;grid-template-columns:150px 1fr;gap:4px 18px;font-size:17px;mar
     body = f"""{switch()}
 <div class="w">
  <div class="t"><h1>STEPHEN MAYHEW</h1><div class="s">Thematic catalogue of a violinist&rsquo;s work</div></div>
- <div style="margin-top:34px">{body_of("photos")}</div>
  {ents}
  {credit()}
  <p style="font-size:13px;margin-top:20px">{COPY}</p>
@@ -466,7 +473,6 @@ h1{{font-weight:500;font-size:44px;margin:30px 0 0 0;letter-spacing:.02em}}
     body = f"""{switch()}
 <div class="rh">STEPHEN MAYHEW &middot; VIOLIN</div>
 <header class="hero"><div class="sv">{svg("theme", 60)}</div><h1>Stephen Mayhew</h1><div class="cr">{credit(PC["head"] + ".")}</div></header>
-<div style="padding:10px 56px 24px">{body_of("photos")}</div>
 {rows}
 <p style="font-size:13px;padding:20px 56px">{COPY}</p>"""
     return page("Mayhew: Violin (Urtext) · 14 Running staff", css, body)
@@ -487,7 +493,7 @@ section{{padding:26px 0;border-bottom:1px solid #ddd6c7}} section h2{{font-weigh
     body = f"""{switch(dark=True)}
 <header class="hero"><div class="bar">{svg("hero", 76)}</div><h1>STEPHEN MAYHEW</h1><div class="s">VIOLIN &middot; PITTSBURGH</div>
  <div class="cr">{credit("Bar" + ("s 2&ndash;3." if MUSIC == "faure" else " 1, Adagio."))}</div></header>
-<div class="w"><div style="margin:10px 0 16px">{body_of("photos")}</div>{secs}<p style="font-size:13px;margin-top:30px">{COPY}</p></div>"""
+<div class="w">{secs}<p style="font-size:13px;margin-top:30px">{COPY}</p></div>"""
     return page("Mayhew: Violin (Urtext) · 15 One bar", css, body)
 
 OPTS = {1: opt01, 2: opt02, 3: opt03, 4: opt04, 9: opt09, 11: opt11, 12: opt12, 13: opt13, 14: opt14, 15: opt15}  # shortlist; 05-08 and 10 were rejected
