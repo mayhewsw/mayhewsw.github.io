@@ -1,0 +1,368 @@
+<svg class="notation" style="width:calc(26px * 19.7361);max-width:100%;height:auto;display:inline-block;vertical-align:middle" viewBox="0 0 569 80" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" overflow="visible" id="finccontact">
+   <defs>
+      <g id="finccontact-E05C-r4gt5vt">
+         <path transform="scale(1,-1)" d="M175 502h43v-456c10 5 18 12 37 29c16 19 22 27 27 38s8 24 14 49c3 22 5 43 5 62c7 -34 31 -54 73 -60c73 18 99 61 100 165c0 46 -10 78 -31 100c-18 23 -41 35 -69 35c-40 0 -65 -32 -66 -84c6 12 11 16 39 24c5 0 2 1 16 -4l17 -10l10 -14l7 -18 c-4 -32 -23 -48 -56 -48c-51 0 -77 33 -77 98c10 35 16 47 30 61c9 9 15 14 23 17c3 3 22 9 27 11l34 3l35 2c123 0 192 -64 192 -178l1 -33c0 -52 -20 -97 -60 -134c-18 -15 -42 -28 -74 -39c-30 -9 -63 -13 -101 -13l-93 -88v-34l93 -88c38 0 71 -4 101 -13 c32 -11 56 -24 74 -39c40 -37 60 -82 60 -134l-3 -33c0 -115 -68 -178 -190 -178l-35 2l-34 3c-5 2 -24 8 -27 11c-26 11 -40 32 -53 78c0 65 26 98 77 98c33 0 52 -16 56 -48l-7 -18l-10 -14l-17 -10c-14 -5 -11 -4 -16 -4c-28 8 -33 12 -39 24c1 -52 26 -84 66 -84 c28 0 51 12 69 35c21 22 31 54 31 100c-1 104 -27 147 -100 165c-42 -6 -66 -26 -73 -60c0 19 -2 40 -5 62c-6 25 -9 38 -14 49s-11 19 -27 38c-19 17 -27 24 -37 29v-456h-43v1004zM0 502h118v-1004h-118v1004z" />
+      </g>
+      <g id="finccontact-E260-r4gt5vt">
+         <path transform="scale(1,-1)" d="M20 110c32 16 54 27 93 27c26 0 35 -3 54 -13c13 -7 24 -20 27 -38l4 -25c0 -28 -16 -57 -45 -89c-23 -25 -39 -44 -65 -68l-88 -79v644h20v-359zM90 106c-32 0 -48 -10 -70 -29v-194c31 31 54 59 71 84c21 32 32 59 32 84c0 9 1 16 1 20c0 14 -3 21 -11 30l-8 3z" />
+      </g>
+      <g id="finccontact-E083-r4gt5vt">
+         <path transform="scale(1,-1)" d="M208 250c97 0 177 -52 177 -116c0 -69 -40 -111 -118 -125c56 -5 125 -44 125 -116c0 -31 -10 -57 -31 -78c-19 -21 -45 -38 -78 -49l-50 -11c-15 -3 -36 -7 -55 -7c-50 0 -86 16 -113 38c-16 10 -23 18 -34 34c-7 13 -11 25 -11 38c0 43 27 83 68 83l3 -2 c61 0 75 -42 75 -70c0 -19 -24 -42 -26 -57c7 -17 20 -25 37 -25c44 0 94 29 94 78c0 75 -34 125 -138 125v36c84 0 131 22 131 98c0 54 -37 88 -87 88c-26 0 -43 -7 -51 -22c15 -22 44 -16 44 -70c0 -37 -37 -62 -71 -62c-22 0 -69 15 -69 76c0 79 101 116 178 116z" />
+      </g>
+      <g id="finccontact-E084-r4gt5vt">
+         <path transform="scale(1,-1)" d="M20 -78c84 97 114 180 134 329h170c-13 -32 -82 -132 -99 -151l-84 -97c-33 -36 -59 -63 -80 -81h162v102l127 123v-225h57v-39h-57v-34c0 -43 19 -65 57 -65v-34h-244v36c48 0 60 26 60 70v27h-203v39z" />
+      </g>
+      <g id="finccontact-E4E4-r4gt5vt">
+         <path transform="scale(1,-1)" d="M0 10v105c0 9 1 10 10 10h280c9 0 10 -1 10 -10v-105c0 -9 -1 -10 -10 -10h-280c-9 0 -10 1 -10 10z" />
+      </g>
+      <g id="finccontact-E0A4-r4gt5vt">
+         <path transform="scale(1,-1)" d="M0 -39c0 68 73 172 200 172c66 0 114 -37 114 -95c0 -84 -106 -171 -218 -171c-64 0 -96 30 -96 94z" />
+      </g>
+      <g id="finccontact-E0A3-r4gt5vt">
+         <path transform="scale(1,-1)" d="M278 64c0 22 -17 39 -43 39c-12 0 -26 -3 -41 -10c-85 -43 -165 -94 -165 -156c5 -25 15 -32 49 -32c67 11 200 95 200 159zM0 -36c0 68 73 174 200 174c66 0 114 -39 114 -97c0 -84 -106 -173 -218 -173c-64 0 -96 32 -96 96z" />
+      </g>
+      <g id="finccontact-E883-r4gt5vt">
+         <path transform="scale(1,-1)" d="M161 326c52 0 94 -17 94 -68c0 -50 -40 -76 -82 -94c26 -21 39 -42 39 -64c0 -52 -56 -100 -118 -100h-12c-40 0 -82 23 -82 56c0 30 12 49 37 49c17 0 31 -16 34 -31c0 -5 -4 -12 -11 -21c-7 -5 -13 -10 -13 -21l11 -9l17 -4c21 0 40 12 56 37c13 21 19 45 19 70 c-9 30 -28 35 -66 35l6 23c34 0 60 4 77 13c20 11 30 35 30 70c0 28 -12 38 -39 40l-20 -3c-8 -3 -12 -9 -12 -16c2 -7 4 -11 5 -14l4 -11l3 -10l-3 -12c-5 -6 -11 -11 -20 -13c-2 0 -4 -1 -6 -1c-16 0 -30 13 -30 28c0 39 43 71 82 71z" />
+      </g>
+      <g id="finccontact-E4E5-r4gt5vt">
+         <path transform="scale(1,-1)" d="M107 292c-13 24 -30 49 -52 71c-1 1 0 2 0 3l-2 2c3 3 4 4 6 4c12 0 26 -7 40 -20s44 -40 89 -81c26 -24 28 -29 46 -47c4 -4 8 -9 10 -14c6 -8 8 -16 8 -27c0 -19 -12 -40 -36 -61c-28 -23 -49 -38 -61 -73c-4 -11 -7 -27 -10 -50c13 -43 34 -83 59 -121 c31 -47 59 -79 101 -129c-8 0 -26 7 -54 20l-62 29l-21 6l-23 1c-25 0 -45 -10 -60 -30l-4 -14l-1 -12c0 -33 20 -56 39 -78c8 -9 17 -18 26 -26c17 -15 27 -24 28 -30l-3 -3c-11 5 -19 10 -25 15c-9 3 -37 21 -45 26c-24 14 -45 32 -63 51c-19 21 -37 44 -37 71 c0 63 27 95 80 95c41 0 86 -18 136 -52c-19 26 -37 48 -55 66c-23 23 -48 44 -73 65c-28 23 -47 40 -58 53s-17 26 -18 39c75 64 113 125 113 183c0 27 -7 48 -18 68z" />
+      </g>
+   </defs>
+   <style type="text/css">#finccontact g.ending, #finccontact g.fing, #finccontact g.reh, #finccontact g.tempo {font-weight:bold;}#finccontact g.dir, #finccontact g.dynam, #finccontact g.mNum {font-style:italic;}#finccontact g.label {font-weight:normal;}#finccontact ellipse, #finccontact path, #finccontact polygon, #finccontact polyline, #finccontact rect {stroke:currentColor}#finccontact g.cursor {fill:dodgerblue; color:dodgerblue;}#finccontact g.cursor.chord {fill:limegreen; color:limegreen;}#finccontact g.placeholder {visibility:hidden}#finccontact g.tempo{font-weight:normal} #finccontact g.mNum{font-style:normal} #finccontact g.fing{font-weight:bold} #finccontact g.reh{font-weight:bold}</style>
+   <svg class="definition-scale" font-family="inherit" viewBox="0 0 14210 2000">
+      <g class="page-margin" transform="translate(0, 100)">
+         <g id="finccontact-o10qrudy" class="mdiv pageMilestone" />
+         <g id="finccontact-pr60qr7" class="score pageMilestone" />
+         <g id="finccontact-r8lmht7" class="system">
+            <g id="finccontact-section-L1F1" class="section placeholder systemMilestone">
+               <ellipse cx="0" cy="0" rx="90" ry="90" />
+            </g>
+            <g id="finccontact-measure-L1" class="measure">
+               <g id="finccontact-staff-L1F1" class="staff">
+                  <path d="M0 540 L3909 540" stroke-width="13" />
+                  <path d="M0 720 L3909 720" stroke-width="13" />
+                  <path d="M0 900 L3909 900" stroke-width="13" />
+                  <path d="M0 1080 L3909 1080" stroke-width="13" />
+                  <path d="M0 1260 L3909 1260" stroke-width="13" />
+                  <g id="finccontact-ve09vow" class="clef">
+                     <use href="#finccontact-E05C-r4gt5vt" transform="translate(90, 900) scale(0.72, 0.72)" />
+                  </g>
+                  <g id="finccontact-w1wz7mld" class="keySig">
+                     <g id="finccontact-x23ba9z" class="keyAccid">
+                        <use href="#finccontact-E260-r4gt5vt" transform="translate(706, 990) scale(0.72, 0.72)" />
+                     </g>
+                     <g id="finccontact-yzw8wt0" class="keyAccid">
+                        <use href="#finccontact-E260-r4gt5vt" transform="translate(886, 720) scale(0.72, 0.72)" />
+                     </g>
+                     <g id="finccontact-za6yozy" class="keyAccid">
+                        <use href="#finccontact-E260-r4gt5vt" transform="translate(1066, 1080) scale(0.72, 0.72)" />
+                     </g>
+                  </g>
+                  <g id="finccontact-a1nt7al0" class="meterSig">
+                     <use href="#finccontact-E083-r4gt5vt" transform="translate(1380, 720) scale(0.72, 0.72)" />
+                     <use href="#finccontact-E084-r4gt5vt" transform="translate(1374, 1080) scale(0.72, 0.72)" />
+                  </g>
+                  <g id="finccontact-layer-L1F1N1" class="layer">
+                     <g id="finccontact-rest-L7F1" class="rest">
+                        <use href="#finccontact-E4E4-r4gt5vt" transform="translate(1936, 900) scale(0.72, 0.72)" />
+                        <g class="ledgerLines" />
+                     </g>
+                     <g id="finccontact-beam-L8F1-L9F1" class="beam">
+                        <polygon points="3194,360 3792,360 3792,450 3194,450" />
+                        <polygon points="3566,495 3792,495 3792,585 3566,585" />
+                        <g id="finccontact-note-L8F1" class="note">
+                           <g class="notehead">
+                              <use href="#finccontact-E0A4-r4gt5vt" transform="translate(2986, 990) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="finccontact-b89mst3" class="dots">
+                              <ellipse cx="3302" cy="990" rx="36" ry="36" />
+                           </g>
+                           <g id="finccontact-anz1o5v" class="stem">
+                              <path d="M3203 962 L3203 378" stroke-width="18" />
+                           </g>
+                           <g id="finccontact-x10wxb92" class="accid" />
+                        </g>
+                        <g id="finccontact-note-L9F1" class="note">
+                           <g class="notehead">
+                              <use href="#finccontact-E0A4-r4gt5vt" transform="translate(3566, 990) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="finccontact-c1qnsmld" class="stem">
+                              <path d="M3783 962 L3783 378" stroke-width="18" />
+                           </g>
+                           <g id="finccontact-z44mt6k" class="accid" />
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="finccontact-r1yobmfw" class="barLine">
+                  <path d="M3896 540 L3896 1260" stroke-width="27" />
+               </g>
+            </g>
+            <g id="finccontact-measure-L10" class="measure">
+               <g id="finccontact-staff-L10F1N1" class="staff">
+                  <path d="M3909 540 L5842 540" stroke-width="13" />
+                  <path d="M3909 720 L5842 720" stroke-width="13" />
+                  <path d="M3909 900 L5842 900" stroke-width="13" />
+                  <path d="M3909 1080 L5842 1080" stroke-width="13" />
+                  <path d="M3909 1260 L5842 1260" stroke-width="13" />
+                  <g id="finccontact-layer-L10F1N1" class="layer">
+                     <g id="finccontact-note-L11F1" class="note">
+                        <g class="notehead">
+                           <use href="#finccontact-E0A3-r4gt5vt" transform="translate(4089, 720) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="finccontact-dkzarkh" class="stem">
+                           <path d="M4098 745 L4098 1350" stroke-width="18" />
+                        </g>
+                        <g id="finccontact-mvtjk9p" class="accid" />
+                     </g>
+                     <g id="finccontact-note-L12F1" class="note">
+                        <g class="notehead">
+                           <use href="#finccontact-E0A4-r4gt5vt" transform="translate(5139, 810) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="finccontact-e1g0ryo6" class="stem">
+                           <path d="M5148 838 L5148 1440" stroke-width="18" />
+                        </g>
+                        <g id="finccontact-oyqvi5j" class="accid">
+                           <use href="#finccontact-E260-r4gt5vt" transform="translate(4952, 810) scale(0.72, 0.72)" />
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="finccontact-iofz8ip" class="barLine">
+                  <path d="M5829 540 L5829 1260" stroke-width="27" />
+               </g>
+            </g>
+            <g id="finccontact-measure-L13" class="measure">
+               <g id="finccontact-staff-L13F1N1" class="staff">
+                  <path d="M5842 540 L9072 540" stroke-width="13" />
+                  <path d="M5842 720 L9072 720" stroke-width="13" />
+                  <path d="M5842 900 L9072 900" stroke-width="13" />
+                  <path d="M5842 1080 L9072 1080" stroke-width="13" />
+                  <path d="M5842 1260 L9072 1260" stroke-width="13" />
+                  <g id="finccontact-layer-L13F1N1" class="layer">
+                     <g id="finccontact-note-L14F1" class="note">
+                        <g class="notehead">
+                           <use href="#finccontact-E0A4-r4gt5vt" transform="translate(6209, 810) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="finccontact-fk13gy1" class="stem">
+                           <path d="M6218 838 L6218 1440" stroke-width="18" />
+                        </g>
+                        <g id="finccontact-b89h6nj" class="accid">
+                           <use href="#finccontact-E260-r4gt5vt" transform="translate(6022, 810) scale(0.72, 0.72)" />
+                        </g>
+                     </g>
+                     <g id="finccontact-tuplet-L15F1-L17F1" class="tuplet">
+                        <g id="finccontact-g1agr3u7" class="tupletNum">
+                           <use href="#finccontact-E883-r4gt5vt" transform="translate(7223, 1751) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="finccontact-beam-L15F1-L17F1" class="beam">
+                           <polygon points="6899,1350 7637,1530 7637,1440 6899,1260" />
+                           <g id="finccontact-note-L15F1" class="note">
+                              <g class="notehead">
+                                 <use href="#finccontact-E0A4-r4gt5vt" transform="translate(6899, 810) scale(0.72, 0.72)" />
+                              </g>
+                              <g id="finccontact-hx1ffo5" class="stem">
+                                 <path d="M6908 838 L6908 1332" stroke-width="18" />
+                              </g>
+                              <g id="finccontact-f1g4tep1" class="accid" />
+                           </g>
+                           <g id="finccontact-note-L16F1" class="note">
+                              <g class="notehead">
+                                 <use href="#finccontact-E0A4-r4gt5vt" transform="translate(7259, 900) scale(0.72, 0.72)" />
+                              </g>
+                              <g id="finccontact-iy2qab7" class="stem">
+                                 <path d="M7268 928 L7268 1422" stroke-width="18" />
+                              </g>
+                              <g id="finccontact-ho97wvh" class="accid" />
+                           </g>
+                           <g id="finccontact-note-L17F1" class="note">
+                              <g class="notehead">
+                                 <use href="#finccontact-E0A4-r4gt5vt" transform="translate(7619, 990) scale(0.72, 0.72)" />
+                              </g>
+                              <g id="finccontact-j1qo2zpk" class="stem">
+                                 <path d="M7628 1018 L7628 1512" stroke-width="18" />
+                              </g>
+                              <g id="finccontact-jdjenqw" class="accid" />
+                           </g>
+                        </g>
+                     </g>
+                     <g id="finccontact-tuplet-L18F1-L20F1" class="tuplet">
+                        <g id="finccontact-kuttq28" class="tupletNum">
+                           <use href="#finccontact-E883-r4gt5vt" transform="translate(8416, 467) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="finccontact-beam-L18F1-L20F1" class="beam">
+                           <polygon points="8187,450 8925,630 8925,720 8187,540" />
+                           <g id="finccontact-note-L18F1" class="note">
+                              <g class="notehead">
+                                 <use href="#finccontact-E0A4-r4gt5vt" transform="translate(7979, 1080) scale(0.72, 0.72)" />
+                              </g>
+                              <g id="finccontact-l1369i4q" class="stem">
+                                 <path d="M8196 1052 L8196 468" stroke-width="18" />
+                              </g>
+                              <g id="finccontact-ndenx54" class="accid" />
+                           </g>
+                           <g id="finccontact-note-L19F1" class="note">
+                              <g class="notehead">
+                                 <use href="#finccontact-E0A4-r4gt5vt" transform="translate(8339, 1170) scale(0.72, 0.72)" />
+                              </g>
+                              <g id="finccontact-m18g6m7j" class="stem">
+                                 <path d="M8556 1142 L8556 558" stroke-width="18" />
+                              </g>
+                              <g id="finccontact-p18b68b5" class="accid" />
+                           </g>
+                           <g id="finccontact-note-L20F1" class="note">
+                              <g class="notehead">
+                                 <use href="#finccontact-E0A4-r4gt5vt" transform="translate(8699, 1260) scale(0.72, 0.72)" />
+                              </g>
+                              <g id="finccontact-nixpzdx" class="stem">
+                                 <path d="M8916 1232 L8916 648" stroke-width="18" />
+                              </g>
+                              <g id="finccontact-rv6eqii" class="accid" />
+                           </g>
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="finccontact-tie-L14F1-L15F1" class="tie">
+                  <path d="M6480,765 C6560,611 6771,611 6854,765 C6746,660 6585,660 6480,765" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+               </g>
+               <g id="finccontact-slur-L14F1-L16F1" class="slur">
+                  <path d="M6322,607 C6565,386 7165,438 7370,695 C7137,496 6583,448 6322,607" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+               </g>
+               <g id="finccontact-x12hmwwg" class="barLine">
+                  <path d="M9059 540 L9059 1260" stroke-width="27" />
+               </g>
+            </g>
+            <g id="finccontact-measure-L21" class="measure">
+               <g id="finccontact-staff-L21F1N1" class="staff">
+                  <path d="M9072 540 L12115 540" stroke-width="13" />
+                  <path d="M9072 720 L12115 720" stroke-width="13" />
+                  <path d="M9072 900 L12115 900" stroke-width="13" />
+                  <path d="M9072 1080 L12115 1080" stroke-width="13" />
+                  <path d="M9072 1260 L12115 1260" stroke-width="13" />
+                  <g id="finccontact-layer-L21F1N1" class="layer">
+                     <g id="finccontact-note-L22F1" class="note">
+                        <g class="notehead">
+                           <use href="#finccontact-E0A4-r4gt5vt" transform="translate(9252, 1170) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="finccontact-os2w4y0" class="stem">
+                           <path d="M9469 1142 L9469 540" stroke-width="18" />
+                        </g>
+                        <g id="finccontact-gt4x644" class="accid" />
+                     </g>
+                     <g id="finccontact-tuplet-L23F1-L25F1" class="tuplet">
+                        <g id="finccontact-p1u0x1gh" class="tupletNum">
+                           <use href="#finccontact-E883-r4gt5vt" transform="translate(10379, 432) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="finccontact-beam-L23F1-L25F1" class="beam">
+                           <polygon points="10150,495 10888,495 10888,585 10150,585" />
+                           <g id="finccontact-note-L23F1" class="note">
+                              <g class="notehead">
+                                 <use href="#finccontact-E0A4-r4gt5vt" transform="translate(9942, 1170) scale(0.72, 0.72)" />
+                              </g>
+                              <g id="finccontact-qcoqyky" class="stem">
+                                 <path d="M10159 1142 L10159 513" stroke-width="18" />
+                              </g>
+                              <g id="finccontact-k10ygu9d" class="accid" />
+                           </g>
+                           <g id="finccontact-note-L24F1" class="note">
+                              <g class="notehead">
+                                 <use href="#finccontact-E0A4-r4gt5vt" transform="translate(10302, 1080) scale(0.72, 0.72)" />
+                              </g>
+                              <g id="finccontact-r1fgy6o8" class="stem">
+                                 <path d="M10519 1052 L10519 513" stroke-width="18" />
+                              </g>
+                              <g id="finccontact-mzxumxh" class="accid" />
+                           </g>
+                           <g id="finccontact-note-L25F1" class="note">
+                              <g class="notehead">
+                                 <use href="#finccontact-E0A4-r4gt5vt" transform="translate(10662, 1170) scale(0.72, 0.72)" />
+                              </g>
+                              <g id="finccontact-s10bqf11" class="stem">
+                                 <path d="M10879 1142 L10879 513" stroke-width="18" />
+                              </g>
+                              <g id="finccontact-o1tc04n" class="accid" />
+                           </g>
+                        </g>
+                     </g>
+                     <g id="finccontact-tuplet-L26F1-L28F1" class="tuplet">
+                        <g id="finccontact-t1on3gu0" class="tupletNum">
+                           <use href="#finccontact-E883-r4gt5vt" transform="translate(11459, 531) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="finccontact-beam-L26F1-L28F1" class="beam">
+                           <polygon points="11230,675 11968,495 11968,585 11230,765" />
+                           <g id="finccontact-note-L26F1" class="note">
+                              <g class="notehead">
+                                 <use href="#finccontact-E0A4-r4gt5vt" transform="translate(11022, 1260) scale(0.72, 0.72)" />
+                              </g>
+                              <g id="finccontact-u1scgb9" class="stem">
+                                 <path d="M11239 1232 L11239 693" stroke-width="18" />
+                              </g>
+                              <g id="finccontact-s1gyz9dr" class="accid" />
+                           </g>
+                           <g id="finccontact-note-L27F1" class="note">
+                              <g class="notehead">
+                                 <use href="#finccontact-E0A4-r4gt5vt" transform="translate(11382, 1170) scale(0.72, 0.72)" />
+                              </g>
+                              <g id="finccontact-v18km81v" class="stem">
+                                 <path d="M11599 1142 L11599 603" stroke-width="18" />
+                              </g>
+                              <g id="finccontact-uscwhet" class="accid" />
+                           </g>
+                           <g id="finccontact-note-L28F1" class="note">
+                              <g class="notehead">
+                                 <use href="#finccontact-E0A4-r4gt5vt" transform="translate(11742, 1080) scale(0.72, 0.72)" />
+                              </g>
+                              <g id="finccontact-w2g1zd7" class="stem">
+                                 <path d="M11959 1052 L11959 513" stroke-width="18" />
+                              </g>
+                              <g id="finccontact-w23i8zb" class="accid" />
+                           </g>
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="finccontact-tie-L22F1-L23F1" class="tie">
+                  <path d="M9523,1215 C9628,1321 9789,1321 9897,1215 C9814,1370 9603,1370 9523,1215" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+               </g>
+               <g id="finccontact-slur-L23F1-L28F1" class="slur">
+                  <path d="M10055,1372 C10563,1599 11368,1559 11853,1282 C11387,1618 10550,1660 10055,1372" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+               </g>
+               <g id="finccontact-c3g2gnz" class="barLine">
+                  <path d="M12102 540 L12102 1260" stroke-width="27" />
+               </g>
+            </g>
+            <g id="finccontact-measure-L29" class="measure">
+               <g id="finccontact-staff-L29F1N1" class="staff">
+                  <path d="M12115 540 L14210 540" stroke-width="13" />
+                  <path d="M12115 720 L14210 720" stroke-width="13" />
+                  <path d="M12115 900 L14210 900" stroke-width="13" />
+                  <path d="M12115 1080 L14210 1080" stroke-width="13" />
+                  <path d="M12115 1260 L14210 1260" stroke-width="13" />
+                  <g id="finccontact-layer-L29F1N1" class="layer">
+                     <g id="finccontact-note-L30F1" class="note">
+                        <g class="notehead">
+                           <use href="#finccontact-E0A3-r4gt5vt" transform="translate(12295, 1170) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="finccontact-xzdrtgo" class="stem">
+                           <path d="M12512 1142 L12512 540" stroke-width="18" />
+                        </g>
+                        <g id="finccontact-l1stndat" class="accid" />
+                     </g>
+                     <g id="finccontact-rest-L31F1" class="rest">
+                        <use href="#finccontact-E4E5-r4gt5vt" transform="translate(13345, 900) scale(0.72, 0.72)" />
+                     </g>
+                  </g>
+               </g>
+               <g id="finccontact-h1ahfcx2" class="barLine">
+                  <path d="M14035 540 L14035 1260" stroke-width="27" />
+                  <path d="M14165 540 L14165 1260" stroke-width="90" />
+               </g>
+            </g>
+            <g id="finccontact-u1an5qle" class="systemMilestoneEnd section-L1F1" />
+         </g>
+         <g id="finccontact-vojn9gd" class="pageMilestoneEnd pr60qr7" />
+         <g id="finccontact-wmc31cr" class="pageMilestoneEnd o10qrudy" />
+      </g>
+   </svg>
+</svg>

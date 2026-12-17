@@ -4,7 +4,7 @@ The three pieces wired together as one site:
 
 | Page | What it is | Built from |
 | --- | --- | --- |
-| `index.html` | Main door: the v1 "classic" split. The left half is violin (photo plus the opening of the theme engraved in gold); the right half is computer science (a faint ghost of the paper's title block). The hovered half widens; on phones the halves stack. The name's colour inverts across the seam (`mix-blend-mode: difference`). | `tools/home.py` |
+| `index.html` | Main door: the v1 "classic" split. The left half is violin (photo plus the opening of Fauré's *Après un rêve* engraved in gold); the right half is computer science (a faint ghost of the paper's title block). The hovered half widens; on phones the halves stack. The name's colour inverts across the seam (`mix-blend-mode: difference`). | `tools/home.py` |
 | `violin.html` | The Urtext violin side. **Option 01 (Cover) is a placeholder until one is chosen from the shortlist 01, 02, 03, 04, 09.** | `tools/gen-violin.py` (v4) |
 | `research.html`, `research-phone.html` | The NeurIPS paper research side. | `tools/gen-research.py` (v3, camera-ready only: the Submission toggle and its line numbers were removed after review) |
 
@@ -15,7 +15,8 @@ Navigation: the door links to both sides. Each side has a violin | research swit
     python3 tools/home.py . ../../assets tools/svg/motif-gold.svg
     python3 tools/gen-research.py ../.. /tmp/r ../../assets violin.html index.html
     mv /tmp/r/paper.html research.html; mv /tmp/r/paper-phone.html research-phone.html
-    python3 tools/gen-violin.py . ../../assets research.html index.html 01   # picks the violin option: shortlist 01, 02, 03, 04, 09
+    PYTHONPATH=<verovio> tools/engrave.sh      # music/<piece>/* -> svg/<piece>/*.svg
+    MUSIC=faure python3 tools/gen-violin.py . ../../assets research.html index.html 01   # option: 01, 02, 03, 04, 09; MUSIC=faure|bach
 
 ## Review notes (round 1)
 
@@ -27,3 +28,12 @@ Navigation: the door links to both sides. Each side has a violin | research swit
 - The M-A-Y-H-E-W cipher is gone everywhere: no lyrics under the notes, no "on the name", no cipher footnotes. Unlike B-A-C-H, the letters have no real connection to the music. All notation now uses a plain, newly written theme in D major (`tools/svg/`).
 - He likes the blue-grey cover colour (option 01).
 - `tools/gen-violin.py` now holds only the shortlisted options.
+
+## Review notes (round 3)
+
+- No invented music: every excerpt is quoted exactly from a real work.
+  - **Fauré, *Après un rêve*, Op. 7 No. 1** (default): the voice part, an octave lower, in alto clef. Source: the Mutopia edition of the Choudens 1880 print (CC0). Section labels are lines of Bussine's poem, each with its bars (e.g. Contact = "Je t'appelle, ô nuit", bars 34–38).
+  - **Bach, WTC I, Fugue 2 in C minor, BWV 847**: subject, answer, countersubject, bass entry and final entry. Source: the Humdrum edition (humdrum-tools/bach-wtc-fugues).
+  - The pitches were checked against both sources (`tools/music/`).
+- Beams follow the beat: quarter-note groups in the fugue's common time; triplet and dotted groups in the Fauré's 3/4.
+- Alto clef is the viola's clef, while the page copy says violin. Open question.

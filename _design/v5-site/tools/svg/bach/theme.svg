@@ -1,0 +1,327 @@
+<svg class="notation" style="width:calc(44px * 18.6944);max-width:100%;height:auto;display:inline-block;vertical-align:middle" viewBox="0 0 539 80" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" overflow="visible" id="btheme">
+   <defs>
+      <g id="btheme-E050-o1g77oh7">
+         <path transform="scale(1,-1)" d="M441 -245c-23 -4 -48 -6 -76 -6c-59 0 -102 7 -130 20c-88 42 -150 93 -187 154c-26 44 -43 103 -48 176c0 6 -1 13 -1 19c0 54 15 111 45 170c29 57 65 106 110 148s96 85 153 127c-3 16 -8 46 -13 92c-4 43 -5 73 -5 89c0 117 16 172 69 257c34 54 64 82 89 82 c21 0 43 -30 69 -92s39 -115 41 -159v-15c0 -109 -21 -162 -67 -241c-13 -20 -63 -90 -98 -118c-13 -9 -25 -19 -37 -29l31 -181c8 1 18 2 28 2c58 0 102 -12 133 -35c59 -43 92 -104 98 -184c1 -7 1 -15 1 -22c0 -123 -87 -209 -181 -248c8 -57 17 -110 25 -162 c5 -31 6 -58 6 -80c0 -30 -5 -53 -14 -70c-35 -64 -88 -99 -158 -103c-5 0 -11 -1 -16 -1c-37 0 -72 10 -108 27c-50 24 -77 59 -80 105v11c0 29 7 55 20 76c18 28 45 42 79 44h6c49 0 93 -42 97 -87v-9c0 -51 -34 -86 -105 -106c17 -24 51 -36 102 -36c62 0 116 43 140 85 c9 16 13 41 13 74c0 20 -1 42 -5 67c-8 53 -18 106 -26 159zM461 939c-95 0 -135 -175 -135 -286c0 -24 2 -48 5 -71c50 39 92 82 127 128c40 53 60 100 60 140v8c-4 53 -22 81 -55 81h-2zM406 119l54 -326c73 25 110 78 110 161c0 7 0 15 -1 23c-7 95 -57 142 -151 142h-12 zM382 117c-72 -2 -128 -47 -128 -120v-7c2 -46 43 -99 75 -115c-3 -2 -7 -5 -10 -10c-70 33 -116 88 -123 172v11c0 68 44 126 88 159c23 17 49 29 78 36l-29 170c-21 -13 -52 -37 -92 -73c-50 -44 -86 -84 -109 -119c-45 -69 -67 -130 -67 -182v-13c5 -68 35 -127 93 -176 s125 -73 203 -73c25 0 50 3 75 9c-19 111 -36 221 -54 331z" />
+      </g>
+      <g id="btheme-E260-o1g77oh7">
+         <path transform="scale(1,-1)" d="M20 110c32 16 54 27 93 27c26 0 35 -3 54 -13c13 -7 24 -20 27 -38l4 -25c0 -28 -16 -57 -45 -89c-23 -25 -39 -44 -65 -68l-88 -79v644h20v-359zM90 106c-32 0 -48 -10 -70 -29v-194c31 31 54 59 71 84c21 32 32 59 32 84c0 9 1 16 1 20c0 14 -3 21 -11 30l-8 3z" />
+      </g>
+      <g id="btheme-E08A-o1g77oh7">
+         <path transform="scale(1,-1)" d="M340 179c-9 24 -56 41 -89 41c-46 0 -81 -28 -100 -58c-17 -28 -25 -78 -25 -150c0 -65 2 -111 8 -135c8 -31 18 -49 40 -67c20 -17 43 -25 70 -25c54 0 92 36 115 75c14 25 23 54 28 88h27c0 -63 -24 -105 -58 -141c-35 -38 -82 -56 -140 -56c-45 0 -83 13 -115 39 c-57 45 -101 130 -101 226c0 59 33 127 68 163c36 37 97 72 160 72c36 0 93 -21 121 -40c11 -8 23 -17 33 -30c19 -23 27 -48 27 -76c0 -51 -35 -88 -86 -88c-43 0 -76 27 -76 68c0 26 7 35 21 51c15 17 32 27 58 32c7 2 14 7 14 11z" />
+      </g>
+      <g id="btheme-E4E6-o1g77oh7">
+         <path transform="scale(1,-1)" d="M0 123c7 34 33 56 69 60c29 -3 43 -9 53 -29c4 -8 7 -15 10 -22c0 -21 -1 -25 -11 -35c-5 -8 -18 -14 -40 -20l12 -3l15 -1c44 0 97 26 122 56c10 11 18 26 24 42c7 1 15 2 22 3l-140 -424h-36l111 330c-10 -6 -27 -12 -53 -16l-52 -8h-10l-20 1c-1 0 -8 3 -21 6 c-37 9 -55 28 -55 60z" />
+      </g>
+      <g id="btheme-E0A4-o1g77oh7">
+         <path transform="scale(1,-1)" d="M0 -39c0 68 73 172 200 172c66 0 114 -37 114 -95c0 -84 -106 -171 -218 -171c-64 0 -96 30 -96 94z" />
+      </g>
+      <g id="btheme-E261-o1g77oh7">
+         <path transform="scale(1,-1)" d="M0 -188v539h18v-191l139 22v-533h-17v186zM18 -100l122 17v176l-122 -19v-174z" />
+      </g>
+      <g id="btheme-E240-o1g77oh7">
+         <path transform="scale(1,-1)" d="M179 -646c15 29 29 55 46 102c18 49 30 108 30 138c0 105 -80 173 -168 200c-18 5 -47 9 -87 16v190h22c8 0 33 -61 71 -95c4 -3 -2 3 61 -56c62 -58 122 -137 122 -241c0 -38 -13 -106 -35 -163c-20 -51 -43 -99 -66 -132c-6 -5 -10 -7 -13 -7s-5 2 -5 5l4 10 c1 3 14 25 18 33z" />
+      </g>
+      <g id="btheme-E4E5-o1g77oh7">
+         <path transform="scale(1,-1)" d="M107 292c-13 24 -30 49 -52 71c-1 1 0 2 0 3l-2 2c3 3 4 4 6 4c12 0 26 -7 40 -20s44 -40 89 -81c26 -24 28 -29 46 -47c4 -4 8 -9 10 -14c6 -8 8 -16 8 -27c0 -19 -12 -40 -36 -61c-28 -23 -49 -38 -61 -73c-4 -11 -7 -27 -10 -50c13 -43 34 -83 59 -121 c31 -47 59 -79 101 -129c-8 0 -26 7 -54 20l-62 29l-21 6l-23 1c-25 0 -45 -10 -60 -30l-4 -14l-1 -12c0 -33 20 -56 39 -78c8 -9 17 -18 26 -26c17 -15 27 -24 28 -30l-3 -3c-11 5 -19 10 -25 15c-9 3 -37 21 -45 26c-24 14 -45 32 -63 51c-19 21 -37 44 -37 71 c0 63 27 95 80 95c41 0 86 -18 136 -52c-19 26 -37 48 -55 66c-23 23 -48 44 -73 65c-28 23 -47 40 -58 53s-17 26 -18 39c75 64 113 125 113 183c0 27 -7 48 -18 68z" />
+      </g>
+      <g id="btheme-E4E4-o1g77oh7">
+         <path transform="scale(1,-1)" d="M0 10v105c0 9 1 10 10 10h280c9 0 10 -1 10 -10v-105c0 -9 -1 -10 -10 -10h-280c-9 0 -10 1 -10 10z" />
+      </g>
+   </defs>
+   <style type="text/css">#btheme g.ending, #btheme g.fing, #btheme g.reh, #btheme g.tempo {font-weight:bold;}#btheme g.dir, #btheme g.dynam, #btheme g.mNum {font-style:italic;}#btheme g.label {font-weight:normal;}#btheme ellipse, #btheme path, #btheme polygon, #btheme polyline, #btheme rect {stroke:currentColor}#btheme g.cursor {fill:dodgerblue; color:dodgerblue;}#btheme g.cursor.chord {fill:limegreen; color:limegreen;}#btheme g.placeholder {visibility:hidden}#btheme g.tempo{font-weight:normal} #btheme g.mNum{font-style:normal} #btheme g.fing{font-weight:bold} #btheme g.reh{font-weight:bold}</style>
+   <svg class="definition-scale" font-family="inherit" viewBox="0 0 13460 2000">
+      <g class="page-margin" transform="translate(0, 100)">
+         <g id="btheme-f1jtrwvt" class="mdiv pageMilestone" />
+         <g id="btheme-jcl8x03" class="score pageMilestone" />
+         <g id="btheme-h1775tym" class="system">
+            <g id="btheme-weso844" class="section placeholder systemMilestone">
+               <ellipse cx="0" cy="-270" rx="90" ry="90" />
+            </g>
+            <g id="btheme-abcLine07" class="pb placeholder">
+               <ellipse cx="0" cy="0" rx="90" ry="90" />
+            </g>
+            <g id="btheme-q1ta4u9z" class="measure">
+               <g id="btheme-zfy5j2w" class="staff">
+                  <path d="M0 540 L6120 540" stroke-width="13" />
+                  <path d="M0 720 L6120 720" stroke-width="13" />
+                  <path d="M0 900 L6120 900" stroke-width="13" />
+                  <path d="M0 1080 L6120 1080" stroke-width="13" />
+                  <path d="M0 1260 L6120 1260" stroke-width="13" />
+                  <g id="btheme-iapfhy9" class="clef">
+                     <use href="#btheme-E050-o1g77oh7" transform="translate(90, 1080) scale(0.72, 0.72)" />
+                  </g>
+                  <g id="btheme-jbncsse" class="keySig">
+                     <g id="btheme-k1f2bze0" class="keyAccid">
+                        <use href="#btheme-E260-o1g77oh7" transform="translate(735, 900) scale(0.72, 0.72)" />
+                     </g>
+                     <g id="btheme-l1cwxn0w" class="keyAccid">
+                        <use href="#btheme-E260-o1g77oh7" transform="translate(915, 630) scale(0.72, 0.72)" />
+                     </g>
+                     <g id="btheme-m1s9quf3" class="keyAccid">
+                        <use href="#btheme-E260-o1g77oh7" transform="translate(1095, 990) scale(0.72, 0.72)" />
+                     </g>
+                  </g>
+                  <g id="btheme-ni2rdwl" class="meterSig">
+                     <use href="#btheme-E08A-o1g77oh7" transform="translate(1417, 900) scale(0.72, 0.72)" />
+                  </g>
+                  <g id="btheme-y1hhvp41" class="layer">
+                     <g id="btheme-z136sarx" class="rest">
+                        <use href="#btheme-E4E6-o1g77oh7" transform="translate(1985, 900) scale(0.72, 0.72)" />
+                     </g>
+                     <g id="btheme-d1f0dex" class="beam">
+                        <polygon points="2435,1530 2927,1575 2927,1485 2435,1440" />
+                        <polygon points="2435,1395 2927,1440 2927,1350 2435,1305" />
+                        <g id="btheme-alywwqo" class="note">
+                           <g class="notehead">
+                              <use href="#btheme-E0A4-o1g77oh7" transform="translate(2435, 810) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="btheme-qkx0knw" class="stem">
+                              <path d="M2444 838 L2444 1512" stroke-width="18" />
+                           </g>
+                        </g>
+                        <g id="btheme-bxurlhq" class="note">
+                           <g class="notehead">
+                              <use href="#btheme-E0A4-o1g77oh7" transform="translate(2909, 900) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="btheme-r1upxf9c" class="stem">
+                              <path d="M2918 928 L2918 1557" stroke-width="18" />
+                           </g>
+                           <g id="btheme-c1trchtx" class="accid">
+                              <use href="#btheme-E261-o1g77oh7" transform="translate(2751, 900) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                     </g>
+                     <g id="btheme-gvvxcws" class="beam">
+                        <polygon points="3433,225 3901,270 3901,360 3433,315" />
+                        <g id="btheme-e185ushm" class="note">
+                           <g class="notehead">
+                              <use href="#btheme-E0A4-o1g77oh7" transform="translate(3225, 810) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="btheme-surn87e" class="stem">
+                              <path d="M3442 782 L3442 243" stroke-width="18" />
+                           </g>
+                        </g>
+                        <g id="btheme-fz7qip8" class="note">
+                           <g class="notehead">
+                              <use href="#btheme-E0A4-o1g77oh7" transform="translate(3675, 1080) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="btheme-t1yz906v" class="stem">
+                              <path d="M3892 1052 L3892 288" stroke-width="18" />
+                           </g>
+                        </g>
+                     </g>
+                     <g id="btheme-mf3fik9" class="beam">
+                        <polygon points="4125,1530 4909,1440 4909,1350 4125,1440" />
+                        <polygon points="4584,1343 4909,1305 4909,1215 4584,1253" />
+                        <g id="btheme-hiq49k4" class="note">
+                           <g class="notehead">
+                              <use href="#btheme-E0A4-o1g77oh7" transform="translate(4125, 990) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="btheme-u1aw4x5t" class="stem">
+                              <path d="M4134 1018 L4134 1512" stroke-width="18" />
+                           </g>
+                           <g id="btheme-e10euf2c" class="accid" />
+                        </g>
+                        <g id="btheme-jt7bvig" class="note">
+                           <g class="notehead">
+                              <use href="#btheme-E0A4-o1g77oh7" transform="translate(4575, 810) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="btheme-vm66zwg" class="stem">
+                              <path d="M4584 838 L4584 1460" stroke-width="18" />
+                           </g>
+                        </g>
+                        <g id="btheme-k1xlevuc" class="note">
+                           <g class="notehead">
+                              <use href="#btheme-E0A4-o1g77oh7" transform="translate(4891, 900) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="btheme-wg7335s" class="stem">
+                              <path d="M4900 928 L4900 1422" stroke-width="18" />
+                           </g>
+                           <g id="btheme-h5lio4i" class="accid" />
+                        </g>
+                     </g>
+                     <g id="btheme-pqt7x6m" class="beam">
+                        <polygon points="5207,1485 5675,1440 5675,1350 5207,1395" />
+                        <g id="btheme-nbe5i16" class="note">
+                           <g class="notehead">
+                              <use href="#btheme-E0A4-o1g77oh7" transform="translate(5207, 810) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="btheme-x12tt32h" class="stem">
+                              <path d="M5216 838 L5216 1467" stroke-width="18" />
+                           </g>
+                        </g>
+                        <g id="btheme-o2fcdf" class="note">
+                           <g class="notehead">
+                              <use href="#btheme-E0A4-o1g77oh7" transform="translate(5657, 720) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="btheme-y1ay82sf" class="stem">
+                              <path d="M5666 748 L5666 1422" stroke-width="18" />
+                           </g>
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="btheme-r5qwtwb" class="barLine">
+                  <path d="M6107 540 L6107 1260" stroke-width="27" />
+               </g>
+            </g>
+            <g id="btheme-r1buvlha" class="measure">
+               <g id="btheme-adff9wz" class="staff">
+                  <path d="M6120 540 L10421 540" stroke-width="13" />
+                  <path d="M6120 720 L10421 720" stroke-width="13" />
+                  <path d="M6120 900 L10421 900" stroke-width="13" />
+                  <path d="M6120 1080 L10421 1080" stroke-width="13" />
+                  <path d="M6120 1260 L10421 1260" stroke-width="13" />
+                  <g id="btheme-a8pwnjc" class="layer">
+                     <g id="btheme-fgwo3n6" class="beam">
+                        <polygon points="6508,225 7450,225 7450,315 6508,315" />
+                        <polygon points="6967,360 7450,360 7450,450 6967,450" />
+                        <g id="btheme-b1g9s4p0" class="note">
+                           <g class="notehead">
+                              <use href="#btheme-E0A4-o1g77oh7" transform="translate(6300, 1080) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="btheme-z17qu6s2" class="stem">
+                              <path d="M6517 1052 L6517 243" stroke-width="18" />
+                           </g>
+                        </g>
+                        <g id="btheme-cvjpuaw" class="note">
+                           <g class="notehead">
+                              <use href="#btheme-E0A4-o1g77oh7" transform="translate(6750, 810) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="btheme-a1fxrkdg" class="stem">
+                              <path d="M6967 782 L6967 243" stroke-width="18" />
+                           </g>
+                        </g>
+                        <g id="btheme-d13ubhnz" class="note">
+                           <g class="notehead">
+                              <use href="#btheme-E0A4-o1g77oh7" transform="translate(7224, 900) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="btheme-bisd2vu" class="stem">
+                              <path d="M7441 872 L7441 243" stroke-width="18" />
+                           </g>
+                           <g id="btheme-e1dj7d9q" class="accid">
+                              <use href="#btheme-E261-o1g77oh7" transform="translate(7066, 900) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                     </g>
+                     <g id="btheme-ixoscvo" class="beam">
+                        <polygon points="7540,1485 8008,1440 8008,1350 7540,1395" />
+                        <g id="btheme-g2hf8tl" class="note">
+                           <g class="notehead">
+                              <use href="#btheme-E0A4-o1g77oh7" transform="translate(7540, 810) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="btheme-c1kgfacj" class="stem">
+                              <path d="M7549 838 L7549 1467" stroke-width="18" />
+                           </g>
+                        </g>
+                        <g id="btheme-hfi5uko" class="note">
+                           <g class="notehead">
+                              <use href="#btheme-E0A4-o1g77oh7" transform="translate(7990, 720) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="btheme-d1k2ssza" class="stem">
+                              <path d="M7999 748 L7999 1422" stroke-width="18" />
+                           </g>
+                        </g>
+                     </g>
+                     <g id="btheme-lxzalyl" class="beam">
+                        <polygon points="8648,450 8982,405 8982,495 8648,540" />
+                        <polygon points="8648,585 8982,540 8982,630 8648,675" />
+                        <g id="btheme-jd8qhvg" class="note">
+                           <g class="notehead">
+                              <use href="#btheme-E0A4-o1g77oh7" transform="translate(8440, 1170) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="btheme-ebn93ki" class="stem">
+                              <path d="M8657 1142 L8657 468" stroke-width="18" />
+                           </g>
+                        </g>
+                        <g id="btheme-k136x16s" class="note">
+                           <g class="notehead">
+                              <use href="#btheme-E0A4-o1g77oh7" transform="translate(8756, 1080) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="btheme-f1ua6lf5" class="stem">
+                              <path d="M8973 1052 L8973 423" stroke-width="18" />
+                           </g>
+                        </g>
+                     </g>
+                     <g id="btheme-mrhx3zq" class="note">
+                        <g class="notehead">
+                           <use href="#btheme-E0A4-o1g77oh7" transform="translate(9072, 990) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="btheme-g1mhpf56" class="stem">
+                           <path d="M9289 962 L9289 360" stroke-width="18" />
+                        </g>
+                        <g id="btheme-ihhwpxn" class="accid" />
+                     </g>
+                     <g id="btheme-qiivtc8" class="beam">
+                        <polygon points="9970,405 10304,450 10304,540 9970,495" />
+                        <polygon points="9970,540 10304,585 10304,675 9970,630" />
+                        <g id="btheme-o12afe9w" class="note">
+                           <g class="notehead">
+                              <use href="#btheme-E0A4-o1g77oh7" transform="translate(9762, 1080) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="btheme-h1tc7km8" class="stem">
+                              <path d="M9979 1052 L9979 423" stroke-width="18" />
+                           </g>
+                        </g>
+                        <g id="btheme-pat90kc" class="note">
+                           <g class="notehead">
+                              <use href="#btheme-E0A4-o1g77oh7" transform="translate(10078, 1170) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="btheme-i1h1bwdp" class="stem">
+                              <path d="M10295 1142 L10295 468" stroke-width="18" />
+                           </g>
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="btheme-t1omixzp" class="barLine">
+                  <path d="M10408 540 L10408 1260" stroke-width="27" />
+               </g>
+            </g>
+            <g id="btheme-h6ygbq1" class="measure">
+               <g id="btheme-qj70r6u" class="staff">
+                  <path d="M10421 540 L13462 540" stroke-width="13" />
+                  <path d="M10421 720 L13462 720" stroke-width="13" />
+                  <path d="M10421 900 L13462 900" stroke-width="13" />
+                  <path d="M10421 1080 L13462 1080" stroke-width="13" />
+                  <path d="M10421 1260 L13462 1260" stroke-width="13" />
+                  <g id="btheme-b24btfc" class="layer">
+                     <g id="btheme-cvobtbn" class="note">
+                        <g class="notehead">
+                           <use href="#btheme-E0A4-o1g77oh7" transform="translate(10601, 1260) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="btheme-j16b3f9u" class="stem">
+                           <path d="M10818 1232 L10818 630" stroke-width="18" />
+                           <g id="btheme-k1f3nile" class="flag">
+                              <use href="#btheme-E240-o1g77oh7" transform="translate(10809, 630) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                        <g id="btheme-yvungph" class="accid" />
+                     </g>
+                     <g id="btheme-e1x5z05e" class="rest">
+                        <use href="#btheme-E4E6-o1g77oh7" transform="translate(11097, 900) scale(0.72, 0.72)" />
+                     </g>
+                     <g id="btheme-fk1czhl" class="rest">
+                        <use href="#btheme-E4E5-o1g77oh7" transform="translate(11547, 900) scale(0.72, 0.72)" />
+                     </g>
+                     <g id="btheme-g4qfjk" class="rest">
+                        <use href="#btheme-E4E4-o1g77oh7" transform="translate(12237, 900) scale(0.72, 0.72)" />
+                        <g class="ledgerLines" />
+                     </g>
+                  </g>
+               </g>
+               <g id="btheme-u4itfnw" class="barLine">
+                  <path d="M13287 540 L13287 1260" stroke-width="27" />
+                  <path d="M13417 540 L13417 1260" stroke-width="90" />
+               </g>
+            </g>
+            <g id="btheme-abcLine08" class="sb placeholder">
+               <ellipse cx="13462" cy="0" rx="90" ry="90" />
+            </g>
+            <g id="btheme-kxmor6e" class="systemMilestoneEnd weso844" />
+         </g>
+         <g id="btheme-l121oh8l" class="pageMilestoneEnd jcl8x03" />
+         <g id="btheme-mwcxks2" class="pageMilestoneEnd f1jtrwvt" />
+      </g>
+   </svg>
+</svg>

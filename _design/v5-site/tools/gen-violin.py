@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Shortlisted Urtext-edition options (01, 02, 03, 04, 09) for the violin side. usage: gen4.py OUT_DIR ASSET_PREFIX RESEARCH_HREF"""
-import re, sys
+import os, re, sys
 from pathlib import Path
 
 HERE = Path(__file__).parent
@@ -10,11 +10,40 @@ ONLY = sys.argv[5] if len(sys.argv) > 5 else None   # write just this option as 
 PHOTO = f"{ASSETS}/portrait.jpg"
 
 def svg(name, h, extra=""):
-    s = (HERE / "svg" / f"{name}.svg").read_text()
+    s = (HERE / "svg" / MUSIC / f"{name}.svg").read_text()
     s = re.sub(r"calc\(\d+px \*", f"calc({h}px *", s, count=1)
     if extra:
         s = s.replace('style="', f'style="{extra};', 1)
     return s
+
+# Real music only: every excerpt is quoted exactly from a public-domain work (see engrave.sh for sources).
+MUSIC = os.environ.get("MUSIC", "faure")
+PIECES = {
+ "faure": dict(
+   title="Après un rêve", short="Fauré, <i>Après un rêve</i>",
+   credit="Gabriel Fauré, <i>Après un rêve</i>, Op. 7 No. 1 (1877), words by Romain Bussine. The voice part, an octave lower, in alto clef.",
+   head="bars 2&ndash;4", system="bars 5&ndash;15",
+   sec=dict(up=("Reviens, reviens, radieuse", "bars 38&ndash;42"),
+            bio=("Je rêvais le bonheur, ardent mirage", "bars 5&ndash;8"),
+            listen=("Tes yeux étaient plus doux, ta voix pure et sonore", "bars 9&ndash;11"),
+            contact=("Je t&rsquo;appelle, ô nuit", "bars 34&ndash;38")),
+   lyric=True),
+ "bach": dict(
+   title="Fuga a 3 voci", short="Bach, Fuga 2, BWV 847",
+   credit="J. S. Bach, <i>Das wohltemperirte Clavier</i> I, Fuga 2 in C minor, BWV 847.",
+   head="subject, alto, bars 1&ndash;3", system="alto, bars 1&ndash;6",
+   sec=dict(up=("Third entry, bass", "bars 7&ndash;9"),
+            bio=("Answer, soprano", "bars 3&ndash;5"),
+            listen=("Countersubject, alto", "bars 3&ndash;5"),
+            contact=("Final entry, soprano", "bars 29&ndash;31")),
+   lyric=False),
+}
+PC = PIECES[MUSIC]
+def lab(k):   # section label: a lyric line in italics, or a fugue term
+    t = PC["sec"][k][0]
+    return f"<i>{t}</i>" if PC["lyric"] else t
+def credit(extra=""):
+    return f'<p class="credit" style="font-size:14px;font-style:normal;opacity:.8;margin:6px 0 0">{PC["credit"]}{(" " + extra) if extra else ""}</p>'
 
 BLUE = "#5f7d90"      # homage blue-grey (not a copy of any publisher's cover)
 INK = "#16181a"
@@ -162,6 +191,7 @@ h2{{font-weight:500;font-size:24px;margin:0 0 12px}} h2 .bar{{font-style:italic;
  <div class="head"><span class="ded">[Dedication: to my teachers]</span><span class="comp">Violinist<br><span class="lining">Pittsburgh, PA</span></span></div>
  <div class="sys">{svg("theme", 46)}</div>
  <div class="sys" style="margin-top:22px">{svg("system3", 34)}</div>
+ {credit(f"Above: {PC['head']}; {PC['system']}.")}
  <div style="display:grid;grid-template-columns:360px 1fr;gap:56px;margin-top:40px;align-items:start">
   <img src="{PHOTO}" alt="Portrait of Stephen Mayhew" style="width:360px;filter:grayscale(1)">
   <div style="font-size:20px"><p style="margin-top:0">{BIO_EN}</p><p>{VOICE}</p></div>
@@ -210,16 +240,17 @@ section{{margin-top:34px;scroll-margin-top:20px}}
  <div class="tsub">Concerts &middot; chamber music &middot; teaching &middot; <span class="lining">Pittsburgh, PA</span></div>
  <nav class="reh" aria-label="Rehearsal letters"><a href="#A" aria-label="A, upcoming">A</a><a href="#B" aria-label="B, biography">B</a><a href="#C" aria-label="C, listen">C</a><a href="#D" aria-label="D, contact">D</a></nav>
  <div style="display:flex;justify-content:center">{svg("theme", 40)}</div>
- <section id="A"><div class="sh"><span class="box">A</span><h2>Upcoming</h2><span class="tempo">Allegro moderato</span></div>
+ <div style="text-align:center">{credit()}</div>
+ <section id="A"><div class="sh"><span class="box">A</span><h2>Upcoming</h2><span class="tempo" style="font-weight:500">{lab("up")}</span></div>
   <div style="display:flex;align-items:center;gap:26px">{svg("rest8", 30)}<p class="cue" style="margin:0">Eight bars&rsquo; rest: [no concerts announced yet; dates to follow]</p></div>
   <div class="rows">{"".join(f"<div><span>{d}</span><span>{v} &middot; <i>{w}</i></span></div>" for d,v,w in CONCERTS)}</div></section>
- <section id="B"><div class="sh"><span class="box">B</span><h2>Biography</h2><span class="tempo">Andante</span></div>
+ <section id="B"><div class="sh"><span class="box">B</span><h2>Biography</h2><span class="tempo" style="font-weight:500">{lab("bio")}</span></div>
   <div style="display:grid;grid-template-columns:220px 1fr;gap:28px"><img src="{PHOTO}" alt="Portrait of Stephen Mayhew" style="width:220px;filter:grayscale(1)">
   <div><p style="margin-top:0">{BIO_EN}</p><p class="cue">Cue: Terre Haute Symphony Orchestra, violins, <span class="lining">2005&ndash;2012</span>.</p><p>{VOICE}</p></div></div></section>
- <section id="C"><div class="sh"><span class="box">C</span><h2>Listen</h2><span class="tempo">Adagio</span></div>
+ <section id="C"><div class="sh"><span class="box">C</span><h2>Listen</h2><span class="tempo" style="font-weight:500">{lab("listen")}</span></div>
   {photo_slot("100%","180px","[performance photo or recording still]")}
   <div class="rows">{"".join(f"<div><span>{m}</span><span>{t} &middot; <i>{c}</i></span></div>" for t,c,m in RECORDINGS)}</div></section>
- <section id="D"><div class="sh"><span class="box">D</span><h2>Contact</h2><span class="tempo">Tempo I</span></div><p>{TEACH}<br>{EMAIL}</p></section>
+ <section id="D"><div class="sh"><span class="box">D</span><h2>Contact</h2><span class="tempo" style="font-weight:500">{lab("contact")}</span></div><p>{TEACH}<br>{EMAIL}</p></section>
  <p style="font-size:13px;margin-top:40px">{COPY}</p>
  <a class="vs" href="#top">V.S.</a>
 </div>"""
@@ -252,6 +283,7 @@ body{{background:{PAPER}}}
  <div class="hd"><span>INHALT &middot; CONTENTS &middot; TABLE DES MATIÈRES</span><span>Seite / Page</span></div>
  <a class="e" href="#bio"><span class="t">Vorwort &middot; Preface<i>Préface</i></span><span class="inc">{svg("theme", 22)}</span><span class="p">III</span></a>
  {rows}
+ {credit("Incipits, in order: " + "; ".join(f"{PC['sec'][k][0]} ({PC['sec'][k][1]})" for k in ("up", "bio", "listen", "contact")) + ".")}
 </div>
 <div class="int">
  <section id="up"><h2>1 &nbsp;Upcoming</h2>{"".join(f"<p style='margin:8px 0'><span class='lining'>{d}</span> &nbsp; {v}<br><i>{w}</i></p>" for d,v,w in CONCERTS)}</section>
@@ -261,7 +293,7 @@ body{{background:{PAPER}}}
 </div>"""
     return page("Mayhew: Violin (Urtext) · 04 Contents", css, body)
 
-# ================================================================== 09 theme and variations
+# ================================================================== 09 one piece, section by section
 def opt09():
     css = f"""
 body{{background:{PAPER}}}
@@ -271,23 +303,24 @@ h1{{text-align:center;font-weight:500;font-size:48px;margin:0;line-height:1.1}}
 .comp{{text-align:right;font-size:18px;margin:18px 0 0}}
 .th{{display:flex;justify-content:center;margin:24px 0 8px}}
 .var{{display:grid;grid-template-columns:330px 1fr;gap:50px;padding:34px 0;border-top:1px solid #d6cfbf}}
-.var h2{{font-weight:500;font-size:26px;margin:0}} .var .tempo{{font-weight:600;font-size:17px;margin:2px 0 14px}}
+.var h2{{font-weight:500;font-size:23px;margin:0;line-height:1.2}} .var .tempo{{font-size:15px;margin:4px 0 14px}}
 """
-    vs = [("Var. I", "Upcoming", "Allegretto", "var1", "".join(f"<p style='margin:6px 0'><span class='lining'>{d}</span> &middot; {v} &middot; <i>{w}</i></p>" for d,v,w in CONCERTS)),
-          ("Var. II", "Biography", "Minore", "var2", f"<div style='display:grid;grid-template-columns:200px 1fr;gap:26px'><img src='{PHOTO}' alt='Portrait of Stephen Mayhew' style='width:200px;filter:grayscale(1)'><div><p style='margin-top:0'>{BIO_EN}</p><p>{VOICE}</p></div></div>"),
-          ("Var. III", "Listen", "Lento", "var3", photo_slot("100%","150px") + "".join(f"<p style='margin:6px 0'>{t}, <i>{c}</i> <span style='float:right'>{m}</span></p>" for t,c,m in RECORDINGS)),
-          ("Coda", "Contact", "Tempo I", "inc-contact", f"<p style='margin-top:0'>{TEACH}</p><p>{EMAIL}</p>")]
+    vs = [(lab("up"), "Upcoming", PC["sec"]["up"][1], "inc-upcoming", "".join(f"<p style='margin:6px 0'><span class='lining'>{d}</span> &middot; {v} &middot; <i>{w}</i></p>" for d,v,w in CONCERTS)),
+          (lab("bio"), "Biography", PC["sec"]["bio"][1], "inc-bio", f"<div style='display:grid;grid-template-columns:200px 1fr;gap:26px'><img src='{PHOTO}' alt='Portrait of Stephen Mayhew' style='width:200px;filter:grayscale(1)'><div><p style='margin-top:0'>{BIO_EN}</p><p>{VOICE}</p></div></div>"),
+          (lab("listen"), "Listen", PC["sec"]["listen"][1], "inc-listen", photo_slot("100%","150px") + "".join(f"<p style='margin:6px 0'>{t}, <i>{c}</i> <span style='float:right'>{m}</span></p>" for t,c,m in RECORDINGS)),
+          (lab("contact"), "Contact", PC["sec"]["contact"][1], "inc-contact", f"<p style='margin-top:0'>{TEACH}</p><p>{EMAIL}</p>")]
     blocks = "".join(f'<section class="var"><div><h2>{n}</h2><div class="tempo">{t}</div>{svg(s, 26)}</div><div><h2 style="font-size:22px;margin-bottom:10px">{h}</h2>{b}</div></section>' for n, h, t, s, b in vs)
     body = f"""{switch()}
 <div class="w">
- <h1>Thema mit Variationen</h1>
+ <h1>{PC["title"]}</h1>
  <div class="comp">Stephen Mayhew<br><span style="font-size:15px">Violine &middot; <span class="lining">Pittsburgh, PA</span></span></div>
  <div class="th">{svg("theme", 46)}</div>
- <div style="height:36px"></div>
+ <div style="text-align:center">{credit(PC["head"] + ".")}</div>
+ <div style="height:30px"></div>
  {blocks}
  <p style="font-size:13px;margin-top:30px">{COPY} &middot; Edition Mayhew SM 9</p>
 </div>"""
-    return page("Mayhew: Violin (Urtext) · 09 Variations", css, body)
+    return page("Mayhew: Violin (Urtext) · 09 " + PC["title"], css, body)
 
 OPTS = {1: opt01, 2: opt02, 3: opt03, 4: opt04, 9: opt09}  # shortlist; 05-08 and 10 were rejected
 if ONLY:
