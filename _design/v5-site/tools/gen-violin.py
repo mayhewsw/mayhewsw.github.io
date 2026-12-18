@@ -326,7 +326,7 @@ h1{{text-align:center;font-weight:500;font-size:48px;margin:0;line-height:1.1}}
 VIDEO = "YqLzZbpvyS8"   # Stephen plays Telemann, Fantasia No. 10 in D major, TWV 40:23 (confirmed; posted by David McWilliams)
 VIDEO_CAP = ("G. P. Telemann, Fantasia No. 10 in D major for violin without bass, TWV 40:23: "
              "<i>Presto</i>, <i>Largo</i>, <i>Allegro</i>. Stephen Mayhew, violin. [Year, venue.]")
-LINKS = [("YouTube", "https://www.youtube.com/@mayhewsw"), ("SoundCloud", "#"), ("[Other recordings]", "#")]
+LINKS = [("YouTube", "https://www.youtube.com/@mayhewsw"), ("SoundCloud", "https://soundcloud.com/stephen-mayhew-783898183"), ("[Other recordings]", "#")]
 INC = {"notes": "inc-upcoming", "bio": "inc-bio", "listen": "inc-listen", "contact": "inc-contact"}
 PSEC = lambda k: PC["sec"]["up" if k in ("photos", "notes") else k]
 # Blog posts on music (a Jekyll category on the real site). Titles in [brackets] are placeholders.
