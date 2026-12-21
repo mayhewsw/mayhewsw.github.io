@@ -77,6 +77,7 @@ a{{color:inherit}} .lining{{font-variant-numeric:lining-nums tabular-nums}}
 .eq .sig{{font-size:1.7em;line-height:1}} .eq .lim{{font-size:.5em;margin-top:.1em}}
 .eq .op{{margin-right:.22em}} .eq .p{{margin:0 .04em}} .eq .bar{{margin:0 .1em}}
 .eq sup{{font-size:.58em;vertical-align:.62em;line-height:0;margin-left:.03em}} .eq sub{{font-size:.6em;vertical-align:-.32em;line-height:0;margin-left:.02em}}
+.hero .mk{{position:absolute;top:16px;left:24px;line-height:0}} .hero .mk img{{width:58px;height:auto}}
 .hero h1{{font-weight:500;font-size:30px;letter-spacing:.42em;padding-left:.42em;margin:72px 0 6px;text-align:center}}
 .hero .s{{font-size:16px;letter-spacing:.24em;padding-left:.24em;opacity:.85;text-align:center}}
 .hero .cr{{position:absolute;bottom:26px;left:20px;right:20px;text-align:center;font-size:14px;opacity:.75}}
@@ -95,7 +96,7 @@ details summary{{cursor:pointer;margin-top:14px;font-style:italic}}
 posts_html = "".join(post_row(p) for p in posts[:N_POSTS])
 more_posts = "".join(post_row(p) for p in posts[N_POSTS:])
 body = f"""{nav}
-<header class="hero">{EQ}<h1>STEPHEN MAYHEW</h1><div class="s">MACHINE LEARNING &middot; PITTSBURGH</div>
+<header class="hero"><a class="mk" href="{HOME or '#'}" title="Home"><img src="{ASSETS}/mark-cream.png" alt="Stephen Mayhew: home"></a>{EQ}<h1>STEPHEN MAYHEW</h1><div class="s">MACHINE LEARNING &middot; PITTSBURGH</div>
  <div class="cr">{EQ_CREDIT}</div></header>
 <div class="w">
 <section id="about"><h2>About</h2><div class="bio"><img src="{ASSETS}/biopic-square-best.jpg" alt="Portrait of Stephen Mayhew"><div><p>{ABOUT}</p>
