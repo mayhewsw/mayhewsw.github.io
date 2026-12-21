@@ -2,6 +2,8 @@
 """Shortlisted Urtext-edition options (01, 02, 03, 04, 09) for the violin side. usage: gen4.py OUT_DIR ASSET_PREFIX RESEARCH_HREF"""
 import os, re, sys
 from pathlib import Path
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parent))
+import corner as CORNER
 
 HERE = Path(__file__).parent
 OUT, ASSETS, RESEARCH = Path(sys.argv[1]), sys.argv[2], sys.argv[3]
@@ -487,9 +489,7 @@ body{{background:{PAPER}}}
 .hero .bar svg, .hero .bar svg *{{fill:#f3efe4;stroke:#f3efe4;color:#f3efe4}}
 .hero h1{{font-weight:500;font-size:30px;letter-spacing:.42em;padding-left:.42em;margin:46px 0 6px}}
 .hero .s{{font-size:16px;letter-spacing:.24em;padding-left:.24em;opacity:.85}}
-.hero .mk{{position:absolute;top:16px;left:24px;text-align:left;z-index:5}} .hero .mk .home{{display:inline-block;line-height:0}} .hero .mk img{{width:58px;height:auto}}
-.hero .mk nav{{display:flex;flex-direction:column;gap:2px;margin-top:12px;font-size:15px;letter-spacing:.05em;line-height:1.35}}
-.hero .mk nav a,.hero .mk nav b{{color:inherit;text-decoration:none}} .hero .mk nav b{{font-weight:600}} .hero .mk nav a{{opacity:.75}} .hero .mk nav a:hover{{opacity:1;text-decoration:underline;text-underline-offset:4px}}
+{CORNER.CSS}
 .hero .cr{{position:absolute;bottom:26px;left:0;right:0;text-align:center}} .hero .cr p{{color:#f3efe4;opacity:.75}}
 .w{{max-width:860px;margin:0 auto;padding:60px 20px}}
 section{{padding:26px 0;border-bottom:1px solid #ddd6c7}} section h2{{font-weight:500;font-size:26px;margin:0 0 12px}}
@@ -498,9 +498,11 @@ section{{padding:26px 0;border-bottom:1px solid #ddd6c7}} section h2{{font-weigh
  .bio{{grid-template-columns:1fr}} .ph{{grid-template-columns:repeat(2,1fr)}} .post{{grid-template-columns:1fr}} .post .dek{{grid-column:1}}}}
 """
     secs = "".join(f'<section id="{k}"><h2>{en}</h2>{body_of(k)}</section>' for k, en, _ in SECS)
-    body = f"""<header class="hero"><div class="mk"><a class="home" href="{HOME or '#'}" title="Home"><img src="{ASSETS}/mark-cream.png" alt="Stephen Mayhew: home"></a><nav aria-label="Side"><b aria-current="page">Musician</b><a href="{RESEARCH}">Computer scientist</a></nav></div><div class="bar">{svg("hero", 76)}</div><h1>STEPHEN MAYHEW</h1><div class="s">MUSICIAN &middot; PITTSBURGH</div>
+    body = f"""{CORNER.corner(HOME, ASSETS, "music", "#", RESEARCH)}
+<header class="hero"><div class="bar">{svg("hero", 76)}</div><h1>STEPHEN MAYHEW</h1><div class="s">MUSICIAN &middot; PITTSBURGH</div>
  <div class="cr">{credit("Bar" + ("s 2&ndash;3." if MUSIC == "faure" else " 1, Adagio."))}</div></header>
-<div class="w">{secs}<p style="font-size:13px;margin-top:30px">{COPY}</p></div>"""
+<div class="w">{secs}<p style="font-size:13px;margin-top:30px">{COPY}</p></div>
+{CORNER.JS}"""
     return page("Mayhew: Violin (Urtext) · 15 One bar", css, body)
 
 OPTS = {1: opt01, 2: opt02, 3: opt03, 4: opt04, 9: opt09, 11: opt11, 12: opt12, 13: opt13, 14: opt14, 15: opt15}  # shortlist; 05-08 and 10 were rejected
