@@ -64,6 +64,7 @@ a{{color:inherit}} .lining{{font-variant-numeric:lining-nums tabular-nums}}
 {EQ_CSS}
 {CORNER.CSS}
 {CORNER.HERO_CSS}
+.hero .eq{{font-size:clamp(22px,2.7vw,38px)}}
 .hero h1{{font-weight:500;font-size:30px;letter-spacing:.42em;padding-left:.42em;margin:72px 0 6px;text-align:center}}
 .hero .s{{font-size:16px;letter-spacing:.24em;padding-left:.24em;opacity:.85;text-align:center}}
 .hero .cr{{position:absolute;bottom:26px;left:20px;right:20px;text-align:center;font-size:14px;opacity:.75}} .hero .cr a{{text-decoration:none}} .hero .cr a:hover{{text-decoration:underline}}
@@ -76,14 +77,14 @@ ol.l .t{{display:block;font-size:20px;line-height:1.3;text-decoration:none}} ol.
 ol.l .m{{display:block;font-size:16px;opacity:.8;margin-top:2px}} ol.l .y{{opacity:.7;padding-top:2px}}
 details summary{{cursor:pointer;margin-top:14px;font-style:italic}}
 .links a{{margin-right:18px}}
-@media(max-width:640px){{.bio{{grid-template-columns:1fr}} ol.l li{{grid-template-columns:48px 1fr}} .hero h1{{font-size:22px}} .eq{{font-size:7.2vw}} .hero .s{{letter-spacing:.14em;font-size:14px}}}}
+@media(max-width:640px){{.bio{{grid-template-columns:1fr}} ol.l li{{grid-template-columns:48px 1fr}} .hero h1{{font-size:22px}} .hero .eq{{font-size:6.2vw}} .hero .s{{letter-spacing:.14em;font-size:14px}}}}
 """
 
 posts_html = "".join(post_row(p) for p in posts[:N_POSTS])
 more_posts = "".join(post_row(p) for p in posts[N_POSTS:])
 body = f"""{CORNER.corner(HOME, ASSETS, "cs", VIOLIN, "#")}
 <header class="hero">{EQ}
- <div class="cr"><a href="https://aclanthology.org/K19-1060/">Mayhew et al., CoNLL 2019</a></div>
+<!-- Mayhew et al., CoNLL 2019: https://aclanthology.org/K19-1060/ -->
  <h1>STEPHEN MAYHEW</h1><div class="s">COMPUTER SCIENTIST &middot; PITTSBURGH</div>
  {CORNER.jump([("about", "About"), ("writing", "Writing"), ("publications", "Publications")])}</header>
 <!-- {EQ_CREDIT} -->

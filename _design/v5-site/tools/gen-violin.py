@@ -497,14 +497,14 @@ body{{background:{PAPER}}}
 .hero .cr{{position:absolute;bottom:26px;left:0;right:0;text-align:center}} .hero .cr p{{color:#f3efe4;opacity:.75}}
 .w{{max-width:860px;margin:0 auto;padding:60px 20px}}
 section{{padding:26px 0;border-bottom:1px solid #ddd6c7}} section h2{{font-weight:500;font-size:26px;margin:0 0 12px}}
-@media(max-width:640px){{.hero .bar{{width:100%;padding:0 14px}} .hero .bar svg{{width:100%!important;height:auto!important}}
+@media(max-width:640px){{.hero .bar{{width:100%;padding:0 34px}} .hero .bar svg{{width:100%!important;height:auto!important}}
  .hero h1{{font-size:22px;margin-top:34px}} .hero .s{{letter-spacing:.14em;font-size:14px}} .hero .cr{{left:16px;right:16px}}
  .bio{{grid-template-columns:1fr}} .ph{{grid-template-columns:repeat(2,1fr)}} .post{{grid-template-columns:1fr}} .post .dek{{grid-column:1}}}}
 """
     secs = "".join(f'<section id="{k}"><h2>{en}</h2>{body_of(k)}</section>' for k, en, _ in SECS)
     body = f"""{CORNER.corner(HOME, ASSETS, "music", "#", RESEARCH)}
-<header class="hero"><div class="bar">{svg("hero", 76)}</div>
- <div class="cr"><p class="credit" style="font-size:14px">{HERO_CREDIT[MUSIC]}</p></div>
+<header class="hero"><div class="bar">{svg("hero", 60)}</div>
+<!-- {HERO_CREDIT[MUSIC]} -->
  <h1>STEPHEN MAYHEW</h1><div class="s">MUSICIAN &middot; PITTSBURGH</div>
  {CORNER.jump([(k, en) for k, en, _ in SECS])}</header>
 <!-- {"Notes from the Mutopia Project edition (CC BY-SA 4.0) of the Bach-Gesellschaft score (1879), Adagio bar 1." if MUSIC == "bach" else "Notes from the Mutopia Project edition (CC0) of the Choudens print (1880), bars 2-3."} -->
