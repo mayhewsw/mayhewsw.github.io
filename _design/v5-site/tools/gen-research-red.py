@@ -64,6 +64,7 @@ a{{color:inherit}} .lining{{font-variant-numeric:lining-nums tabular-nums}}
 {EQ_CSS}
 {CORNER.CSS}
 {CORNER.HERO_CSS}
+{CORNER.PHOTO_CSS}
 .hero .eq{{font-size:clamp(22px,2.7vw,38px)}}
 .hero h1{{font-weight:500;font-size:30px;letter-spacing:.42em;padding-left:.42em;margin:72px 0 6px;text-align:center}}
 .hero .s{{font-size:16px;letter-spacing:.24em;padding-left:.24em;opacity:.85;text-align:center}}
@@ -83,7 +84,7 @@ details summary{{cursor:pointer;margin-top:14px;font-style:italic}}
 posts_html = "".join(post_row(p) for p in posts[:N_POSTS])
 more_posts = "".join(post_row(p) for p in posts[N_POSTS:])
 body = f"""{CORNER.corner(HOME, ASSETS, "cs", VIOLIN, "#")}
-<header class="hero">{EQ}
+<header class="hero">{CORNER.hero_photo(ASSETS + "/biopic-red.jpg")}{EQ}
 <!-- Mayhew et al., CoNLL 2019: https://aclanthology.org/K19-1060/ -->
  <h1>STEPHEN MAYHEW</h1><div class="s">COMPUTER SCIENTIST &middot; PITTSBURGH</div>
  {CORNER.jump([("about", "About"), ("writing", "Writing"), ("publications", "Publications")])}</header>

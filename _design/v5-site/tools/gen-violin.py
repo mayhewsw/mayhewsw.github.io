@@ -494,6 +494,7 @@ body{{background:{PAPER}}}
 .hero .s{{font-size:16px;letter-spacing:.24em;padding-left:.24em;opacity:.85}}
 {CORNER.CSS}
 {CORNER.HERO_CSS}
+{CORNER.PHOTO_CSS}
 .hero .cr{{position:absolute;bottom:26px;left:0;right:0;text-align:center}} .hero .cr p{{color:#f3efe4;opacity:.75}}
 .w{{max-width:860px;margin:0 auto;padding:60px 20px}}
 section{{padding:26px 0;border-bottom:1px solid #ddd6c7}} section h2{{font-weight:500;font-size:26px;margin:0 0 12px}}
@@ -503,7 +504,7 @@ section{{padding:26px 0;border-bottom:1px solid #ddd6c7}} section h2{{font-weigh
 """
     secs = "".join(f'<section id="{k}"><h2>{en}</h2>{body_of(k)}</section>' for k, en, _ in SECS)
     body = f"""{CORNER.corner(HOME, ASSETS, "music", "#", RESEARCH)}
-<header class="hero"><div class="bar">{svg("hero", 60)}</div>
+<header class="hero">{CORNER.hero_photo(ASSETS + "/portrait-blue.jpg")}<div class="bar">{svg("hero", 60)}</div>
 <!-- {HERO_CREDIT[MUSIC]} -->
  <h1>STEPHEN MAYHEW</h1><div class="s">MUSICIAN &middot; PITTSBURGH</div>
  {CORNER.jump([(k, en) for k, en, _ in SECS])}</header>

@@ -56,3 +56,23 @@ html{scroll-behavior:smooth} section{scroll-margin-top:64px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media(max-width:640px){.jump{gap:6px 16px;font-size:12px;letter-spacing:.12em}}
 """
+
+
+# A toned portrait filling the right of the coloured hero (a band across the top on a phone).
+def hero_photo(src, alt="Stephen Mayhew"):
+    return f'<figure class="hp"><img src="{src}" alt="{alt}"></figure>'
+
+
+PHOTO_CSS = """
+.hero{padding-right:38%!important}
+.hero .hp{position:absolute;top:0;right:0;bottom:0;width:38%;margin:0}
+.hero .hp img{width:100%;height:100%;object-fit:cover;object-position:42% 35%;display:block}
+.jump{right:38%}
+.hero > .bar{width:100%;padding:0 80px;text-align:center}
+@media(max-width:700px){
+ .hero > .bar{padding:0 34px}
+ .hero{padding-right:0!important;height:auto!important;min-height:0!important;justify-content:flex-start!important;padding-bottom:76px!important}
+ .hero .hp{position:relative;width:100vw;height:42vh;order:-1;margin:0 0 34px;align-self:center}
+ .jump{right:0}
+}
+"""
