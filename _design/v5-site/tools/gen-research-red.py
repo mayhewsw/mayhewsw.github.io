@@ -35,7 +35,7 @@ ABOUT = ("Stephen Mayhew is a machine learning engineer at Duolingo in Pittsburg
          "University of Pennsylvania in 2019, advised by Dan Roth, with a thesis on low-resource named entity recognition. His research covers "
          "natural language processing, especially named entity recognition, transliteration, and multilingual and cross-lingual methods for "
          "languages with little data. Before Duolingo he worked at the University of Illinois, Microsoft Research, MIT Lincoln Laboratory and "
-         f"Johns Hopkins University. He also plays the violin: see <a href=\"{VIOLIN}\">violin</a>.")
+         f"Johns Hopkins University. He is also a <a href=\"{VIOLIN}\">musician</a>.")
 
 def pub(k):
     e = bib[k]
@@ -54,18 +54,16 @@ def post_row(p):
     return (f'<li><span class="y lining">{E(p["date"][:4])}</span><span><a class="t" href="{E(SITE + p["url"])}">{E(p["title"])}</a>'
             f'{dek}</span></li>')
 
-home = f'<a href="{HOME}" title="Home">&larr; home</a><span aria-hidden="true" style="margin-right:10px"></span>' if HOME else ""
-nav = f'<nav class="sw" aria-label="Side">{home}<a href="{VIOLIN}">violin</a><span aria-hidden="true">|</span><b aria-current="page">research</b></nav>'
 
 CSS = f"""
 *{{box-sizing:border-box}} html,body{{margin:0}}
 body{{background:{PAPER};font-family:"EB Garamond",Garamond,"Times New Roman",serif;color:{INK};font-size:19px;line-height:1.45;font-variant-numeric:oldstyle-nums proportional-nums}}
 a{{color:inherit}} .lining{{font-variant-numeric:lining-nums tabular-nums}}
-.sw{{position:fixed;top:18px;right:26px;z-index:20;font-size:16px;letter-spacing:.04em;display:flex;gap:2px;align-items:center;color:{CREAM};mix-blend-mode:normal}}
-.sw a,.sw b{{padding:6px 9px;text-decoration:none}} .sw b{{font-weight:600}} .sw a{{opacity:.75}} .sw a:hover{{opacity:1}}
 .hero{{background:{RED};height:100vh;min-height:640px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:{CREAM};position:relative;padding:0 20px}}
 {EQ_CSS}
-.hero .mk{{position:absolute;top:16px;left:24px;line-height:0}} .hero .mk img{{width:58px;height:auto}}
+.hero .mk{{position:absolute;top:16px;left:24px;text-align:left;z-index:5}} .hero .mk .home{{display:inline-block;line-height:0}} .hero .mk img{{width:58px;height:auto}}
+.hero .mk nav{{display:flex;flex-direction:column;gap:2px;margin-top:12px;font-size:15px;letter-spacing:.05em;line-height:1.35}}
+.hero .mk nav a,.hero .mk nav b{{color:inherit;text-decoration:none}} .hero .mk nav b{{font-weight:600}} .hero .mk nav a{{opacity:.75}} .hero .mk nav a:hover{{opacity:1;text-decoration:underline;text-underline-offset:4px}}
 .hero h1{{font-weight:500;font-size:30px;letter-spacing:.42em;padding-left:.42em;margin:72px 0 6px;text-align:center}}
 .hero .s{{font-size:16px;letter-spacing:.24em;padding-left:.24em;opacity:.85;text-align:center}}
 .hero .cr{{position:absolute;bottom:26px;left:20px;right:20px;text-align:center;font-size:14px;opacity:.75}}
@@ -83,8 +81,7 @@ details summary{{cursor:pointer;margin-top:14px;font-style:italic}}
 
 posts_html = "".join(post_row(p) for p in posts[:N_POSTS])
 more_posts = "".join(post_row(p) for p in posts[N_POSTS:])
-body = f"""{nav}
-<header class="hero"><a class="mk" href="{HOME or '#'}" title="Home"><img src="{ASSETS}/mark-cream.png" alt="Stephen Mayhew: home"></a>{EQ}<h1>STEPHEN MAYHEW</h1><div class="s">MACHINE LEARNING &middot; PITTSBURGH</div>
+body = f"""<header class="hero"><div class="mk"><a class="home" href="{HOME or '#'}" title="Home"><img src="{ASSETS}/mark-cream.png" alt="Stephen Mayhew: home"></a><nav aria-label="Side"><a href="{VIOLIN}">Musician</a><b aria-current="page">Computer scientist</b></nav></div>{EQ}<h1>STEPHEN MAYHEW</h1><div class="s">COMPUTER SCIENTIST &middot; PITTSBURGH</div>
  <div class="cr">{EQ_CREDIT}</div></header>
 <div class="w">
 <section id="about"><h2>About</h2><div class="bio"><img src="{ASSETS}/biopic-square-best.jpg" alt="Portrait of Stephen Mayhew"><div><p>{ABOUT}</p>

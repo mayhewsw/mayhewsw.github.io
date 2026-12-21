@@ -90,7 +90,7 @@ RECORDINGS = [("[Work title]", "[Composer], [year]", "[mm:ss]") for _ in range(3
 # No computer science here: the day job lives on the research side.
 BIO_EN = ("Stephen Mayhew is a violinist in Pittsburgh. From 2005 to 2012 he played with the Terre Haute Symphony Orchestra, "
           "and in 2012 he completed a minor in music at Rose-Hulman Institute of Technology. "
-          f"For his day job, see <a href=\"{RESEARCH}\">research</a>.")
+          f"By day he is a <a href=\"{RESEARCH}\">computer scientist</a>.")
 BIO_FR = ("Stephen Mayhew est violoniste et vit à Pittsburgh. De 2005 à 2012, il a joué au sein du Terre Haute Symphony Orchestra ; "
           "en 2012, il est diplômé du Rose-Hulman Institute of Technology (B.S. en informatique, mineure en musique). "
           "Le jour, il est ingénieur en apprentissage automatique chez Duolingo.")
@@ -487,7 +487,9 @@ body{{background:{PAPER}}}
 .hero .bar svg, .hero .bar svg *{{fill:#f3efe4;stroke:#f3efe4;color:#f3efe4}}
 .hero h1{{font-weight:500;font-size:30px;letter-spacing:.42em;padding-left:.42em;margin:46px 0 6px}}
 .hero .s{{font-size:16px;letter-spacing:.24em;padding-left:.24em;opacity:.85}}
-.hero .mk{{position:absolute;top:16px;left:24px;line-height:0}} .hero .mk img{{width:58px;height:auto}}
+.hero .mk{{position:absolute;top:16px;left:24px;text-align:left;z-index:5}} .hero .mk .home{{display:inline-block;line-height:0}} .hero .mk img{{width:58px;height:auto}}
+.hero .mk nav{{display:flex;flex-direction:column;gap:2px;margin-top:12px;font-size:15px;letter-spacing:.05em;line-height:1.35}}
+.hero .mk nav a,.hero .mk nav b{{color:inherit;text-decoration:none}} .hero .mk nav b{{font-weight:600}} .hero .mk nav a{{opacity:.75}} .hero .mk nav a:hover{{opacity:1;text-decoration:underline;text-underline-offset:4px}}
 .hero .cr{{position:absolute;bottom:26px;left:0;right:0;text-align:center}} .hero .cr p{{color:#f3efe4;opacity:.75}}
 .w{{max-width:860px;margin:0 auto;padding:60px 20px}}
 section{{padding:26px 0;border-bottom:1px solid #ddd6c7}} section h2{{font-weight:500;font-size:26px;margin:0 0 12px}}
@@ -496,8 +498,7 @@ section{{padding:26px 0;border-bottom:1px solid #ddd6c7}} section h2{{font-weigh
  .bio{{grid-template-columns:1fr}} .ph{{grid-template-columns:repeat(2,1fr)}} .post{{grid-template-columns:1fr}} .post .dek{{grid-column:1}}}}
 """
     secs = "".join(f'<section id="{k}"><h2>{en}</h2>{body_of(k)}</section>' for k, en, _ in SECS)
-    body = f"""{switch(dark=True)}
-<header class="hero"><a class="mk" href="{HOME or '#'}" title="Home"><img src="{ASSETS}/mark-cream.png" alt="Stephen Mayhew: home"></a><div class="bar">{svg("hero", 76)}</div><h1>STEPHEN MAYHEW</h1><div class="s">VIOLIN &middot; PITTSBURGH</div>
+    body = f"""<header class="hero"><div class="mk"><a class="home" href="{HOME or '#'}" title="Home"><img src="{ASSETS}/mark-cream.png" alt="Stephen Mayhew: home"></a><nav aria-label="Side"><b aria-current="page">Musician</b><a href="{RESEARCH}">Computer scientist</a></nav></div><div class="bar">{svg("hero", 76)}</div><h1>STEPHEN MAYHEW</h1><div class="s">MUSICIAN &middot; PITTSBURGH</div>
  <div class="cr">{credit("Bar" + ("s 2&ndash;3." if MUSIC == "faure" else " 1, Adagio."))}</div></header>
 <div class="w">{secs}<p style="font-size:13px;margin-top:30px">{COPY}</p></div>"""
     return page("Mayhew: Violin (Urtext) · 15 One bar", css, body)
