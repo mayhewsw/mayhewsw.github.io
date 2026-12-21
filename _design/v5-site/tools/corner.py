@@ -20,7 +20,7 @@ def corner(home, assets, current, musician_href, cs_href):
     return (f'<header class="tb"><a class="home" href="{home or "#"}" title="Home">'
             f'<img class="cr" src="{assets}/mark-cream.png" alt="Stephen Mayhew: home">'
             f'<img class="ink" src="{assets}/mark-ink.png" alt="" aria-hidden="true"></a>'
-            + ("" if current is None else
+            + ("" if True else  # side links removed at Stephen's request; the S mark goes home
                f'<nav aria-label="Side">{item("Musician", musician_href, "music")}<span aria-hidden="true">&middot;</span>'
                f'{item("Computer scientist", cs_href, "cs")}</nav>')
             + '</header>')

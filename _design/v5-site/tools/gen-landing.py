@@ -25,10 +25,11 @@ bach = (here / "svg" / "bach" / "hero.svg").read_text()
 
 css = f"""
 *{{box-sizing:border-box}} html,body{{margin:0;height:100%}}
-body{{background:{PURPLE};color:{CREAM};font-family:"EB Garamond",Garamond,"Times New Roman",serif;transition:background-color .5s ease}}
-body:has(.mus:hover),body:has(.mus:focus-visible){{background:{BLUE}}}
-body:has(.cs:hover),body:has(.cs:focus-visible){{background:{RED}}}
-@media (prefers-reduced-motion:reduce){{body{{transition:none}}}}
+body{{background:{PURPLE};color:{CREAM};font-family:"EB Garamond",Garamond,"Times New Roman",serif;}}
+.pick a .glyph,.pick a .lab{{transition:filter .35s ease,text-shadow .35s ease}}
+.pick a:hover .glyph,.pick a:focus-visible .glyph{{filter:drop-shadow(0 0 6px rgba(255,248,230,.55)) drop-shadow(0 0 18px rgba(255,248,230,.3))}}
+.pick a:hover .lab,.pick a:focus-visible .lab{{text-shadow:0 0 10px rgba(255,248,230,.6)}}
+@media (prefers-reduced-motion:reduce){{.pick a .glyph,.pick a .lab{{transition:none}}}}
 a{{color:inherit;text-decoration:none}}
 {CORNER.CSS}
 .wrap{{display:grid;grid-template-columns:50% 50%;min-height:100vh}}
@@ -44,7 +45,6 @@ h1{{font-weight:500;font-size:30px;letter-spacing:.42em;padding-left:.42em;margi
 {EQ_CSS}
 .cs .eq{{font-size:clamp(20px,2vw,28px);padding-bottom:0}}
 .lab{{font-size:20px;white-space:nowrap}}
-.pick a:hover .lab,.pick a:focus-visible .lab{{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}}
 .pick a:focus-visible{{outline:1px solid {CREAM};outline-offset:6px}}
 .badge{{position:fixed;right:14px;bottom:14px;background:#c9a96e;color:#1a1a1a;font:13px/1 system-ui,sans-serif;letter-spacing:.04em;padding:9px 12px}}
 @media(max-width:700px){{.wrap{{grid-template-columns:1fr;grid-template-rows:auto auto}} .photo{{order:-1;height:40vh}} main{{min-height:0;padding:36px 20px 70px}}
