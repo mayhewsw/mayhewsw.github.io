@@ -329,6 +329,12 @@ h1{{text-align:center;font-weight:500;font-size:48px;margin:0;line-height:1.1}}
 VIDEO = "YqLzZbpvyS8"   # Stephen plays Telemann, Fantasia No. 10 in D major, TWV 40:23 (confirmed; posted by David McWilliams)
 VIDEO_CAP = ("G. P. Telemann, Fantasia No. 10 in D major for violin without bass, TWV 40:23: "
              "<i>Presto</i>, <i>Largo</i>, <i>Allegro</i>. Stephen Mayhew, violin. [Year, venue.]")
+# Stephen's SoundCloud album: Bach, Cello Suite No. 1 on viola, recorded at home
+# (https://soundcloud.com/stephen-mayhew-783898183/sets/bach-cello-suite-no-1-in-g; playlist id from SoundCloud's oEmbed).
+ALBUM_URL = "https://soundcloud.com/stephen-mayhew-783898183/sets/bach-cello-suite-no-1-in-g"
+ALBUM_PLAYER = ("https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/2251699991"
+                "&color=%235f7d90&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=false")
+ALBUM_CAP = "J. S. Bach, Cello Suite No. 1 in G major, BWV 1007, played on viola. Recorded at home."
 LINKS = [("YouTube", "https://www.youtube.com/@mayhewsw"), ("SoundCloud", "https://soundcloud.com/stephen-mayhew-783898183"), ("[Other recordings]", "#")]
 INC = {"notes": "inc-upcoming", "bio": "inc-bio", "listen": "inc-listen", "contact": "inc-contact"}
 PSEC = lambda k: PC["sec"]["up" if k in ("photos", "notes") else k]
@@ -355,8 +361,11 @@ def body_of(k):
                        f"{f'<span class=dek>{x}</span>' if x else ''}</div>" for d, t, x in POSTS)
     if k == "listen":
         return (f"<div class='vid'><iframe src='https://www.youtube-nocookie.com/embed/{VIDEO}' loading='lazy' "
-                f"title='Telemann, Fantasia No. 10 in D major, played by Stephen Mayhew' allow='encrypted-media; picture-in-picture' allowfullscreen></iframe></div>"
+                f"title='Telemann, Fantasia No. 10 in D major, played by Stephen Mayhew' allow='encrypted-media; picture-in-picture' referrerpolicy='strict-origin-when-cross-origin' allowfullscreen></iframe></div>"
                 f"<p class='vcap'>{VIDEO_CAP}</p>"
+                f"<div class='album'><iframe src='{ALBUM_PLAYER}' loading='lazy' title='Bach, Cello Suite No. 1, played on viola by Stephen Mayhew (SoundCloud)' "
+                f"allow='autoplay; encrypted-media'></iframe></div>"
+                f"<p class='vcap'>{ALBUM_CAP}</p>"
                 f"<p class='links'>{' &middot; '.join(f'<a href={chr(39)}{u}{chr(39)}>{t}</a>' for t, u in LINKS)}</p>")
     return f"<p style='margin-top:0'>{TEACH}</p><p>{EMAIL}</p>"
 COMMON = """
@@ -366,6 +375,7 @@ COMMON = """
 .ph img{filter:grayscale(1)} .ph .slot{border:1px solid currentColor;display:flex;align-items:center;justify-content:center;font-style:italic;opacity:.6}
 .vid{position:relative;aspect-ratio:16/9;max-width:820px} .vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .vcap{font-size:16px;margin:10px 0 4px}
+.album{max-width:820px;margin-top:36px} .album iframe{display:block;width:100%;height:352px;border:0}
 .post{display:grid;grid-template-columns:110px 1fr;column-gap:18px;padding:10px 0;border-bottom:1px solid #ddd6c7;text-decoration:none}
 .post .pt{font-size:21px;text-decoration:none} .post .dek{grid-column:2;font-style:italic;font-size:16px;opacity:.8} .post .pt:hover{text-decoration:underline} .links{font-size:17px;letter-spacing:.03em}
 """
