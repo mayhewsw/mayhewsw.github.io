@@ -509,7 +509,7 @@ section{{padding:26px 0;border-bottom:1px solid #ddd6c7}} section h2{{font-weigh
     body = f"""{CORNER.corner(HOME, ASSETS, "music", "#", RESEARCH)}
 <header class="hero">{CORNER.hero_photo(ASSETS + "/violin-blue.jpg", "Stephen Mayhew with his violin", "40% 6%", "30% 4%")}<div class="bar">{svg("hero", 60)}</div>
 <!-- {HERO_CREDIT[MUSIC]} -->
- <h1>STEPHEN MAYHEW</h1>
+ <h1>STEPHEN MAYHEW</h1><div class="s">Musician</div>
  {CORNER.jump([(k, en) for k, en, _ in SECS])}</header>
 <!-- {"Notes from the Mutopia Project edition (CC BY-SA 4.0) of the Bach-Gesellschaft score (1879), Adagio bar 1." if MUSIC == "bach" else "Notes from the Mutopia Project edition (CC0) of the Choudens print (1880), bars 2-3."} -->
 <div class="w">{secs}<p style="font-size:13px;margin-top:30px">{COPY}</p></div>

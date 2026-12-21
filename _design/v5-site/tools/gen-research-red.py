@@ -86,7 +86,7 @@ more_posts = "".join(post_row(p) for p in posts[N_POSTS:])
 body = f"""{CORNER.corner(HOME, ASSETS, "cs", VIOLIN, "#")}
 <header class="hero">{CORNER.hero_photo(ASSETS + "/cs-red.jpg", "Stephen Mayhew", "44% 40%", "45% 30%")}{EQ}
 <!-- Mayhew et al., CoNLL 2019: https://aclanthology.org/K19-1060/ -->
- <h1>STEPHEN MAYHEW</h1>
+ <h1>STEPHEN MAYHEW</h1><div class="s">Computer scientist</div>
  {CORNER.jump([("about", "About"), ("writing", "Writing"), ("publications", "Publications")])}</header>
 <!-- {EQ_CREDIT} -->
 <div class="w">
