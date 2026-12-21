@@ -50,6 +50,14 @@ html{scroll-behavior:smooth} section{scroll-margin-top:64px}
  .hero .hp img[style*="--pp"]{object-position:var(--pp)!important}
 }
 
+
+.hero > .bar,.hero > .eq{position:absolute;z-index:3;right:0;width:50%;bottom:7%;padding:0 48px!important;margin:0;text-align:center}
+.hero .hp::before{content:"";position:absolute;inset:auto 0 0 0;height:48%;z-index:2;pointer-events:none;
+ background:linear-gradient(rgba(42,17,16,0),rgba(42,17,16,.62) 55%,rgba(42,17,16,.8))}
+@media(max-width:700px){
+ .hero > .bar,.hero > .eq{width:100%;left:0;bottom:auto;top:calc(46vh - 16px);transform:translateY(-100%);padding:0 28px!important}
+}
+
 .hero .eq{font-size:clamp(22px,2.7vw,38px)}
 .hero h1{font-weight:500;font-size:30px;letter-spacing:.42em;padding-left:.42em;margin:72px 0 6px;text-align:center}
 .hero .s{font-size:16px;letter-spacing:.24em;padding-left:.24em;opacity:.85;text-align:center}

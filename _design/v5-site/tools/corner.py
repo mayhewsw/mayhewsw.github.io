@@ -76,3 +76,17 @@ PHOTO_CSS = """
  .hero .hp img[style*="--pp"]{object-position:var(--pp)!important}
 }
 """
+
+
+# Variant: the symbol sits over the bottom quarter of the photo (music over the musician,
+# the equation over the thinker), on a shade of the page colour so it reads. The colour half
+# keeps only the name.
+def overlay_css(shade):
+    return """
+.hero > .bar,.hero > .eq{position:absolute;z-index:3;right:0;width:50%;bottom:7%;padding:0 48px!important;margin:0;text-align:center}
+.hero .hp::before{content:"";position:absolute;inset:auto 0 0 0;height:48%;z-index:2;pointer-events:none;
+ background:linear-gradient(rgba(%s,0),rgba(%s,.62) 55%%,rgba(%s,.8))}
+@media(max-width:700px){
+ .hero > .bar,.hero > .eq{width:100%%;left:0;bottom:auto;top:calc(46vh - 16px);transform:translateY(-100%%);padding:0 28px!important}
+}
+""".replace("%s", shade).replace("%%", "%")
