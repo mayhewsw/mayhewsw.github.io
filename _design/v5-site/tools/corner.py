@@ -1,9 +1,11 @@
-"""The top-left corner shared by the blue (musician) and red (computer scientist) pages:
-the S mark, which goes home, with "Musician" and "Computer scientist" under it.
+"""Shared frame for the three pages (layout C, "split down the middle").
 
-It stays fixed while the page scrolls. Over the coloured hero it is cream; once the cream
-sections pass under it, it turns ink (the dark mark-ink.png and dark text). On a phone, where
-the text runs edge to edge, the ink state becomes a thin paper bar across the top.
+- One top bar, the same on every page: the S mark on the left (it goes home), and
+  "Musician · Computer scientist" on the right, the current page in bold. It is cream over
+  the coloured hero and turns to a paper bar with ink type once the page scrolls past it.
+- Every hero is the same split: the colour half on the left holds the symbol and the name,
+  the toned photo fills the right half. On a phone the photo is a band across the top.
+- Spaced capitals are for the name only; everything else is plain Garamond.
 """
 
 INK = "#16181a"
@@ -12,70 +14,65 @@ CREAM = "#f3efe4"
 
 
 def corner(home, assets, current, musician_href, cs_href):
+    """The top bar. current is "music", "cs" or None (the landing page)."""
     def item(label, href, key):
         return f'<b aria-current="page">{label}</b>' if current == key else f'<a href="{href}">{label}</a>'
-    return (f'<div class="mk"><a class="home" href="{home or "#"}" title="Home">'
+    return (f'<header class="tb"><a class="home" href="{home or "#"}" title="Home">'
             f'<img class="cr" src="{assets}/mark-cream.png" alt="Stephen Mayhew: home">'
             f'<img class="ink" src="{assets}/mark-ink.png" alt="" aria-hidden="true"></a>'
-            f'<nav aria-label="Side">{item("Musician", musician_href, "music")}{item("Computer scientist", cs_href, "cs")}</nav></div>')
+            + ("" if current is None else
+               f'<nav aria-label="Side">{item("Musician", musician_href, "music")}<span aria-hidden="true">&middot;</span>'
+               f'{item("Computer scientist", cs_href, "cs")}</nav>')
+            + '</header>')
 
 
 CSS = f"""
-.mk{{position:fixed;top:16px;left:24px;z-index:30;color:{CREAM};text-align:left;transition:color .25s}}
-.mk .home{{display:inline-block;line-height:0}} .mk img{{width:58px;height:auto}} .mk img.ink{{display:none}}
-.mk nav{{display:flex;flex-direction:column;gap:2px;margin-top:12px;font-size:15px;letter-spacing:.05em;line-height:1.35}}
-.mk nav a,.mk nav b{{color:inherit;text-decoration:none}} .mk nav b{{font-weight:600}} .mk nav a{{opacity:.75}}
-.mk nav a:hover{{opacity:1;text-decoration:underline;text-underline-offset:4px}}
-.mk.paper{{color:{INK}}} .mk.paper img.cr{{display:none}} .mk.paper img.ink{{display:inline}}
-@media(max-width:1200px){{
- .mk.paper{{left:0;right:0;top:0;padding:8px 16px;background:{PAPER};border-bottom:1px solid #ddd6c7;display:flex;align-items:center;gap:16px}}
- .mk.paper img{{width:30px}} .mk.paper nav{{flex-direction:row;margin:0;gap:16px}}
-}}
-@media (prefers-reduced-motion:reduce){{.mk{{transition:none}}}}
+.tb{{position:fixed;top:0;left:0;right:0;z-index:30;display:flex;align-items:center;justify-content:space-between;
+ padding:16px 28px;color:{CREAM};transition:color .25s,background-color .25s}}
+.tb .home{{display:inline-block;line-height:0}} .tb img{{width:46px;height:auto;transition:width .25s}} .tb img.ink{{display:none}}
+.tb nav{{display:flex;align-items:baseline;gap:12px;font-size:17px;font-family:"EB Garamond",Garamond,serif}}
+.tb nav a,.tb nav b{{color:inherit;text-decoration:none}} .tb nav b{{font-weight:600}} .tb nav a{{opacity:.9}} .tb:not(.paper) nav{{text-shadow:0 1px 6px rgba(0,0,0,.35)}} .tb nav span{{opacity:.6}}
+.tb nav a:hover{{opacity:1;text-decoration:underline;text-underline-offset:4px}}
+.tb.paper{{color:{INK};background:{PAPER};border-bottom:1px solid #ddd6c7;padding-top:8px;padding-bottom:8px}}
+.tb.paper img{{width:30px}} .tb.paper img.cr{{display:none}} .tb.paper img.ink{{display:inline}}
+@media(max-width:640px){{.tb{{padding:12px 16px}} .tb img{{width:38px}} .tb nav{{font-size:15px;gap:8px}}}}
+@media (prefers-reduced-motion:reduce){{.tb,.tb img{{transition:none}}}}
 """
 
-# Ink once the hero's bottom edge is above the corner (about 120px from the top).
-JS = """<script>{const m=document.querySelector('.mk'),h=document.querySelector('.hero');
-if(m&&h&&'IntersectionObserver' in window){const io=new IntersectionObserver(([e])=>m.classList.toggle('paper',!e.isIntersecting),{rootMargin:'-120px 0px 0px 0px'});io.observe(h)}}</script>"""
+# Paper once the hero has scrolled up past the bar.
+JS = """<script>{const m=document.querySelector('.tb'),h=document.querySelector('.hero');
+if(m&&h&&'IntersectionObserver' in window){const io=new IntersectionObserver(([e])=>m.classList.toggle('paper',!e.isIntersecting),{rootMargin:'-70px 0px 0px 0px'});io.observe(h)}}</script>"""
 
 
-# The coloured hero is shorter than the screen so the first cream section peeks out below it,
-# and its bottom edge carries links to the sections underneath.
-def jump(items):
-    return ('<nav class="jump" aria-label="On this page">'
-            + "".join(f'<a href="#{k}">{label}</a>' for k, label in items) + "</nav>")
+def jump(items):   # section links: no longer used in layout C
+    return ""
 
 
+# The hero is a little shorter than the screen, so the first cream section shows beneath it.
 HERO_CSS = """
 .hero{height:82vh!important;min-height:560px!important}
-.hero .cr{position:static!important;margin-top:16px;text-align:center;font-size:14px;opacity:.75}
-.hero .cr p{margin:0!important}
-.jump{position:absolute;bottom:24px;left:0;right:0;display:flex;justify-content:center;flex-wrap:wrap;gap:6px 28px;padding:0 16px;font-size:14px;letter-spacing:.18em;text-transform:uppercase}
-.jump a{color:inherit;text-decoration:none;opacity:.85} .jump a:hover{opacity:1;text-decoration:underline;text-underline-offset:5px}
+.hero .s{letter-spacing:.02em!important;padding-left:0!important;font-style:italic;font-size:19px!important;opacity:.85}
 html{scroll-behavior:smooth} section{scroll-margin-top:64px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media(max-width:640px){.jump{gap:6px 16px;font-size:12px;letter-spacing:.12em}}
 """
 
 
-# A toned portrait filling the right of the coloured hero (a band across the top on a phone).
-def hero_photo(src, alt="Stephen Mayhew", pos="42% 35%", phone_pos=None):
+def hero_photo(src, alt="Stephen Mayhew", pos="50% 30%", phone_pos=None):
     style = f"object-position:{pos}" + (f";--pp:{phone_pos}" if phone_pos else "")
     return f'<figure class="hp"><img src="{src}" alt="{alt}" style="{style}"></figure>'
 
 
+# Exactly half and half.
 PHOTO_CSS = """
-.hero{padding-right:38%!important}
-.hero .hp{position:absolute;top:0;right:0;bottom:0;width:38%;margin:0}
-.hero .hp img{width:100%;height:100%;object-fit:cover;object-position:42% 35%;display:block}
-.jump{right:38%}
-.hero > .bar{width:100%;padding:0 80px;text-align:center}
+.hero{padding-right:50%!important}
+.hero .hp{position:absolute;top:0;right:0;bottom:0;width:50%;margin:0}
+.hero .hp img{width:100%;height:100%;object-fit:cover;display:block}
+.hero > .bar{width:100%;padding:0 72px;text-align:center}
+.hero .hp::after{content:"";position:absolute;inset:0 0 auto 0;height:150px;background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,0));pointer-events:none}
 @media(max-width:700px){
  .hero > .bar{padding:0 34px}
- .hero{padding-right:0!important;height:auto!important;min-height:0!important;justify-content:flex-start!important;padding-bottom:76px!important}
- .hero .hp{position:relative;width:100vw;height:42vh;order:-1;margin:0 0 34px;align-self:center}
+ .hero{padding-right:0!important;height:auto!important;min-height:0!important;justify-content:flex-start!important;padding-bottom:56px!important}
+ .hero .hp{position:relative;width:100vw;height:46vh;order:-1;margin:0 0 40px;align-self:center}
  .hero .hp img[style*="--pp"]{object-position:var(--pp)!important}
- .hero .hp::after{content:"";position:absolute;inset:0 0 auto 0;height:150px;background:linear-gradient(rgba(0,0,0,.42),rgba(0,0,0,0));pointer-events:none}
- .jump{right:0}
 }
 """

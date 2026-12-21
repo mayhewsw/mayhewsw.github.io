@@ -31,41 +31,34 @@ body{background:#fbf8f1}
 .hero h1{font-weight:500;font-size:30px;letter-spacing:.42em;padding-left:.42em;margin:46px 0 6px}
 .hero .s{font-size:16px;letter-spacing:.24em;padding-left:.24em;opacity:.85}
 
-.mk{position:fixed;top:16px;left:24px;z-index:30;color:#f3efe4;text-align:left;transition:color .25s}
-.mk .home{display:inline-block;line-height:0} .mk img{width:58px;height:auto} .mk img.ink{display:none}
-.mk nav{display:flex;flex-direction:column;gap:2px;margin-top:12px;font-size:15px;letter-spacing:.05em;line-height:1.35}
-.mk nav a,.mk nav b{color:inherit;text-decoration:none} .mk nav b{font-weight:600} .mk nav a{opacity:.75}
-.mk nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px}
-.mk.paper{color:#16181a} .mk.paper img.cr{display:none} .mk.paper img.ink{display:inline}
-@media(max-width:1200px){
- .mk.paper{left:0;right:0;top:0;padding:8px 16px;background:#fbf8f1;border-bottom:1px solid #ddd6c7;display:flex;align-items:center;gap:16px}
- .mk.paper img{width:30px} .mk.paper nav{flex-direction:row;margin:0;gap:16px}
-}
-@media (prefers-reduced-motion:reduce){.mk{transition:none}}
+.tb{position:fixed;top:0;left:0;right:0;z-index:30;display:flex;align-items:center;justify-content:space-between;
+ padding:16px 28px;color:#f3efe4;transition:color .25s,background-color .25s}
+.tb .home{display:inline-block;line-height:0} .tb img{width:46px;height:auto;transition:width .25s} .tb img.ink{display:none}
+.tb nav{display:flex;align-items:baseline;gap:12px;font-size:17px;font-family:"EB Garamond",Garamond,serif}
+.tb nav a,.tb nav b{color:inherit;text-decoration:none} .tb nav b{font-weight:600} .tb nav a{opacity:.9} .tb:not(.paper) nav{text-shadow:0 1px 6px rgba(0,0,0,.35)} .tb nav span{opacity:.6}
+.tb nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px}
+.tb.paper{color:#16181a;background:#fbf8f1;border-bottom:1px solid #ddd6c7;padding-top:8px;padding-bottom:8px}
+.tb.paper img{width:30px} .tb.paper img.cr{display:none} .tb.paper img.ink{display:inline}
+@media(max-width:640px){.tb{padding:12px 16px} .tb img{width:38px} .tb nav{font-size:15px;gap:8px}}
+@media (prefers-reduced-motion:reduce){.tb,.tb img{transition:none}}
 
 
 .hero{height:82vh!important;min-height:560px!important}
-.hero .cr{position:static!important;margin-top:16px;text-align:center;font-size:14px;opacity:.75}
-.hero .cr p{margin:0!important}
-.jump{position:absolute;bottom:24px;left:0;right:0;display:flex;justify-content:center;flex-wrap:wrap;gap:6px 28px;padding:0 16px;font-size:14px;letter-spacing:.18em;text-transform:uppercase}
-.jump a{color:inherit;text-decoration:none;opacity:.85} .jump a:hover{opacity:1;text-decoration:underline;text-underline-offset:5px}
+.hero .s{letter-spacing:.02em!important;padding-left:0!important;font-style:italic;font-size:19px!important;opacity:.85}
 html{scroll-behavior:smooth} section{scroll-margin-top:64px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media(max-width:640px){.jump{gap:6px 16px;font-size:12px;letter-spacing:.12em}}
 
 
-.hero{padding-right:38%!important}
-.hero .hp{position:absolute;top:0;right:0;bottom:0;width:38%;margin:0}
-.hero .hp img{width:100%;height:100%;object-fit:cover;object-position:42% 35%;display:block}
-.jump{right:38%}
-.hero > .bar{width:100%;padding:0 80px;text-align:center}
+.hero{padding-right:50%!important}
+.hero .hp{position:absolute;top:0;right:0;bottom:0;width:50%;margin:0}
+.hero .hp img{width:100%;height:100%;object-fit:cover;display:block}
+.hero > .bar{width:100%;padding:0 72px;text-align:center}
+.hero .hp::after{content:"";position:absolute;inset:0 0 auto 0;height:150px;background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,0));pointer-events:none}
 @media(max-width:700px){
  .hero > .bar{padding:0 34px}
- .hero{padding-right:0!important;height:auto!important;min-height:0!important;justify-content:flex-start!important;padding-bottom:76px!important}
- .hero .hp{position:relative;width:100vw;height:42vh;order:-1;margin:0 0 34px;align-self:center}
+ .hero{padding-right:0!important;height:auto!important;min-height:0!important;justify-content:flex-start!important;padding-bottom:56px!important}
+ .hero .hp{position:relative;width:100vw;height:46vh;order:-1;margin:0 0 40px;align-self:center}
  .hero .hp img[style*="--pp"]{object-position:var(--pp)!important}
- .hero .hp::after{content:"";position:absolute;inset:0 0 auto 0;height:150px;background:linear-gradient(rgba(0,0,0,.42),rgba(0,0,0,0));pointer-events:none}
- .jump{right:0}
 }
 
 .hero .cr{position:absolute;bottom:26px;left:0;right:0;text-align:center} .hero .cr p{color:#f3efe4;opacity:.75}
@@ -77,8 +70,8 @@ section{padding:26px 0;border-bottom:1px solid #ddd6c7} section h2{font-weight:5
 </style>
 </head>
 <body>
-<div class="mk"><a class="home" href="landing.html" title="Home"><img class="cr" src="../../assets/mark-cream.png" alt="Stephen Mayhew: home"><img class="ink" src="../../assets/mark-ink.png" alt="" aria-hidden="true"></a><nav aria-label="Side"><b aria-current="page">Musician</b><a href="research-red.html">Computer scientist</a></nav></div>
-<header class="hero"><figure class="hp"><img src="../../assets/violin-blue.jpg" alt="Stephen Mayhew with his violin" style="object-position:40% 0%;--pp:30% 4%"></figure><div class="bar"><svg class="notation" style="width:calc(60px * 13.0972);max-width:100%;height:auto;display:inline-block;vertical-align:middle" viewBox="0 0 378 109" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" overflow="visible" id="bhero">
+<header class="tb"><a class="home" href="landing.html" title="Home"><img class="cr" src="../../assets/mark-cream.png" alt="Stephen Mayhew: home"><img class="ink" src="../../assets/mark-ink.png" alt="" aria-hidden="true"></a><nav aria-label="Side"><b aria-current="page">Musician</b><span aria-hidden="true">&middot;</span><a href="research-red.html">Computer scientist</a></nav></header>
+<header class="hero"><figure class="hp"><img src="../../assets/violin-blue.jpg" alt="Stephen Mayhew with his violin" style="object-position:40% 6%;--pp:30% 4%"></figure><div class="bar"><svg class="notation" style="width:calc(60px * 13.0972);max-width:100%;height:auto;display:inline-block;vertical-align:middle" viewBox="0 0 378 109" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" overflow="visible" id="bhero">
    <defs>
       <g id="bhero-E050-i1qw00rr">
          <path transform="scale(1,-1)" d="M441 -245c-23 -4 -48 -6 -76 -6c-59 0 -102 7 -130 20c-88 42 -150 93 -187 154c-26 44 -43 103 -48 176c0 6 -1 13 -1 19c0 54 15 111 45 170c29 57 65 106 110 148s96 85 153 127c-3 16 -8 46 -13 92c-4 43 -5 73 -5 89c0 117 16 172 69 257c34 54 64 82 89 82 c21 0 43 -30 69 -92s39 -115 41 -159v-15c0 -109 -21 -162 -67 -241c-13 -20 -63 -90 -98 -118c-13 -9 -25 -19 -37 -29l31 -181c8 1 18 2 28 2c58 0 102 -12 133 -35c59 -43 92 -104 98 -184c1 -7 1 -15 1 -22c0 -123 -87 -209 -181 -248c8 -57 17 -110 25 -162 c5 -31 6 -58 6 -80c0 -30 -5 -53 -14 -70c-35 -64 -88 -99 -158 -103c-5 0 -11 -1 -16 -1c-37 0 -72 10 -108 27c-50 24 -77 59 -80 105v11c0 29 7 55 20 76c18 28 45 42 79 44h6c49 0 93 -42 97 -87v-9c0 -51 -34 -86 -105 -106c17 -24 51 -36 102 -36c62 0 116 43 140 85 c9 16 13 41 13 74c0 20 -1 42 -5 67c-8 53 -18 106 -26 159zM461 939c-95 0 -135 -175 -135 -286c0 -24 2 -48 5 -71c50 39 92 82 127 128c40 53 60 100 60 140v8c-4 53 -22 81 -55 81h-2zM406 119l54 -326c73 25 110 78 110 161c0 7 0 15 -1 23c-7 95 -57 142 -151 142h-12 zM382 117c-72 -2 -128 -47 -128 -120v-7c2 -46 43 -99 75 -115c-3 -2 -7 -5 -10 -10c-70 33 -116 88 -123 172v11c0 68 44 126 88 159c23 17 49 29 78 36l-29 170c-21 -13 -52 -37 -92 -73c-50 -44 -86 -84 -109 -119c-45 -69 -67 -130 -67 -182v-13c5 -68 35 -127 93 -176 s125 -73 203 -73c25 0 50 3 75 9c-19 111 -36 221 -54 331z" />
@@ -446,11 +439,11 @@ section{padding:26px 0;border-bottom:1px solid #ddd6c7} section h2{font-weight:5
 </svg>
 </div>
 <!-- J. S. Bach, Sonata No. 1 in G minor for solo violin, BWV 1001 -->
- <h1>STEPHEN MAYHEW</h1><div class="s">MUSICIAN &middot; PITTSBURGH</div>
- <nav class="jump" aria-label="On this page"><a href="#bio">Biography</a><a href="#listen">Listen</a><a href="#notes">Notes</a><a href="#contact">Contact</a></nav></header>
+ <h1>STEPHEN MAYHEW</h1><div class="s">Musician &middot; Pittsburgh</div>
+ </header>
 <!-- Notes from the Mutopia Project edition (CC BY-SA 4.0) of the Bach-Gesellschaft score (1879), Adagio bar 1. -->
 <div class="w"><section id="bio"><h2>Biography</h2><div class='bio'><img src='../../assets/portrait.jpg' alt='Portrait of Stephen Mayhew'><div><p style='margin-top:0'>Stephen Mayhew is a violinist in Pittsburgh. From 2005 to 2012 he played with the Terre Haute Symphony Orchestra, and in 2012 he completed a minor in music at Rose-Hulman Institute of Technology. By day he is a <a href="research-red.html">computer scientist</a>.</p><p>[One sentence in your own voice: what you play, who you play with, and what draws you to it.]</p></div></div><div style='margin-top:26px'><div class='ph'><img src='../../assets/violin-portrait.jpg' alt='Stephen Mayhew holding his violin and bow'><div class='slot'>[photo 2]</div><div class='slot'>[photo 3]</div><div class='slot'>[photo 4]</div></div></div></section><section id="listen"><h2>Listen</h2><div class='vid'><iframe src='https://www.youtube-nocookie.com/embed/YqLzZbpvyS8' loading='lazy' title='Telemann, Fantasia No. 10 in D major, played by Stephen Mayhew' allow='encrypted-media; picture-in-picture' allowfullscreen></iframe></div><p class='vcap'>G. P. Telemann, Fantasia No. 10 in D major for violin without bass, TWV 40:23: <i>Presto</i>, <i>Largo</i>, <i>Allegro</i>. Stephen Mayhew, violin. [Year, venue.]</p><p class='links'><a href='https://www.youtube.com/@mayhewsw'>YouTube</a> &middot; <a href='https://soundcloud.com/stephen-mayhew-783898183'>SoundCloud</a> &middot; <a href='#'>[Other recordings]</a></p></section><section id="notes"><h2>Notes</h2><div class='post'><span class='d lining'>[Date]</span><a class='pt' href='#'>Why the viola should be in a different clef</a><span class=dek>[One line: the outrageous idea, in brief.]</span></div><div class='post'><span class='d lining'>[Date]</span><a class='pt' href='#'>Every Golden Scale</a><span class=dek>An iPad and iPhone app that plays scales and arpeggios along with you, for intonation practice. <a href='https://apps.apple.com/us/app/every-golden-scale/id6804267323'>App Store</a>.</span></div></section><section id="contact"><h2>Contact</h2><p style='margin-top:0'>[How to get in touch about performances.]</p><p>[email address]</p></section><p style="font-size:13px;margin-top:30px">&copy; 2026 Stephen Mayhew</p></div>
-<script>{const m=document.querySelector('.mk'),h=document.querySelector('.hero');
-if(m&&h&&'IntersectionObserver' in window){const io=new IntersectionObserver(([e])=>m.classList.toggle('paper',!e.isIntersecting),{rootMargin:'-120px 0px 0px 0px'});io.observe(h)}}</script>
+<script>{const m=document.querySelector('.tb'),h=document.querySelector('.hero');
+if(m&&h&&'IntersectionObserver' in window){const io=new IntersectionObserver(([e])=>m.classList.toggle('paper',!e.isIntersecting),{rootMargin:'-70px 0px 0px 0px'});io.observe(h)}}</script>
 </body>
 </html>

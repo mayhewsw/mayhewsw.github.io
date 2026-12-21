@@ -20,41 +20,34 @@ a{color:inherit} .lining{font-variant-numeric:lining-nums tabular-nums}
 .eq sup{font-size:.58em;vertical-align:.62em;line-height:0;margin-left:.03em} .eq sub{font-size:.6em;vertical-align:-.32em;line-height:0;margin-left:.02em}
 
 
-.mk{position:fixed;top:16px;left:24px;z-index:30;color:#f3efe4;text-align:left;transition:color .25s}
-.mk .home{display:inline-block;line-height:0} .mk img{width:58px;height:auto} .mk img.ink{display:none}
-.mk nav{display:flex;flex-direction:column;gap:2px;margin-top:12px;font-size:15px;letter-spacing:.05em;line-height:1.35}
-.mk nav a,.mk nav b{color:inherit;text-decoration:none} .mk nav b{font-weight:600} .mk nav a{opacity:.75}
-.mk nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px}
-.mk.paper{color:#16181a} .mk.paper img.cr{display:none} .mk.paper img.ink{display:inline}
-@media(max-width:1200px){
- .mk.paper{left:0;right:0;top:0;padding:8px 16px;background:#fbf8f1;border-bottom:1px solid #ddd6c7;display:flex;align-items:center;gap:16px}
- .mk.paper img{width:30px} .mk.paper nav{flex-direction:row;margin:0;gap:16px}
-}
-@media (prefers-reduced-motion:reduce){.mk{transition:none}}
+.tb{position:fixed;top:0;left:0;right:0;z-index:30;display:flex;align-items:center;justify-content:space-between;
+ padding:16px 28px;color:#f3efe4;transition:color .25s,background-color .25s}
+.tb .home{display:inline-block;line-height:0} .tb img{width:46px;height:auto;transition:width .25s} .tb img.ink{display:none}
+.tb nav{display:flex;align-items:baseline;gap:12px;font-size:17px;font-family:"EB Garamond",Garamond,serif}
+.tb nav a,.tb nav b{color:inherit;text-decoration:none} .tb nav b{font-weight:600} .tb nav a{opacity:.9} .tb:not(.paper) nav{text-shadow:0 1px 6px rgba(0,0,0,.35)} .tb nav span{opacity:.6}
+.tb nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px}
+.tb.paper{color:#16181a;background:#fbf8f1;border-bottom:1px solid #ddd6c7;padding-top:8px;padding-bottom:8px}
+.tb.paper img{width:30px} .tb.paper img.cr{display:none} .tb.paper img.ink{display:inline}
+@media(max-width:640px){.tb{padding:12px 16px} .tb img{width:38px} .tb nav{font-size:15px;gap:8px}}
+@media (prefers-reduced-motion:reduce){.tb,.tb img{transition:none}}
 
 
 .hero{height:82vh!important;min-height:560px!important}
-.hero .cr{position:static!important;margin-top:16px;text-align:center;font-size:14px;opacity:.75}
-.hero .cr p{margin:0!important}
-.jump{position:absolute;bottom:24px;left:0;right:0;display:flex;justify-content:center;flex-wrap:wrap;gap:6px 28px;padding:0 16px;font-size:14px;letter-spacing:.18em;text-transform:uppercase}
-.jump a{color:inherit;text-decoration:none;opacity:.85} .jump a:hover{opacity:1;text-decoration:underline;text-underline-offset:5px}
+.hero .s{letter-spacing:.02em!important;padding-left:0!important;font-style:italic;font-size:19px!important;opacity:.85}
 html{scroll-behavior:smooth} section{scroll-margin-top:64px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media(max-width:640px){.jump{gap:6px 16px;font-size:12px;letter-spacing:.12em}}
 
 
-.hero{padding-right:38%!important}
-.hero .hp{position:absolute;top:0;right:0;bottom:0;width:38%;margin:0}
-.hero .hp img{width:100%;height:100%;object-fit:cover;object-position:42% 35%;display:block}
-.jump{right:38%}
-.hero > .bar{width:100%;padding:0 80px;text-align:center}
+.hero{padding-right:50%!important}
+.hero .hp{position:absolute;top:0;right:0;bottom:0;width:50%;margin:0}
+.hero .hp img{width:100%;height:100%;object-fit:cover;display:block}
+.hero > .bar{width:100%;padding:0 72px;text-align:center}
+.hero .hp::after{content:"";position:absolute;inset:0 0 auto 0;height:150px;background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,0));pointer-events:none}
 @media(max-width:700px){
  .hero > .bar{padding:0 34px}
- .hero{padding-right:0!important;height:auto!important;min-height:0!important;justify-content:flex-start!important;padding-bottom:76px!important}
- .hero .hp{position:relative;width:100vw;height:42vh;order:-1;margin:0 0 34px;align-self:center}
+ .hero{padding-right:0!important;height:auto!important;min-height:0!important;justify-content:flex-start!important;padding-bottom:56px!important}
+ .hero .hp{position:relative;width:100vw;height:46vh;order:-1;margin:0 0 40px;align-self:center}
  .hero .hp img[style*="--pp"]{object-position:var(--pp)!important}
- .hero .hp::after{content:"";position:absolute;inset:0 0 auto 0;height:150px;background:linear-gradient(rgba(0,0,0,.42),rgba(0,0,0,0));pointer-events:none}
- .jump{right:0}
 }
 
 .hero .eq{font-size:clamp(22px,2.7vw,38px)}
@@ -74,14 +67,14 @@ details summary{cursor:pointer;margin-top:14px;font-style:italic}
 </style>
 </head>
 <body>
-<div class="mk"><a class="home" href="landing.html" title="Home"><img class="cr" src="../../assets/mark-cream.png" alt="Stephen Mayhew: home"><img class="ink" src="../../assets/mark-ink.png" alt="" aria-hidden="true"></a><nav aria-label="Side"><a href="violin.html">Musician</a><b aria-current="page">Computer scientist</b></nav></div>
-<header class="hero"><figure class="hp"><img src="../../assets/cs-red.jpg" alt="Stephen Mayhew" style="object-position:44% 30%;--pp:45% 30%"></figure><div class="eq" role="math" aria-label="L equals minus the sum over s in D of log P sub theta of y superscript s given x superscript s">
+<header class="tb"><a class="home" href="landing.html" title="Home"><img class="cr" src="../../assets/mark-cream.png" alt="Stephen Mayhew: home"><img class="ink" src="../../assets/mark-ink.png" alt="" aria-hidden="true"></a><nav aria-label="Side"><a href="violin.html">Musician</a><span aria-hidden="true">&middot;</span><b aria-current="page">Computer scientist</b></nav></header>
+<header class="hero"><figure class="hp"><img src="../../assets/cs-red.jpg" alt="Stephen Mayhew" style="object-position:44% 40%;--pp:45% 30%"></figure><div class="eq" role="math" aria-label="L equals minus the sum over s in D of log P sub theta of y superscript s given x superscript s">
 <span class="m L">&#x2112;</span><span class="rel">=</span><span class="minus">&minus;</span><span class="sum"><span class="m sig">&#x2211;</span><span class="lim"><i>s</i><span class="m">&#x2208;</span><i>D</i></span></span>
 <span class="op">log</span><i>P</i><sub><i>&theta;</i></sub><span class="p">(</span><b>y</b><sup>(<i>s</i>)</sup><span class="bar">|</span><b>x</b><sup>(<i>s</i>)</sup><span class="p">)</span>
 </div>
 <!-- Mayhew et al., CoNLL 2019: https://aclanthology.org/K19-1060/ -->
- <h1>STEPHEN MAYHEW</h1><div class="s">COMPUTER SCIENTIST &middot; PITTSBURGH</div>
- <nav class="jump" aria-label="On this page"><a href="#about">About</a><a href="#writing">Writing</a><a href="#publications">Publications</a></nav></header>
+ <h1>STEPHEN MAYHEW</h1><div class="s">Computer scientist &middot; Pittsburgh</div>
+ </header>
 <!-- The BiLSTM-CRF loss over a dataset <i>D</i> of sentences <i>s</i>, Eq. (13) of S. Mayhew, S. Chaturvedi, C.-T. Tsai and D. Roth, &ldquo;Named Entity Recognition with Partially Annotated Training Data,&rdquo; CoNLL 2019. -->
 <div class="w">
 <section id="about"><h2>About</h2><div class="bio"><img src="../../assets/biopic-square-best.jpg" alt="Portrait of Stephen Mayhew"><div><p>Stephen Mayhew is a machine learning engineer at Duolingo in Pittsburgh. He received his PhD in computer science from the University of Pennsylvania in 2019, advised by Dan Roth, with a thesis on low-resource named entity recognition. His research covers natural language processing, especially named entity recognition, transliteration, and multilingual and cross-lingual methods for languages with little data. Before Duolingo he worked at the University of Illinois, Microsoft Research, MIT Lincoln Laboratory and Johns Hopkins University. He is also a <a href="violin.html">musician</a>.</p>
@@ -91,7 +84,7 @@ details summary{cursor:pointer;margin-top:14px;font-style:italic}
 <section id="publications"><h2>Publications</h2><ol class="l"><li><span class="y lining">2024</span><span><span class="t"><a href="https://aclanthology.org/2024.naacl-long.243">Universal NER: a gold-standard multilingual named entity recognition benchmark</a></span><span class="m"><b>Stephen Mayhew</b>, Terra Blevins, Shuheng Liu, Marek Suppa, Hila Gonen, Joseph Marvin Imperial, et al. <i>Proceedings of the 2024 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers)</i></span></span></li><li><span class="y lining">2021</span><span><span class="t"><a href="https://aclanthology.org/2021.dash-1.11">Building low-resource NER models using non-speaker annotations</a></span><span class="m">Tatiana Tsygankova, Francesca Marini, <b>Stephen Mayhew</b>, and Dan Roth. <i>Proceedings of the Second Workshop on Data Science with Human in the Loop: Language Advances</i></span></span></li><li><span class="y lining">2020</span><span><span class="t"><a href="https://cogcomp.seas.upenn.edu/papers/MayhewGuRo20.pdf">Robust Named Entity Recognition with Truecasing Pretraining</a></span><span class="m"><b>Stephen Mayhew</b>, Nitish Gupta, and Dan Roth. <i>AAAI</i></span></span></li><li><span class="y lining">2020</span><span><span class="t"><a href="https://arxiv.org/abs/1912.07840">Cross-lingual ability of multilingual BERT: an empirical study</a></span><span class="m">Karthikeyan K, Zihan Wang, <b>Stephen Mayhew</b>, and Dan Roth. <i>ICLR</i></span></span></li><li><span class="y lining">2020</span><span><span class="t"><a href="https://sharedtask.duolingo.com/papers/mayhew.staple20.pdf">Simultaneous translation and paraphrase for language education</a></span><span class="m"><b>Stephen Mayhew</b>, Klinton Bicknell, Chris Brust, Bill McDowell, Will Monroe, and Burr Settles. <i>Proceedings of the ACL Workshop on Neural Generation and Translation (WNGT)</i></span></span></li><li><span class="y lining">2019</span><span><span class="t"><a href="http://mayhewsw.github.io/assets/Mayhew_Thesis.pdf">Low-resource named entity recognition</a></span><span class="m"><b>Stephen Mayhew</b>. <i>PhD thesis, University of Pennsylvania</i></span></span></li><li><span class="y lining">2019</span><span><span class="t"><a href="https://www.aclweb.org/anthology/W19-3710">BSNLP2019 shared task submission: multisource neural NER transfer</a></span><span class="m">Tatiana Tsygankova, <b>Stephen Mayhew</b>, and Dan Roth. <i>Proceedings of the 7th Workshop on Balto-Slavic Natural Language Processing</i></span></span></li><li><span class="y lining">2019</span><span><span class="t"><a href="https://www.aclweb.org/anthology/K19-1060">Named entity recognition with partially annotated training data</a></span><span class="m"><b>Stephen Mayhew</b>, Snigdha Chaturvedi, Chen-Tse Tsai, and Dan Roth. <i>CoNLL</i></span></span></li><li><span class="y lining">2019</span><span><span class="t"><a href="https://www.aclweb.org/anthology/D19-1650">ner and pos when nothing is capitalized</a></span><span class="m"><b>Stephen Mayhew</b>, Tatiana Tsygankova, and Dan Roth. <i>EMNLP-IJCNLP</i></span></span></li><li><span class="y lining">2019</span><span><span class="t">Toward any-language zero-shot topic classification of textual documents</span><span class="m">Yangqiu Song, Shyam Upadhyay, Haoruo Peng, <b>Stephen Mayhew</b>, and Dan Roth. <i>Artificial Intelligence</i></span></span></li><li><span class="y lining">2019</span><span><span class="t"><a href="https://cogcomp.seas.upenn.edu/papers/MTMWLYFSZYKHSSR19.pdf">University of Pennsylvania LoReHLT 2019 Submission</a></span><span class="m"><b>Stephen Mayhew</b>, Tatiana Tsygankova, Francesca Marini, Zihan Wang, Jane Lee, Xiaodong Yu, et al. <i>LoReHLT Evaluations</i></span></span></li><li><span class="y lining">2019</span><span><span class="t"><a href="https://www.aclweb.org/anthology/W19-2205">Legal linking: citation resolution and suggestion in constitutional law</a></span><span class="m">Robert Shaffer and <b>Stephen Mayhew</b>. <i>Proceedings of the Natural Legal Language Processing Workshop 2019</i></span></span></li><li><span class="y lining">2018</span><span><span class="t"><a href="https://www.aclweb.org/anthology/D18-1345">On the strength of character language models for multilingual named entity recognition</a></span><span class="m">Xiaodong Yu, <b>Stephen Mayhew</b>, Mark Sammons, and Dan Roth. <i>EMNLP</i></span></span></li><li><span class="y lining">2018</span><span><span class="t"><a href="https://www.aclweb.org/anthology/P18-4014">TALEN: tool for annotation of low-resource ENtities</a></span><span class="m"><b>Stephen Mayhew</b> and Dan Roth. <i>Proceedings of ACL 2018, System Demonstrations</i></span></span></li><li><span class="y lining">2018</span><span><span class="t"><a href="https://cogcomp.seas.upenn.edu/papers/MUYHJPTCLGDSSR18.pdf">University of Pennsylvania LoReHLT 2018 Submission</a></span><span class="m"><b>Stephen Mayhew</b>, Shyam Upadhyay, Wenpeng Yin, Lucia Huo, Devanshu Jain, Prasanna Poudyal, et al. <i>LoReHLT Evaluations</i></span></span></li><li><span class="y lining">2018</span><span><span class="t"><a href="http://cogcomp.org/papers/2018_lrec_cogcompnlp.pdf">CogCompNLP: Your Swiss Army Knife for NLP</a></span><span class="m">Daniel Khashabi, Mark Sammons, Ben Zhou, Tom Redman, Christos Christodoulopoulos, Vivek Srikumar, et al. <i>LREC</i></span></span></li><li><span class="y lining">2017</span><span><span class="t"><a href="https://www.aclweb.org/anthology/D17-1269">Cheap translation for cross-lingual named entity recognition</a></span><span class="m"><b>Stephen Mayhew</b>, Chen-Tse Tsai, and Dan Roth. <i>EMNLP</i></span></span></li><li><span class="y lining">2017</span><span><span class="t"><a href="https://cogcomp.seas.upenn.edu/papers/MDSTRLPZZS17.pdf">University of Illinois LoReHLT17 Submission</a></span><span class="m"><b>Stephen Mayhew</b>, Chase Duncan, Mark Sammons, Chen-Tse Tsai, Dan Roth, Xin Li, et al. <i>LoReHLT Evaluations</i></span></span></li><li><span class="y lining">2016</span><span><span class="t"><a href="https://www.aclweb.org/anthology/K16-1022">Cross-lingual named entity recognition via Wikification</a></span><span class="m">Chen-Tse Tsai, <b>Stephen Mayhew</b>, and Dan Roth. <i>CoNLL</i></span></span></li><li><span class="y lining">2016</span><span><span class="t">Transliteration in any language with surrogate languages</span><span class="m"><b>Stephen Mayhew</b>, Christos Christodoulopoulos, and Dan Roth. <i>arXiv preprint arXiv:1609.04325</i></span></span></li><li><span class="y lining">2016</span><span><span class="t">Cross-lingual dataless classification for languages with small Wikipedia presence</span><span class="m">Yangqiu Song, <b>Stephen Mayhew</b>, and Dan Roth. <i>arXiv preprint arXiv:1611.04122</i></span></span></li><li><span class="y lining">2016</span><span><span class="t"><a href="https://cogcomp.seas.upenn.edu/papers/TSMSR16.pdf">Illinois CCG LoReHLT 2016 Named Entity Recognition and Situation Frame Systems</a></span><span class="m">Chen-Tse Tsai, Yangqiu Song, <b>Stephen Mayhew</b>, Mark Sammons, and Dan Roth. <i>LoReHLT Evaluations</i></span></span></li><li><span class="y lining">2016</span><span><span class="t">Illinois CCG entity discovery and linking, event nugget detection and co-reference, and slot filler validation systems for TAC 2016.</span><span class="m">Chen-Tse Tsai, <b>Stephen Mayhew</b>, Haoruo Peng, Mark Sammons, Bhargav Mangipudi, Pavankumar Reddy, et al. <i>TAC</i></span></span></li><li><span class="y lining">2014</span><span><span class="t"><a href="http://cogcomp.org/papers/SSWKTUMRA14.pdf">Overview of UI-CCG systems for event argument extraction, entity discovery and linking, and slot filler validation</a></span><span class="m">M. Sammons, Y. Song, R. Wang, G. Kundu, C.-T. Tsai, S. Upadhyay, et al. <i>TAC</i></span></span></li><li><span class="y lining">2014</span><span><span class="t"><a href="http://www.akbc.ws/2014/submissions/akbc2014_submission_1.pdf">Faster (and better) entity linking with cascades</a></span><span class="m">A. Benton, J. DeYoung, A. Teichert, <b>S. Mayhew</b>, M. Dredze, B. Van Durme, et al. <i>NIPS Workshop on Automated Knowledge Base Construction (AKBC)</i></span></span></li><li><span class="y lining">2014</span><span><span class="t"><a href="http://cogcomp.org/papers/WFDMSR14.pdf">IllinoisCloudNLP: text analytics services in the cloud</a></span><span class="m">H. Wu, Z. Fei, A. Dai, <b>S. Mayhew</b>, M. Sammons, and D. Roth. <i>LREC</i></span></span></li></ol></section>
 <p style="font-size:13px;margin-top:30px">&copy; 2026 Stephen Mayhew</p>
 </div>
-<script>{const m=document.querySelector('.mk'),h=document.querySelector('.hero');
-if(m&&h&&'IntersectionObserver' in window){const io=new IntersectionObserver(([e])=>m.classList.toggle('paper',!e.isIntersecting),{rootMargin:'-120px 0px 0px 0px'});io.observe(h)}}</script>
+<script>{const m=document.querySelector('.tb'),h=document.querySelector('.hero');
+if(m&&h&&'IntersectionObserver' in window){const io=new IntersectionObserver(([e])=>m.classList.toggle('paper',!e.isIntersecting),{rootMargin:'-70px 0px 0px 0px'});io.observe(h)}}</script>
 </body>
 </html>
