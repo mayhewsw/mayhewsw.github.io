@@ -59,8 +59,9 @@ html{scroll-behavior:smooth} section{scroll-margin-top:64px}
 
 
 # A toned portrait filling the right of the coloured hero (a band across the top on a phone).
-def hero_photo(src, alt="Stephen Mayhew"):
-    return f'<figure class="hp"><img src="{src}" alt="{alt}"></figure>'
+def hero_photo(src, alt="Stephen Mayhew", pos="42% 35%", phone_pos=None):
+    style = f"object-position:{pos}" + (f";--pp:{phone_pos}" if phone_pos else "")
+    return f'<figure class="hp"><img src="{src}" alt="{alt}" style="{style}"></figure>'
 
 
 PHOTO_CSS = """
@@ -73,6 +74,8 @@ PHOTO_CSS = """
  .hero > .bar{padding:0 34px}
  .hero{padding-right:0!important;height:auto!important;min-height:0!important;justify-content:flex-start!important;padding-bottom:76px!important}
  .hero .hp{position:relative;width:100vw;height:42vh;order:-1;margin:0 0 34px;align-self:center}
+ .hero .hp img[style*="--pp"]{object-position:var(--pp)!important}
+ .hero .hp::after{content:"";position:absolute;inset:0 0 auto 0;height:150px;background:linear-gradient(rgba(0,0,0,.42),rgba(0,0,0,0));pointer-events:none}
  .jump{right:0}
 }
 """

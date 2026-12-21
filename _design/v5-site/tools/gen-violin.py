@@ -343,7 +343,8 @@ SECS = [("bio", "Biography", "Biographie"), ("listen", "Listen", "Écouter"), ("
         ("contact", "Contact", "Contact")]
 def body_of(k):
     if k == "photos":
-        return "<div class='ph'>" + "".join(f"<div class='slot'>[photo {i}]</div>" for i in (1, 2, 3, 4)) + "</div>"
+        return ("<div class='ph'>" + "".join(f"<img src='{ASSETS}/{f}' alt='{a}'>" for f, a in PHOTOS)
+                + "".join(f"<div class='slot'>[photo {i}]</div>" for i in range(len(PHOTOS) + 1, 5)) + "</div>")
     if k == "bio":
         return (f"<div class='bio'><img src='{PHOTO}' alt='Portrait of Stephen Mayhew'>"
                 f"<div><p style='margin-top:0'>{BIO_EN}</p><p>{VOICE}</p></div></div>"
@@ -482,6 +483,8 @@ h1{{font-weight:500;font-size:44px;margin:30px 0 0 0;letter-spacing:.02em}}
     return page("Mayhew: Violin (Urtext) · 14 Running staff", css, body)
 
 # ================================================================== 15 one bar on blue
+PHOTOS = [("violin-portrait.jpg", "Stephen Mayhew holding his violin and bow")]   # the photo strip under the biography; more to come
+
 HERO_CREDIT = {"bach": "J. S. Bach, Sonata No. 1 in G minor for solo violin, BWV 1001",
                "faure": "Gabriel Faur&eacute;, <i>Apr&egrave;s un r&ecirc;ve</i>, Op. 7 No. 1"}
 
@@ -504,7 +507,7 @@ section{{padding:26px 0;border-bottom:1px solid #ddd6c7}} section h2{{font-weigh
 """
     secs = "".join(f'<section id="{k}"><h2>{en}</h2>{body_of(k)}</section>' for k, en, _ in SECS)
     body = f"""{CORNER.corner(HOME, ASSETS, "music", "#", RESEARCH)}
-<header class="hero">{CORNER.hero_photo(ASSETS + "/portrait-blue.jpg")}<div class="bar">{svg("hero", 60)}</div>
+<header class="hero">{CORNER.hero_photo(ASSETS + "/violin-blue.jpg", "Stephen Mayhew with his violin", "40% 0%", "30% 4%")}<div class="bar">{svg("hero", 60)}</div>
 <!-- {HERO_CREDIT[MUSIC]} -->
  <h1>STEPHEN MAYHEW</h1><div class="s">MUSICIAN &middot; PITTSBURGH</div>
  {CORNER.jump([(k, en) for k, en, _ in SECS])}</header>
