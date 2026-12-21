@@ -68,7 +68,9 @@ PHOTO_CSS = """
 .hero .hp{position:absolute;top:0;right:0;bottom:0;width:50%;margin:0}
 .hero .hp img{width:100%;height:100%;object-fit:cover;display:block}
 .hero > .bar{width:100%;padding:0 72px;text-align:center}
-.hero > .bar,.hero > .eq{opacity:.5}
+.hero > .bar,.hero > .eq{opacity:.5;transition:opacity .3s ease}
+.hero a.src{color:inherit;text-decoration:none;display:inline-block}
+.hero > .bar:has(a.src:hover),.hero > .eq:has(a.src:hover),.hero > .bar:has(a.src:focus-visible),.hero > .eq:has(a.src:focus-visible){opacity:.85}
 .hero .hp::after{content:"";position:absolute;inset:0 0 auto 0;height:150px;background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,0));pointer-events:none}
 @media(max-width:700px){
  .hero > .bar{padding:0 34px}

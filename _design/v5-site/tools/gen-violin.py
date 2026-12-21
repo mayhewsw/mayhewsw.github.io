@@ -507,7 +507,7 @@ section{{padding:26px 0;border-bottom:1px solid #ddd6c7}} section h2{{font-weigh
 """
     secs = "".join(f'<section id="{k}"><h2>{en}</h2>{body_of(k)}</section>' for k, en, _ in SECS)
     body = f"""{CORNER.corner(HOME, ASSETS, "music", "#", RESEARCH)}
-<header class="hero">{CORNER.hero_photo(ASSETS + "/violin-blue.jpg", "Stephen Mayhew with his violin", "40% 6%", "30% 4%")}<div class="bar">{svg("hero", 60)}</div>
+<header class="hero">{CORNER.hero_photo(ASSETS + "/violin-blue.jpg", "Stephen Mayhew with his violin", "40% 6%", "30% 4%")}<div class="bar"><a class="src" href="https://imslp.org/wiki/Violin_Sonata_No.1_in_G_minor,_BWV_1001_(Bach,_Johann_Sebastian)" title="Bach, Sonata No. 1 in G minor, BWV 1001: free scores on IMSLP">{svg("hero", 60)}</a></div>
 <!-- {HERO_CREDIT[MUSIC]} -->
  <h1>STEPHEN MAYHEW</h1><div class="s">Musician</div>
  {CORNER.jump([(k, en) for k, en, _ in SECS])}</header>

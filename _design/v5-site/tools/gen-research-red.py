@@ -30,6 +30,9 @@ PAPER = "#fbf8f1"
 
 import sys as _s; _s.path.insert(0, str(here))
 from eq13 import EQ, EQ_CREDIT, EQ_CSS
+PAPER = "https://aclanthology.org/K19-1060/"
+EQ_LINKED = EQ.replace('">\n', '">\n<a class="src" href="' + PAPER + '" title="Named Entity Recognition with Partially Annotated Training Data (CoNLL 2019), Eq. 13">', 1).replace("\n</div>", "</a>\n</div>")
+
 import corner as CORNER
 
 ABOUT = ("Stephen Mayhew is a machine learning engineer at Duolingo in Pittsburgh. He received his PhD in computer science from the "
@@ -84,7 +87,7 @@ details summary{{cursor:pointer;margin-top:14px;font-style:italic}}
 posts_html = "".join(post_row(p) for p in posts[:N_POSTS])
 more_posts = "".join(post_row(p) for p in posts[N_POSTS:])
 body = f"""{CORNER.corner(HOME, ASSETS, "cs", VIOLIN, "#")}
-<header class="hero">{CORNER.hero_photo(ASSETS + "/cs-red.jpg", "Stephen Mayhew", "44% 40%", "45% 30%")}{EQ}
+<header class="hero">{CORNER.hero_photo(ASSETS + "/cs-red.jpg", "Stephen Mayhew", "44% 40%", "45% 30%")}{EQ_LINKED}
 <!-- Mayhew et al., CoNLL 2019: https://aclanthology.org/K19-1060/ -->
  <h1>STEPHEN MAYHEW</h1><div class="s">Computer scientist</div>
  {CORNER.jump([("about", "About"), ("writing", "Writing"), ("publications", "Publications")])}</header>

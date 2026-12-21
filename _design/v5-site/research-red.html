@@ -7,7 +7,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Libertinus+Math&amp;display=swap">
 <style>
 *{box-sizing:border-box} html,body{margin:0}
-body{background:#fbf8f1;font-family:"EB Garamond",Garamond,"Times New Roman",serif;color:#16181a;font-size:19px;line-height:1.45;font-variant-numeric:oldstyle-nums proportional-nums}
+body{background:https://aclanthology.org/K19-1060/;font-family:"EB Garamond",Garamond,"Times New Roman",serif;color:#16181a;font-size:19px;line-height:1.45;font-variant-numeric:oldstyle-nums proportional-nums}
 a{color:inherit} .lining{font-variant-numeric:lining-nums tabular-nums}
 .hero{background:#8f3b37;height:100vh;min-height:640px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#f3efe4;position:relative;padding:0 20px}
 
@@ -42,7 +42,9 @@ html{scroll-behavior:smooth} section{scroll-margin-top:64px}
 .hero .hp{position:absolute;top:0;right:0;bottom:0;width:50%;margin:0}
 .hero .hp img{width:100%;height:100%;object-fit:cover;display:block}
 .hero > .bar{width:100%;padding:0 72px;text-align:center}
-.hero > .bar,.hero > .eq{opacity:.5}
+.hero > .bar,.hero > .eq{opacity:.5;transition:opacity .3s ease}
+.hero a.src{color:inherit;text-decoration:none;display:inline-block}
+.hero > .bar:has(a.src:hover),.hero > .eq:has(a.src:hover),.hero > .bar:has(a.src:focus-visible),.hero > .eq:has(a.src:focus-visible){opacity:.85}
 .hero .hp::after{content:"";position:absolute;inset:0 0 auto 0;height:150px;background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,0));pointer-events:none}
 @media(max-width:700px){
  .hero > .bar{padding:0 34px}
@@ -70,8 +72,8 @@ details summary{cursor:pointer;margin-top:14px;font-style:italic}
 <body>
 <header class="tb"><a class="home" href="landing.html" title="Home"><img class="cr" src="../../assets/mark-cream.png" alt="Stephen Mayhew: home"><img class="ink" src="../../assets/mark-ink.png" alt="" aria-hidden="true"></a></header>
 <header class="hero"><figure class="hp"><img src="../../assets/cs-red.jpg" alt="Stephen Mayhew" style="object-position:44% 40%;--pp:45% 30%"></figure><div class="eq" role="math" aria-label="L equals minus the sum over s in D of log P sub theta of y superscript s given x superscript s">
-<span class="m L">&#x2112;</span><span class="rel">=</span><span class="minus">&minus;</span><span class="sum"><span class="m sig">&#x2211;</span><span class="lim"><i>s</i><span class="m">&#x2208;</span><i>D</i></span></span>
-<span class="op">log</span><i>P</i><sub><i>&theta;</i></sub><span class="p">(</span><b>y</b><sup>(<i>s</i>)</sup><span class="bar">|</span><b>x</b><sup>(<i>s</i>)</sup><span class="p">)</span>
+<a class="src" href="https://aclanthology.org/K19-1060/" title="Named Entity Recognition with Partially Annotated Training Data (CoNLL 2019), Eq. 13"><span class="m L">&#x2112;</span><span class="rel">=</span><span class="minus">&minus;</span><span class="sum"><span class="m sig">&#x2211;</span><span class="lim"><i>s</i><span class="m">&#x2208;</span><i>D</i></span></span>
+<span class="op">log</span><i>P</i><sub><i>&theta;</i></sub><span class="p">(</span><b>y</b><sup>(<i>s</i>)</sup><span class="bar">|</span><b>x</b><sup>(<i>s</i>)</sup><span class="p">)</span></a>
 </div>
 <!-- Mayhew et al., CoNLL 2019: https://aclanthology.org/K19-1060/ -->
  <h1>STEPHEN MAYHEW</h1><div class="s">Computer scientist</div>
