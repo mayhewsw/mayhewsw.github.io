@@ -37,3 +37,22 @@ CSS = f"""
 # Ink once the hero's bottom edge is above the corner (about 120px from the top).
 JS = """<script>{const m=document.querySelector('.mk'),h=document.querySelector('.hero');
 if(m&&h&&'IntersectionObserver' in window){const io=new IntersectionObserver(([e])=>m.classList.toggle('paper',!e.isIntersecting),{rootMargin:'-120px 0px 0px 0px'});io.observe(h)}}</script>"""
+
+
+# The coloured hero is shorter than the screen so the first cream section peeks out below it,
+# and its bottom edge carries links to the sections underneath.
+def jump(items):
+    return ('<nav class="jump" aria-label="On this page">'
+            + "".join(f'<a href="#{k}">{label}</a>' for k, label in items) + "</nav>")
+
+
+HERO_CSS = """
+.hero{height:82vh!important;min-height:560px!important}
+.hero .cr{position:static!important;margin-top:16px;text-align:center;font-size:14px;opacity:.75}
+.hero .cr p{margin:0!important}
+.jump{position:absolute;bottom:24px;left:0;right:0;display:flex;justify-content:center;flex-wrap:wrap;gap:6px 28px;padding:0 16px;font-size:14px;letter-spacing:.18em;text-transform:uppercase}
+.jump a{color:inherit;text-decoration:none;opacity:.85} .jump a:hover{opacity:1;text-decoration:underline;text-underline-offset:5px}
+html{scroll-behavior:smooth} section{scroll-margin-top:64px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(max-width:640px){.jump{gap:6px 16px;font-size:12px;letter-spacing:.12em}}
+"""

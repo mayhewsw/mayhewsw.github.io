@@ -63,6 +63,7 @@ a{{color:inherit}} .lining{{font-variant-numeric:lining-nums tabular-nums}}
 .hero{{background:{RED};height:100vh;min-height:640px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:{CREAM};position:relative;padding:0 20px}}
 {EQ_CSS}
 {CORNER.CSS}
+{CORNER.HERO_CSS}
 .hero h1{{font-weight:500;font-size:30px;letter-spacing:.42em;padding-left:.42em;margin:72px 0 6px;text-align:center}}
 .hero .s{{font-size:16px;letter-spacing:.24em;padding-left:.24em;opacity:.85;text-align:center}}
 .hero .cr{{position:absolute;bottom:26px;left:20px;right:20px;text-align:center;font-size:14px;opacity:.75}} .hero .cr a{{text-decoration:none}} .hero .cr a:hover{{text-decoration:underline}}
@@ -81,8 +82,10 @@ details summary{{cursor:pointer;margin-top:14px;font-style:italic}}
 posts_html = "".join(post_row(p) for p in posts[:N_POSTS])
 more_posts = "".join(post_row(p) for p in posts[N_POSTS:])
 body = f"""{CORNER.corner(HOME, ASSETS, "cs", VIOLIN, "#")}
-<header class="hero">{EQ}<h1>STEPHEN MAYHEW</h1><div class="s">COMPUTER SCIENTIST &middot; PITTSBURGH</div>
- <div class="cr"><a href="https://aclanthology.org/K19-1060/">Mayhew et al., CoNLL 2019</a></div></header>
+<header class="hero">{EQ}
+ <div class="cr"><a href="https://aclanthology.org/K19-1060/">Mayhew et al., CoNLL 2019</a></div>
+ <h1>STEPHEN MAYHEW</h1><div class="s">COMPUTER SCIENTIST &middot; PITTSBURGH</div>
+ {CORNER.jump([("about", "About"), ("writing", "Writing"), ("publications", "Publications")])}</header>
 <!-- {EQ_CREDIT} -->
 <div class="w">
 <section id="about"><h2>About</h2><div class="bio"><img src="{ASSETS}/biopic-square-best.jpg" alt="Portrait of Stephen Mayhew"><div><p>{ABOUT}</p>
