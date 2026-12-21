@@ -28,14 +28,14 @@ CREAM = "#f3efe4"
 INK = "#16181a"
 PAPER = "#fbf8f1"
 
-# Scaled dot-product attention, Eq. (1) of Vaswani et al. (2017), set in HTML so it can share the page's type.
-EQ = """<div class="eq" role="math" aria-label="Attention of Q, K, V equals softmax of Q K transpose over the square root of d sub k, times V">
-<span class="g"><span class="op">Attention</span><span class="p">(</span><i>Q</i><span class="c">,</span><i>K</i><span class="c">,</span><i>V</i><span class="p">)</span>
-<span class="rel">=</span></span>
-<span class="g"><span class="op">softmax</span><span class="big">(</span><span class="frac"><span class="num"><i>QK</i><sup>T</sup></span><span class="den"><span class="rad">&radic;</span><span class="ol"><i>d</i><sub><i>k</i></sub></span></span></span><span class="big">)</span><i>V</i></span>
+# Eq. (13) of Mayhew, Chaturvedi, Tsai and Roth (CoNLL 2019): the BiLSTM-CRF loss of a dataset D of sentences s.
+# Set in HTML: letters in EB Garamond, the script L and the summation sign in Libertinus Math.
+EQ = """<div class="eq" role="math" aria-label="L equals minus the sum over s in D of log P sub theta of y superscript s given x superscript s">
+<span class="m L">&#x2112;</span><span class="rel">=</span><span class="minus">&minus;</span><span class="sum"><span class="m sig">&#x2211;</span><span class="lim"><i>s</i><span class="m">&#x2208;</span><i>D</i></span></span>
+<span class="op">log</span><i>P</i><sub><i>&theta;</i></sub><span class="p">(</span><b>y</b><sup>(<i>s</i>)</sup><span class="bar">|</span><b>x</b><sup>(<i>s</i>)</sup><span class="p">)</span>
 </div>"""
-EQ_CREDIT = ("Scaled dot-product attention, Eq. (1) of A. Vaswani, N. Shazeer, N. Parmar, J. Uszkoreit, L. Jones, A. N. Gomez, "
-             "&#321;. Kaiser and I. Polosukhin, &ldquo;Attention Is All You Need,&rdquo; NeurIPS 2017.")
+EQ_CREDIT = ("The BiLSTM-CRF loss over a dataset <i>D</i> of sentences <i>s</i>, Eq. (13) of S. Mayhew, S. Chaturvedi, C.-T. Tsai and D. Roth, "
+             "&ldquo;Named Entity Recognition with Partially Annotated Training Data,&rdquo; CoNLL 2019.")
 
 ABOUT = ("Stephen Mayhew is a machine learning engineer at Duolingo in Pittsburgh. He received his PhD in computer science from the "
          "University of Pennsylvania in 2019, advised by Dan Roth, with a thesis on low-resource named entity recognition. His research covers "
@@ -70,13 +70,13 @@ a{{color:inherit}} .lining{{font-variant-numeric:lining-nums tabular-nums}}
 .sw{{position:fixed;top:18px;right:26px;z-index:20;font-size:16px;letter-spacing:.04em;display:flex;gap:2px;align-items:center;color:{CREAM};mix-blend-mode:normal}}
 .sw a,.sw b{{padding:6px 9px;text-decoration:none}} .sw b{{font-weight:600}} .sw a{{opacity:.75}} .sw a:hover{{opacity:1}}
 .hero{{background:{RED};height:100vh;min-height:640px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:{CREAM};position:relative;padding:0 20px}}
-.eq{{font-size:clamp(22px,2.9vw,42px);display:flex;align-items:center;flex-wrap:wrap;justify-content:center;gap:0 .12em;line-height:1;white-space:nowrap}}
-.eq .g{{display:inline-flex;align-items:center;white-space:nowrap}} .eq i{{font-style:italic}} .eq .op{{margin-right:.04em}} .eq .rel{{margin:0 .3em}} .eq .p{{margin:0 .02em}} .eq .c{{margin:0 .22em 0 .02em}}
-.eq .big{{font-size:2.1em;font-weight:400;line-height:.8;transform:scaleX(.7);margin:0 -.04em}}
-.eq .frac{{display:inline-flex;flex-direction:column;align-items:center;margin:0 .1em;font-size:.86em}}
-.eq .num{{padding:0 .15em .1em;border-bottom:.045em solid currentColor}} .eq .den{{padding-top:.08em;display:flex;align-items:flex-start}}
-.eq .rad{{font-size:1.05em;line-height:1;position:relative;top:.02em}} .eq .ol{{border-top:.045em solid currentColor;padding:.04em .16em 0 .04em;margin:.035em 0 0 -.07em}}
-.eq sup{{font-size:.6em;vertical-align:.7em;margin-left:.03em}} .eq sub{{font-size:.6em;vertical-align:-.25em}}
+.eq{{font-size:clamp(24px,3.4vw,48px);text-align:center;line-height:1;white-space:nowrap;padding-bottom:.5em}}
+.eq i{{font-style:italic}} .eq b{{font-weight:700}} .eq .m{{font-family:"Libertinus Math",serif;font-style:normal}}
+.eq .L{{font-size:1.08em}} .eq .rel{{margin:0 .28em}} .eq .minus{{margin-right:.08em}}
+.eq .sum{{display:inline-flex;flex-direction:column;align-items:center;margin:0 .12em 0 .05em;vertical-align:-.2em}}
+.eq .sig{{font-size:1.7em;line-height:1}} .eq .lim{{font-size:.5em;margin-top:.1em}}
+.eq .op{{margin-right:.22em}} .eq .p{{margin:0 .04em}} .eq .bar{{margin:0 .1em}}
+.eq sup{{font-size:.58em;vertical-align:.62em;line-height:0;margin-left:.03em}} .eq sub{{font-size:.6em;vertical-align:-.32em;line-height:0;margin-left:.02em}}
 .hero h1{{font-weight:500;font-size:30px;letter-spacing:.42em;padding-left:.42em;margin:72px 0 6px;text-align:center}}
 .hero .s{{font-size:16px;letter-spacing:.24em;padding-left:.24em;opacity:.85;text-align:center}}
 .hero .cr{{position:absolute;bottom:26px;left:20px;right:20px;text-align:center;font-size:14px;opacity:.75}}
@@ -89,7 +89,7 @@ ol.l .t{{display:block;font-size:20px;line-height:1.3;text-decoration:none}} ol.
 ol.l .m{{display:block;font-size:16px;opacity:.8;margin-top:2px}} ol.l .y{{opacity:.7;padding-top:2px}}
 details summary{{cursor:pointer;margin-top:14px;font-style:italic}}
 .links a{{margin-right:18px}}
-@media(max-width:640px){{.bio{{grid-template-columns:1fr}} ol.l li{{grid-template-columns:48px 1fr}} .hero h1{{font-size:22px}} .eq{{font-size:7.4vw;flex-direction:column;gap:.15em}} .hero .s{{letter-spacing:.14em;font-size:14px}}}}
+@media(max-width:640px){{.bio{{grid-template-columns:1fr}} ol.l li{{grid-template-columns:48px 1fr}} .hero h1{{font-size:22px}} .eq{{font-size:7.2vw}} .hero .s{{letter-spacing:.14em;font-size:14px}}}}
 """
 
 posts_html = "".join(post_row(p) for p in posts[:N_POSTS])
@@ -112,7 +112,7 @@ OUT.write_text(f"""<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Stephen Mayhew: Research</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Libertinus+Math&amp;display=swap">
 <style>{CSS}</style>
 </head>
 <body>
