@@ -65,7 +65,7 @@ a{{color:inherit}} .lining{{font-variant-numeric:lining-nums tabular-nums}}
 {CORNER.CSS}
 .hero h1{{font-weight:500;font-size:30px;letter-spacing:.42em;padding-left:.42em;margin:72px 0 6px;text-align:center}}
 .hero .s{{font-size:16px;letter-spacing:.24em;padding-left:.24em;opacity:.85;text-align:center}}
-.hero .cr{{position:absolute;bottom:26px;left:20px;right:20px;text-align:center;font-size:14px;opacity:.75}}
+.hero .cr{{position:absolute;bottom:26px;left:20px;right:20px;text-align:center;font-size:14px;opacity:.75}} .hero .cr a{{text-decoration:none}} .hero .cr a:hover{{text-decoration:underline}}
 .w{{max-width:860px;margin:0 auto;padding:60px 20px}}
 section{{padding:26px 0;border-bottom:1px solid #ddd6c7}} section h2{{font-weight:500;font-size:26px;margin:0 0 12px}}
 .bio{{display:grid;grid-template-columns:190px 1fr;gap:26px;align-items:start}} .bio img{{width:190px;filter:grayscale(1)}}
@@ -82,7 +82,8 @@ posts_html = "".join(post_row(p) for p in posts[:N_POSTS])
 more_posts = "".join(post_row(p) for p in posts[N_POSTS:])
 body = f"""{CORNER.corner(HOME, ASSETS, "cs", VIOLIN, "#")}
 <header class="hero">{EQ}<h1>STEPHEN MAYHEW</h1><div class="s">COMPUTER SCIENTIST &middot; PITTSBURGH</div>
- <div class="cr">{EQ_CREDIT}</div></header>
+ <div class="cr"><a href="https://aclanthology.org/K19-1060/">Mayhew et al., CoNLL 2019</a></div></header>
+<!-- {EQ_CREDIT} -->
 <div class="w">
 <section id="about"><h2>About</h2><div class="bio"><img src="{ASSETS}/biopic-square-best.jpg" alt="Portrait of Stephen Mayhew"><div><p>{ABOUT}</p>
 <p class="links"><a href="https://github.com/mayhewsw">GitHub</a><a href="https://scholar.google.com/citations?user=-uLaJq4AAAAJ">Google Scholar</a><a href="{SITE}/assets/resume.pdf">CV</a></p></div></div></section>

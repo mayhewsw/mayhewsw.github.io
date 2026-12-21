@@ -482,6 +482,9 @@ h1{{font-weight:500;font-size:44px;margin:30px 0 0 0;letter-spacing:.02em}}
     return page("Mayhew: Violin (Urtext) · 14 Running staff", css, body)
 
 # ================================================================== 15 one bar on blue
+HERO_CREDIT = {"bach": "J. S. Bach, Sonata No. 1 in G minor for solo violin, BWV 1001",
+               "faure": "Gabriel Faur&eacute;, <i>Apr&egrave;s un r&ecirc;ve</i>, Op. 7 No. 1"}
+
 def opt15():
     css = COMMON + f"""
 body{{background:{PAPER}}}
@@ -500,7 +503,8 @@ section{{padding:26px 0;border-bottom:1px solid #ddd6c7}} section h2{{font-weigh
     secs = "".join(f'<section id="{k}"><h2>{en}</h2>{body_of(k)}</section>' for k, en, _ in SECS)
     body = f"""{CORNER.corner(HOME, ASSETS, "music", "#", RESEARCH)}
 <header class="hero"><div class="bar">{svg("hero", 76)}</div><h1>STEPHEN MAYHEW</h1><div class="s">MUSICIAN &middot; PITTSBURGH</div>
- <div class="cr">{credit("Bar" + ("s 2&ndash;3." if MUSIC == "faure" else " 1, Adagio."))}</div></header>
+ <div class="cr"><p class="credit" style="font-size:14px;margin:6px 0 0">{HERO_CREDIT[MUSIC]}</p></div></header>
+<!-- {"Notes from the Mutopia Project edition (CC BY-SA 4.0) of the Bach-Gesellschaft score (1879), Adagio bar 1." if MUSIC == "bach" else "Notes from the Mutopia Project edition (CC0) of the Choudens print (1880), bars 2-3."} -->
 <div class="w">{secs}<p style="font-size:13px;margin-top:30px">{COPY}</p></div>
 {CORNER.JS}"""
     return page("Mayhew: Violin (Urtext) · 15 One bar", css, body)
