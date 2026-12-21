@@ -92,6 +92,7 @@ RECORDINGS = [("[Work title]", "[Composer], [year]", "[mm:ss]") for _ in range(3
 # No computer science here: the day job lives on the research side.
 BIO_EN = ("Stephen Mayhew is a violinist in Pittsburgh. From 2005 to 2012 he played with the Terre Haute Symphony Orchestra, "
           "and in 2012 he completed a minor in music at Rose-Hulman Institute of Technology. "
+          "He plays a 2025 violin by Fieke Heineken and a 2022 viola by Edwin Halloran. "
           f"By day he is a <a href=\"{RESEARCH}\">computer scientist</a>.")
 BIO_FR = ("Stephen Mayhew est violoniste et vit à Pittsburgh. De 2005 à 2012, il a joué au sein du Terre Haute Symphony Orchestra ; "
           "en 2012, il est diplômé du Rose-Hulman Institute of Technology (B.S. en informatique, mineure en musique). "
