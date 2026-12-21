@@ -92,6 +92,8 @@ RECORDINGS = [("[Work title]", "[Composer], [year]", "[mm:ss]") for _ in range(3
 # No computer science here: the day job lives on the research side.
 BIO_EN = ("Stephen Mayhew is a violinist in Pittsburgh. From 2005 to 2012 he played with the Terre Haute Symphony Orchestra, "
           "and in 2012 he completed a minor in music at Rose-Hulman Institute of Technology. "
+          "He is the founder, director and concertmaster of the Ascension Chamber Players, a string ensemble "
+          "based at the Church of the Ascension in Pittsburgh. "
           "He plays a 2025 violin by Fieke Heineken and a 2022 viola by Edwin Halloran. "
           f"By day he is a <a href=\"{RESEARCH}\">computer scientist</a>.")
 BIO_FR = ("Stephen Mayhew est violoniste et vit à Pittsburgh. De 2005 à 2012, il a joué au sein du Terre Haute Symphony Orchestra ; "
@@ -329,6 +331,17 @@ h1{{text-align:center;font-weight:500;font-size:48px;margin:0;line-height:1.1}}
 VIDEO = "YqLzZbpvyS8"   # Stephen plays Telemann, Fantasia No. 10 in D major, TWV 40:23 (confirmed; posted by David McWilliams)
 VIDEO_CAP = ("G. P. Telemann, Fantasia No. 10 in D major for violin without bass, TWV 40:23: "
              "<i>Presto</i>, <i>Largo</i>, <i>Allegro</i>. Stephen Mayhew, violin. [Year, venue.]")
+# Ascension Chamber Players, 1 November 2025, Church of the Ascension (Oakland, Pittsburgh). All three
+# videos are on Stephen's channel (posted 13 Dec 2025); details from their descriptions.
+CONCERT_HEAD = "With the Ascension Chamber Players, Church of the Ascension, Pittsburgh, 1 November 2025."
+CONCERT = [
+    ("khWvLYPPA_I", "Grieg, Holberg Suite, Ascension Chamber Players",
+     "E. Grieg, <i>From Holberg&rsquo;s Time</i> (Holberg Suite), Op. 40."),
+    ("O28G4jCo_Xs", "Bach, Concerto for Two Violins, BWV 1043, Ascension Chamber Players",
+     "J. S. Bach, Concerto for Two Violins in D minor, BWV 1043. William Mayhew and Stephen Mayhew, soloists."),
+    ("q79y8BjuflM", "Chris Massa, 3 Arguments, Ascension Chamber Players",
+     "Chris Massa, <i>3 Arguments</i>: Galileo, Darwin, Lincoln."),
+]
 # Stephen's SoundCloud album: Bach, Cello Suite No. 1 on viola, recorded at home
 # (https://soundcloud.com/stephen-mayhew-783898183/sets/bach-cello-suite-no-1-in-g; playlist id from SoundCloud's oEmbed).
 ALBUM_URL = "https://soundcloud.com/stephen-mayhew-783898183/sets/bach-cello-suite-no-1-in-g"
@@ -360,9 +373,15 @@ def body_of(k):
         return "".join(f"<div class='post'><span class='d lining'>{d}</span><a class='pt' href='#'>{t}</a>"
                        f"{f'<span class=dek>{x}</span>' if x else ''}</div>" for d, t, x in POSTS)
     if k == "listen":
-        return (f"<div class='vid'><iframe src='https://www.youtube-nocookie.com/embed/{VIDEO}' loading='lazy' "
-                f"title='Telemann, Fantasia No. 10 in D major, played by Stephen Mayhew' allow='encrypted-media; picture-in-picture' referrerpolicy='strict-origin-when-cross-origin' allowfullscreen></iframe></div>"
-                f"<p class='vcap'>{VIDEO_CAP}</p>"
+        def yt(vid, title):
+            return (f"<div class='vid'><iframe src='https://www.youtube-nocookie.com/embed/{vid}' loading='lazy' "
+                    f"title='{title}' allow='encrypted-media; picture-in-picture' referrerpolicy='strict-origin-when-cross-origin' allowfullscreen></iframe></div>")
+        lead, *pair = CONCERT
+        return (f"<p class='concert'>{CONCERT_HEAD}</p>"
+                f"{yt(lead[0], lead[1])}<p class='vcap'>{lead[2]}</p>"
+                "<div class='pair'>" + "".join(f"<div>{yt(v, t)}<p class='vcap'>{c}</p></div>" for v, t, c in pair) + "</div>"
+                f"<div class='solo'>{yt(VIDEO, 'Telemann, Fantasia No. 10 in D major, played by Stephen Mayhew')}"
+                f"<p class='vcap'>{VIDEO_CAP}</p></div>"
                 f"<div class='album'><iframe src='{ALBUM_PLAYER}' loading='lazy' title='Bach, Cello Suite No. 1, played on viola by Stephen Mayhew (SoundCloud)' "
                 f"allow='autoplay; encrypted-media'></iframe></div>"
                 f"<p class='vcap'>{ALBUM_CAP}</p>"
@@ -375,6 +394,10 @@ COMMON = """
 .ph img{filter:grayscale(1)} .ph .slot{border:1px solid currentColor;display:flex;align-items:center;justify-content:center;font-style:italic;opacity:.6}
 .vid{position:relative;aspect-ratio:16/9;max-width:820px} .vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .vcap{font-size:16px;margin:10px 0 4px}
+.concert{font-style:italic;margin:0 0 14px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:820px;margin-top:24px} .pair .vcap{font-size:15px}
+.solo{margin-top:40px}
+@media(max-width:640px){.pair{grid-template-columns:1fr}}
 .album{max-width:820px;margin-top:36px} .album iframe{display:block;width:100%;height:352px;border:0}
 .post{display:grid;grid-template-columns:110px 1fr;column-gap:18px;padding:10px 0;border-bottom:1px solid #ddd6c7;text-decoration:none}
 .post .pt{font-size:21px;text-decoration:none} .post .dek{grid-column:2;font-style:italic;font-size:16px;opacity:.8} .post .pt:hover{text-decoration:underline} .links{font-size:17px;letter-spacing:.03em}
