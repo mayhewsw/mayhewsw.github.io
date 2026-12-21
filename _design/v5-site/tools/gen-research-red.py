@@ -65,7 +65,6 @@ a{{color:inherit}} .lining{{font-variant-numeric:lining-nums tabular-nums}}
 {CORNER.CSS}
 {CORNER.HERO_CSS}
 {CORNER.PHOTO_CSS}
-{CORNER.overlay_css("42,17,16")}
 .hero .eq{{font-size:clamp(22px,2.7vw,38px)}}
 .hero h1{{font-weight:500;font-size:30px;letter-spacing:.42em;padding-left:.42em;margin:72px 0 6px;text-align:center}}
 .hero .s{{font-size:16px;letter-spacing:.24em;padding-left:.24em;opacity:.85;text-align:center}}

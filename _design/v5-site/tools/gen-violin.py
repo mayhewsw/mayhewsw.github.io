@@ -498,7 +498,6 @@ body{{background:{PAPER}}}
 {CORNER.CSS}
 {CORNER.HERO_CSS}
 {CORNER.PHOTO_CSS}
-{CORNER.overlay_css("28,42,51")}
 .hero .cr{{position:absolute;bottom:26px;left:0;right:0;text-align:center}} .hero .cr p{{color:#f3efe4;opacity:.75}}
 .w{{max-width:860px;margin:0 auto;padding:60px 20px}}
 section{{padding:26px 0;border-bottom:1px solid #ddd6c7}} section h2{{font-weight:500;font-size:26px;margin:0 0 12px}}
