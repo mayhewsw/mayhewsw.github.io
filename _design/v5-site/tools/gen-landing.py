@@ -41,21 +41,20 @@ h1{{font-weight:500;font-size:30px;letter-spacing:.42em;padding-left:.42em;margi
 {EQ_CSS}
 .cs .eq{{font-size:clamp(20px,2.3vw,32px);padding-bottom:0}}
 .lab{{font-size:17px;letter-spacing:.3em;padding-left:.3em;text-transform:uppercase}}
-.sub{{font-size:17px;font-style:italic;opacity:.8;margin-top:-16px}}
 .pick a:hover .lab,.pick a:focus-visible .lab{{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}}
 .pick a:focus-visible{{outline:1px solid {CREAM};outline-offset:6px}}
 .badge{{position:fixed;right:14px;bottom:14px;background:#c9a96e;color:#1a1a1a;font:13px/1 system-ui,sans-serif;letter-spacing:.04em;padding:9px 12px}}
 @media(max-width:700px){{h1{{font-size:22px;margin-bottom:44px}} .pick{{grid-template-columns:1fr;row-gap:40px}} .rule{{height:1px;width:60%;justify-self:center}}
- .glyph{{height:auto}} .pick a{{padding:0 6px;gap:18px}} .lab{{font-size:15px}} .sub{{font-size:16px;margin-top:-10px}}}}
+ .glyph{{height:auto}} .pick a{{padding:0 6px;gap:18px}} .lab{{font-size:15px}}}}
 """
 
 body = f"""<a class="mk" href="#" title="Stephen Mayhew"><img src="{ASSETS}/mark-cream.png" alt="Stephen Mayhew"></a>
 <main>
 <h1>STEPHEN MAYHEW</h1>
 <nav class="pick" aria-label="Choose a side">
- <a class="mus" href="{VIOLIN}"><span class="glyph" aria-hidden="true">{bach}</span><span class="lab">Music</span><span class="sub">Violin, recordings and notes</span></a>
+ <a class="mus" href="{VIOLIN}"><span class="glyph" aria-hidden="true">{bach}</span><span class="lab">Musician</span></a>
  <span class="rule" aria-hidden="true"></span>
- <a class="cs" href="{RESEARCH}"><span class="glyph" aria-hidden="true">{EQ.replace('role="math"', 'role="presentation"')}</span><span class="lab">Computer science</span><span class="sub">Research, writing and publications</span></a>
+ <a class="cs" href="{RESEARCH}"><span class="glyph" aria-hidden="true">{EQ.replace('role="math"', 'role="presentation"')}</span><span class="lab">Computer scientist</span></a>
 </nav>
 </main>
 {f'<a class="badge" href="{OPTIONS}">PREVIEW &middot; design options</a>' if OPTIONS else ""}"""
