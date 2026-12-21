@@ -74,7 +74,7 @@ a{{color:inherit}} .lining{{font-variant-numeric:lining-nums tabular-nums}}
 .hero .cr{{position:absolute;bottom:26px;left:20px;right:20px;text-align:center;font-size:14px;opacity:.75}} .hero .cr a{{text-decoration:none}} .hero .cr a:hover{{text-decoration:underline}}
 .w{{max-width:860px;margin:0 auto;padding:60px 20px}}
 section{{padding:26px 0;border-bottom:1px solid #ddd6c7}} section h2{{font-weight:500;font-size:26px;margin:0 0 12px}}
-.bio{{display:grid;grid-template-columns:190px 1fr;gap:26px;align-items:start}} .bio img{{width:190px;filter:grayscale(1)}}
+.bio{{max-width:680px}}
 .bio p{{margin-top:0}}
 ol.l{{list-style:none;padding:0;margin:0}} ol.l li{{display:grid;grid-template-columns:70px 1fr;column-gap:18px;padding:9px 0;border-bottom:1px solid #ebe5d8}}
 ol.l .t{{display:block;font-size:20px;line-height:1.3;text-decoration:none}} ol.l a.t:hover,ol.l .t a:hover{{text-decoration:underline}} ol.l .t a{{text-decoration:none}}
@@ -93,7 +93,7 @@ body = f"""{CORNER.corner(HOME, ASSETS, "cs", VIOLIN, "#")}
  {CORNER.jump([("about", "About"), ("writing", "Writing"), ("publications", "Publications")])}</header>
 <!-- {EQ_CREDIT} -->
 <div class="w">
-<section id="about"><h2>About</h2><div class="bio"><img src="{ASSETS}/biopic-square-best.jpg" alt="Portrait of Stephen Mayhew"><div><p>{ABOUT}</p>
+<section id="about"><h2>About</h2><div class="bio"><div><p>{ABOUT}</p>
 <p class="links"><a href="https://github.com/mayhewsw">GitHub</a><a href="https://scholar.google.com/citations?user=-uLaJq4AAAAJ">Google Scholar</a><a href="{SITE}/assets/resume.pdf">CV</a></p></div></div></section>
 <section id="writing"><h2>Writing</h2><ol class="l">{posts_html}</ol>
 <details><summary>{len(posts) - N_POSTS} earlier posts</summary><ol class="l">{more_posts}</ol></details></section>

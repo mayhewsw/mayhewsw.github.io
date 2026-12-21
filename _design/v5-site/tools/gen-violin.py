@@ -346,8 +346,8 @@ def body_of(k):
         return ("<div class='ph'>" + "".join(f"<img src='{ASSETS}/{f}' alt='{a}'>" for f, a in PHOTOS)
                 + "".join(f"<div class='slot'>[photo {i}]</div>" for i in range(len(PHOTOS) + 1, 5)) + "</div>")
     if k == "bio":
-        return (f"<div class='bio'><img src='{PHOTO}' alt='Portrait of Stephen Mayhew'>"
-                f"<div><p style='margin-top:0'>{BIO_EN}</p><p>{VOICE}</p></div></div>"
+        # No portrait here: the hero already carries a large photo.
+        return (f"<div class='bio'><div><p style='margin-top:0'>{BIO_EN}</p><p>{VOICE}</p></div></div>"
                 f"<div style='margin-top:26px'>{body_of('photos')}</div>")
     if k == "notes":
         return "".join(f"<div class='post'><span class='d lining'>{d}</span><a class='pt' href='#'>{t}</a>"
@@ -360,7 +360,7 @@ def body_of(k):
     return f"<p style='margin-top:0'>{TEACH}</p><p>{EMAIL}</p>"
 COMMON = """
 .ln{margin:6px 0}
-.bio{display:grid;grid-template-columns:190px 1fr;gap:26px;align-items:start} .bio img{width:190px;filter:grayscale(1)}
+.bio{max-width:680px}
 .ph{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:0 0 10px} .ph img,.ph .slot{width:100%;aspect-ratio:4/5;object-fit:cover}
 .ph img{filter:grayscale(1)} .ph .slot{border:1px solid currentColor;display:flex;align-items:center;justify-content:center;font-style:italic;opacity:.6}
 .vid{position:relative;aspect-ratio:16/9;max-width:820px} .vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
