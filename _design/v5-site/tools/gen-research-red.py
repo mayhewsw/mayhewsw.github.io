@@ -30,8 +30,8 @@ PAPER = "#fbf8f1"
 
 import sys as _s; _s.path.insert(0, str(here))
 from eq13 import EQ, EQ_CREDIT, EQ_CSS
-PAPER = "https://aclanthology.org/K19-1060/"
-EQ_LINKED = EQ.replace('">\n', '">\n<a class="src" href="' + PAPER + '" title="Named Entity Recognition with Partially Annotated Training Data (CoNLL 2019), Eq. 13">', 1).replace("\n</div>", "</a>\n</div>")
+PAPER_URL = "https://aclanthology.org/K19-1060/"
+EQ_LINKED = EQ.replace('">\n', '">\n<a class="src" href="' + PAPER_URL + '" title="Named Entity Recognition with Partially Annotated Training Data (CoNLL 2019), Eq. 13">', 1).replace("\n</div>", "</a>\n</div>")
 
 import corner as CORNER
 import os
