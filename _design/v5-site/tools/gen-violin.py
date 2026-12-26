@@ -4,6 +4,8 @@ import os, re, sys
 from pathlib import Path
 import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parent))
 import corner as CORNER
+from notes_data import MUSIC_POSTS
+NOTES = os.environ.get("NOTES", "notes.html")   # the shared blog
 
 HERE = Path(__file__).parent
 OUT, ASSETS, RESEARCH = Path(sys.argv[1]), sys.argv[2], sys.argv[3]
@@ -369,9 +371,12 @@ def body_of(k):
         # No portrait here: the hero already carries a large photo.
         return (f"<div class='bio'><div><p style='margin-top:0'>{BIO_EN}</p><p>{VOICE}</p></div></div>"
                 f"<div style='margin-top:26px'>{body_of('photos')}</div>")
-    if k == "notes":
-        return "".join(f"<div class='post'><span class='d lining'>{d}</span><a class='pt' href='#'>{t}</a>"
-                       f"{f'<span class=dek>{x}</span>' if x else ''}</div>" for d, t, x in POSTS)
+    if k == "notes":   # the newest music posts from the shared blog, then a way into it
+        def row(p):
+            dek = f"<span class=dek>{p['excerpt']}</span>" if p["excerpt"] else ""
+            return f"<div class='post'><span class='d lining'>{p['date']}</span><a class='pt' href='{p['url']}'>{p['title']}</a>{dek}</div>"
+        return ("".join(row(p) for p in MUSIC_POSTS[:3])
+                + f"<p class='allnotes'><a href='{NOTES}#music'>All notes &rarr;</a></p>")
     if k == "listen":
         def yt(vid, title):
             return (f"<div class='vid'><iframe src='https://www.youtube-nocookie.com/embed/{vid}' loading='lazy' "
@@ -532,6 +537,8 @@ body{{background:{PAPER}}}
 {CORNER.CSS}
 {CORNER.HERO_CSS}
 {CORNER.PHOTO_CSS}
+{CORNER.FOOTER_CSS}
+.allnotes{{margin:16px 0 0;font-size:18px}} .allnotes a{{text-decoration:none}} .allnotes a:hover{{text-decoration:underline;text-underline-offset:4px}}
 .hero .cr{{position:absolute;bottom:26px;left:0;right:0;text-align:center}} .hero .cr p{{color:#f3efe4;opacity:.75}}
 .w{{max-width:860px;margin:0 auto;padding:60px 20px}}
 section{{padding:26px 0;border-bottom:1px solid #ddd6c7}} section h2{{font-weight:500;font-size:26px;margin:0 0 12px}}
@@ -546,7 +553,8 @@ section{{padding:26px 0;border-bottom:1px solid #ddd6c7}} section h2{{font-weigh
  <h1>STEPHEN MAYHEW</h1><div class="s">Musician</div>
  {CORNER.jump([(k, en) for k, en, _ in SECS])}</header>
 <!-- {"Notes from the Mutopia Project edition (CC BY-SA 4.0) of the Bach-Gesellschaft score (1879), Adagio bar 1." if MUSIC == "bach" else "Notes from the Mutopia Project edition (CC0) of the Choudens print (1880), bars 2-3."} -->
-<div class="w">{secs}<p style="font-size:13px;margin-top:30px">{COPY}</p></div>
+<div class="w">{secs}</div>
+{CORNER.footer("music", "#", RESEARCH, NOTES)}
 {CORNER.JS}"""
     return page("Mayhew: Violin (Urtext) · 15 One bar", css, body)
 

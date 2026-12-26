@@ -34,6 +34,8 @@ PAPER = "https://aclanthology.org/K19-1060/"
 EQ_LINKED = EQ.replace('">\n', '">\n<a class="src" href="' + PAPER + '" title="Named Entity Recognition with Partially Annotated Training Data (CoNLL 2019), Eq. 13">', 1).replace("\n</div>", "</a>\n</div>")
 
 import corner as CORNER
+import os
+NOTES = os.environ.get("NOTES", "notes.html")   # the shared blog
 
 ABOUT = ("Stephen Mayhew is a machine learning engineer at Duolingo in Pittsburgh. He received his PhD in computer science from the "
          "University of Pennsylvania in 2019, advised by Dan Roth, with a thesis on low-resource named entity recognition. His research covers "
@@ -52,7 +54,7 @@ def pub(k):
     return f'<li><span class="y lining">{e["year"]}</span><span><span class="t">{t}</span><span class="m">{au}. <i>{E(v)}</i></span></span></li>'
 
 pubs = sorted(order, key=lambda k: (-int(bib[k]["year"]), order.index(k)))
-N_POSTS = 8
+N_POSTS = 3   # the newest few; the rest are on the Notes page
 def post_row(p):
     dek = f'<span class="m">{E(p["excerpt"])}</span>' if p["excerpt"] else ""
     return (f'<li><span class="y lining">{E(p["date"][:4])}</span><span><a class="t" href="{E(SITE + p["url"])}">{E(p["title"])}</a>'
@@ -79,13 +81,13 @@ section{{padding:26px 0;border-bottom:1px solid #ddd6c7}} section h2{{font-weigh
 ol.l{{list-style:none;padding:0;margin:0}} ol.l li{{display:grid;grid-template-columns:70px 1fr;column-gap:18px;padding:9px 0;border-bottom:1px solid #ebe5d8}}
 ol.l .t{{display:block;font-size:20px;line-height:1.3;text-decoration:none}} ol.l a.t:hover,ol.l .t a:hover{{text-decoration:underline}} ol.l .t a{{text-decoration:none}}
 ol.l .m{{display:block;font-size:16px;opacity:.8;margin-top:2px}} ol.l .y{{opacity:.7;padding-top:2px}}
-details summary{{cursor:pointer;margin-top:14px;font-style:italic}}
+.allnotes{{margin:16px 0 0;font-size:18px}} .allnotes a{{text-decoration:none}} .allnotes a:hover{{text-decoration:underline;text-underline-offset:4px}}
+{CORNER.FOOTER_CSS}
 .links a{{margin-right:18px}}
 @media(max-width:640px){{.bio{{grid-template-columns:1fr}} ol.l li{{grid-template-columns:48px 1fr}} .hero h1{{font-size:22px}} .hero .eq{{font-size:6.2vw}} .hero .s{{letter-spacing:.14em;font-size:14px}}}}
 """
 
 posts_html = "".join(post_row(p) for p in posts[:N_POSTS])
-more_posts = "".join(post_row(p) for p in posts[N_POSTS:])
 body = f"""{CORNER.corner(HOME, ASSETS, "cs", VIOLIN, "#")}
 <header class="hero">{CORNER.hero_photo(ASSETS + "/cs-red.jpg", "Stephen Mayhew", "44% 40%", "45% 30%")}{EQ_LINKED}
 <!-- Mayhew et al., CoNLL 2019: https://aclanthology.org/K19-1060/ -->
@@ -95,11 +97,11 @@ body = f"""{CORNER.corner(HOME, ASSETS, "cs", VIOLIN, "#")}
 <div class="w">
 <section id="about"><h2>About</h2><div class="bio"><div><p>{ABOUT}</p>
 <p class="links"><a href="https://github.com/mayhewsw">GitHub</a><a href="https://scholar.google.com/citations?user=-uLaJq4AAAAJ">Google Scholar</a><a href="{SITE}/assets/resume.pdf">CV</a></p></div></div></section>
-<section id="writing"><h2>Writing</h2><ol class="l">{posts_html}</ol>
-<details><summary>{len(posts) - N_POSTS} earlier posts</summary><ol class="l">{more_posts}</ol></details></section>
+<section id="notes"><h2>Notes</h2><ol class="l">{posts_html}</ol>
+<p class="allnotes"><a href="{NOTES}#computers">All notes &rarr;</a></p></section>
 <section id="publications"><h2>Publications</h2><ol class="l">{"".join(pub(k) for k in pubs)}</ol></section>
-<p style="font-size:13px;margin-top:30px">&copy; 2026 Stephen Mayhew</p>
 </div>
+{CORNER.footer("cs", VIOLIN, "#", NOTES)}
 {CORNER.JS}"""
 
 OUT.write_text(f"""<!DOCTYPE html>

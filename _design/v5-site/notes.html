@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stephen Mayhew: Notes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="icon" href="../../assets/mark-ink.png">
+<style>
+*{box-sizing:border-box} html,body{margin:0}
+body{background:#fbf8f1;font-family:"EB Garamond",Garamond,"Times New Roman",serif;color:#16181a;font-size:19px;line-height:1.5;font-variant-numeric:oldstyle-nums proportional-nums}
+a{color:inherit} .lining{font-variant-numeric:lining-nums tabular-nums}
+.hero{background:#6c5170;color:#f3efe4;display:flex;align-items:flex-end;justify-content:center;position:relative}
+
+.tb{position:fixed;top:0;left:0;right:0;z-index:30;display:flex;align-items:center;justify-content:space-between;
+ padding:16px 28px;color:#f3efe4;transition:color .25s,background-color .25s}
+.tb .home{display:inline-block;line-height:0} .tb img{width:46px;height:auto;transition:width .25s} .tb img.ink{display:none}
+.tb nav{display:flex;align-items:baseline;gap:12px;font-size:17px;font-family:"EB Garamond",Garamond,serif}
+.tb nav a,.tb nav b{color:inherit;text-decoration:none} .tb nav b{font-weight:600} .tb nav a{opacity:.9} .tb:not(.paper) nav{text-shadow:0 1px 6px rgba(0,0,0,.35)} .tb nav span{opacity:.6}
+.tb nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px}
+.tb.paper{color:#16181a;background:#fbf8f1;border-bottom:1px solid #ddd6c7;padding-top:8px;padding-bottom:8px}
+.tb.paper img{width:30px} .tb.paper img.cr{display:none} .tb.paper img.ink{display:inline}
+@media(max-width:640px){.tb{padding:12px 16px} .tb img{width:38px} .tb nav{font-size:15px;gap:8px}}
+@media (prefers-reduced-motion:reduce){.tb,.tb img{transition:none}}
+
+
+.ft{max-width:860px;margin:0 auto;padding:34px 20px 46px;text-align:center;color:#16181a}
+.ft nav{font-size:18px} .ft nav a{color:inherit;text-decoration:none;opacity:.75} .ft nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px}
+.ft nav b{font-weight:600} .ft nav span{opacity:.5}
+.ft p{font-size:13px;opacity:.6;margin:10px 0 0}
+
+html{scroll-behavior:smooth} @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.hero{height:260px;padding-bottom:46px}
+.hero h1{font-weight:400;font-size:52px;margin:0;line-height:1}
+.w{max-width:860px;margin:0 auto;padding:34px 20px 20px}
+.filt{display:flex;gap:26px;justify-content:center;font-size:19px;margin:0 0 26px}
+.filt a{text-decoration:none;opacity:.65;padding-bottom:3px;border-bottom:1px solid transparent}
+.filt a:hover{opacity:1} .filt a[aria-current="true"]{opacity:1;border-bottom-color:currentColor}
+ol.l{list-style:none;padding:0;margin:0} ol.l li{display:grid;grid-template-columns:78px 1fr;column-gap:18px;padding:12px 0;border-bottom:1px solid #ebe5d8}
+ol.l .t{display:block;font-size:21px;line-height:1.3;text-decoration:none} ol.l a.t:hover{text-decoration:underline}
+ol.l .m{display:block;font-size:16px;opacity:.8;margin-top:2px} ol.l .y{opacity:.7;padding-top:3px}
+ol.l .tag{display:block;font-size:14px;font-style:italic;opacity:.55;margin-top:3px}
+body[data-f="music"] li[data-tag="computers"],body[data-f="computers"] li[data-tag="music"]{display:none}
+@media(max-width:640px){.hero{height:200px;padding-bottom:34px} .hero h1{font-size:42px} ol.l li{grid-template-columns:52px 1fr}}
+</style>
+</head>
+<body>
+<header class="tb"><a class="home" href="landing.html" title="Home"><img class="cr" src="../../assets/mark-cream.png" alt="Stephen Mayhew: home"><img class="ink" src="../../assets/mark-ink.png" alt="" aria-hidden="true"></a></header>
+<header class="hero"><h1>Notes</h1></header>
+<div class="w">
+<nav class="filt" aria-label="Filter notes"><a href="#all">All</a><a href="#music">Music</a><a href="#computers">Computers</a></nav>
+<ol class="l"><li data-tag="music"><span class="y lining">[Date]</span><span><a class="t" href="#">Why the viola should be in a different clef</a><span class="m">[One line: the outrageous idea, in brief.]</span><span class="tag">Music</span></span></li><li data-tag="music"><span class="y lining">[Date]</span><span><a class="t" href="#">Every Golden Scale</a><span class="m">An iPad and iPhone app that plays scales and arpeggios along with you, for intonation practice. <a href='https://apps.apple.com/us/app/every-golden-scale/id6804267323'>App Store</a>.</span><span class="tag">Music</span></span></li><li data-tag="computers"><span class="y lining">2024</span><span><a class="t" href="note.html">Three letters, two letters, one letter?</a><span class="m">A completely useless blog post, just for fun.</span><span class="tag">Computers</span></span></li><li data-tag="computers"><span class="y lining">2024</span><span><a class="t" href="https://mayhewsw.github.io/2024/07/30/universal-ner-next-steps/">Universal NER -- The next steps</a><span class="m">20 languages by 2025</span><span class="tag">Computers</span></span></li><li data-tag="computers"><span class="y lining">2023</span><span><a class="t" href="https://mayhewsw.github.io/2023/04/28/chinchilla-optimal/">What&#x27;s the big deal with LLaMa and Alpaca?</a><span class="m">In which I learn by writing.</span><span class="tag">Computers</span></span></li><li data-tag="computers"><span class="y lining">2022</span><span><a class="t" href="https://mayhewsw.github.io/2022/05/03/how-old-are-acl-references/">ACL Reference Age</a><span class="m">Why does it feel like no one cites papers from before 2020 any more?</span><span class="tag">Computers</span></span></li><li data-tag="computers"><span class="y lining">2022</span><span><a class="t" href="https://mayhewsw.github.io/2022/03/04/conference-rankings/">NLP Conference Rankings</a><span class="m">Ranked according to how much fun they are to say.</span><span class="tag">Computers</span></span></li><li data-tag="computers"><span class="y lining">2022</span><span><a class="t" href="https://mayhewsw.github.io/2022/01/30/conll-span-embeddings/">Visualizing CoNLL NER Embeddings</a><span class="m">What happens if you visualize the embeddings of every CoNLL tag?</span><span class="tag">Computers</span></span></li><li data-tag="computers"><span class="y lining">2020</span><span><a class="t" href="https://mayhewsw.github.io/2020/12/20/multilingual-data-stats/">Multilingual Data Stats</a><span class="m">TLDR Multilingual Wikipedia is about 80GB.</span><span class="tag">Computers</span></span></li><li data-tag="computers"><span class="y lining">2020</span><span><a class="t" href="https://mayhewsw.github.io/2020/11/26/xnli-details/">XNLI, Cross-lingual Natural Language Inference</a><span class="m">I didn&#x27;t make it, but I tried to explain it.</span><span class="tag">Computers</span></span></li><li data-tag="computers"><span class="y lining">2020</span><span><a class="t" href="https://mayhewsw.github.io/2020/02/09/model-library-of-babel/">The Machine Learning Model Library of Babel</a><span class="m">In this library, all possible machine learning models exist.</span><span class="tag">Computers</span></span></li><li data-tag="computers"><span class="y lining">2019</span><span><a class="t" href="https://mayhewsw.github.io/2019/12/17/wishlist-2020/">2020 NLP Wish List</a><span class="m">Things I would like to see happen in NLP in 2020.</span><span class="tag">Computers</span></span></li><li data-tag="computers"><span class="y lining">2019</span><span><a class="t" href="https://mayhewsw.github.io/2019/04/05/allennlp_vocab/">Vocabulary in Allennlp</a><span class="m">tldr; always include test in your config.</span><span class="tag">Computers</span></span></li><li data-tag="computers"><span class="y lining">2019</span><span><a class="t" href="https://mayhewsw.github.io/2019/01/16/can-bert-generate-text/">Can you use BERT to generate text?</a><span class="m">No.</span><span class="tag">Computers</span></span></li><li data-tag="computers"><span class="y lining">2018</span><span><a class="t" href="https://mayhewsw.github.io/2018/09/06/entities-are-important/">Entities are Important</a><span class="m">Who cares about NER anyway?</span><span class="tag">Computers</span></span></li><li data-tag="computers"><span class="y lining">2017</span><span><a class="t" href="https://mayhewsw.github.io/2017/09/25/cross-lingual-without-parallel/">Cross-lingual Transfer of Named Entity Recognizers without Parallel Corpora</a><span class="tag">Computers</span></span></li><li data-tag="computers"><span class="y lining">2017</span><span><a class="t" href="https://mayhewsw.github.io/2017/09/21/BSNLP17/">Workshop on Balto-Slavic NLP</a><span class="tag">Computers</span></span></li><li data-tag="computers"><span class="y lining">2017</span><span><a class="t" href="https://mayhewsw.github.io/kidsbooks/">Kids Books</a><span class="tag">Computers</span></span></li><li data-tag="computers"><span class="y lining">2017</span><span><a class="t" href="https://mayhewsw.github.io/supervision/">Supervision</a><span class="tag">Computers</span></span></li><li data-tag="computers"><span class="y lining">2017</span><span><a class="t" href="https://mayhewsw.github.io/2017/03/16/ner-features-at-different-sizes/">Lexical features compared to Brown Cluster features for NER</a><span class="m">Lexical features vs brown clusters</span><span class="tag">Computers</span></span></li><li data-tag="computers"><span class="y lining">2016</span><span><a class="t" href="https://mayhewsw.github.io/2016/09/29/lbjava-programmatic-training/">How to programmatically train LBJava</a><span class="m">You CAN teach an old classifier new tricks.</span><span class="tag">Computers</span></span></li><li data-tag="computers"><span class="y lining">2016</span><span><a class="t" href="https://mayhewsw.github.io/2016/09/14/illinois-ner-mvn/">How to use illinois-ner with Maven</a><span class="m">Here are some crazy tips UIUC researchers are freaking out about!</span><span class="tag">Computers</span></span></li><li data-tag="computers"><span class="y lining">2016</span><span><a class="t" href="https://mayhewsw.github.io/2016/04/01/remote-server-workflow/">Remote Server Workflow</a><span class="m">A note on how I set up and use a testing server.</span><span class="tag">Computers</span></span></li><li data-tag="computers"><span class="y lining">2016</span><span><a class="t" href="https://mayhewsw.github.io/2016/02/18/how-many-languages-per-script/">How Many Languages Per Script?</a><span class="m">Language stats</span><span class="tag">Computers</span></span></li><li data-tag="computers"><span class="y lining">2016</span><span><a class="t" href="https://mayhewsw.github.io/2016/02/17/weights-in-lbjava/">Weights in LBJava</a><span class="m">How to get weights in LBJava</span><span class="tag">Computers</span></span></li><li data-tag="computers"><span class="y lining">2015</span><span><a class="t" href="https://mayhewsw.github.io/2015/12/30/illinois-transliteration/">Illinois Transliteration</a><span class="m">How to use illinois-transliteration</span><span class="tag">Computers</span></span></li><li data-tag="computers"><span class="y lining">2015</span><span><a class="t" href="https://mayhewsw.github.io/2015/11/30/retrofitting-retrofitting/">Retrofitting Retrofitting</a><span class="m">My thoughts and experiments on the retrofitting paper.</span><span class="tag">Computers</span></span></li><li data-tag="computers"><span class="y lining">2015</span><span><a class="t" href="https://mayhewsw.github.io/2015/10/22/handglovery/">Handglovery</a><span class="m">This is my first post, please do not be alarmed.</span><span class="tag">Computers</span></span></li></ol>
+</div>
+<footer class="ft"><nav aria-label="Site"><a href="violin.html">Musician</a><span aria-hidden="true"> &middot; </span><a href="research-red.html">Computer scientist</a><span aria-hidden="true"> &middot; </span><b aria-current="page">Notes</b></nav><p>&copy; 2026 Stephen Mayhew</p></footer>
+<script>{const m=document.querySelector('.tb'),h=document.querySelector('.hero');
+if(m&&h&&'IntersectionObserver' in window){const io=new IntersectionObserver(([e])=>m.classList.toggle('paper',!e.isIntersecting),{rootMargin:'-70px 0px 0px 0px'});io.observe(h)}}</script>
+<script>{const set=()=>{const h=location.hash.slice(1);const f=(h==='music'||h==='computers')?h:'all';
+document.body.dataset.f=f;document.querySelectorAll('.filt a').forEach(a=>a.setAttribute('aria-current',a.getAttribute('href')==='#'+f?'true':'false'))};
+window.addEventListener('hashchange',set);set()}</script>
+</body>
+</html>

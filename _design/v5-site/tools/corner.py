@@ -79,3 +79,19 @@ PHOTO_CSS = """
  .hero .hp img[style*="--pp"]{object-position:var(--pp)!important}
 }
 """
+
+
+# One quiet line at the foot of every page: all three destinations, the current one in bold.
+def footer(current, violin, research, notes):
+    items = [("music", "Musician", violin), ("cs", "Computer scientist", research), ("notes", "Notes", notes)]
+    links = '<span aria-hidden="true"> &middot; </span>'.join(
+        f'<b aria-current="page">{t}</b>' if k == current else f'<a href="{h}">{t}</a>' for k, t, h in items)
+    return f'<footer class="ft"><nav aria-label="Site">{links}</nav><p>&copy; 2026 Stephen Mayhew</p></footer>'
+
+
+FOOTER_CSS = f"""
+.ft{{max-width:860px;margin:0 auto;padding:34px 20px 46px;text-align:center;color:{INK}}}
+.ft nav{{font-size:18px}} .ft nav a{{color:inherit;text-decoration:none;opacity:.75}} .ft nav a:hover{{opacity:1;text-decoration:underline;text-underline-offset:4px}}
+.ft nav b{{font-weight:600}} .ft nav span{{opacity:.5}}
+.ft p{{font-size:13px;opacity:.6;margin:10px 0 0}}
+"""

@@ -13,6 +13,8 @@ here = Path(__file__).resolve().parent
 sys.path.insert(0, str(here))
 from eq13 import EQ, EQ_CSS
 import corner as CORNER
+import os
+NOTES = os.environ.get("NOTES", "notes.html")   # the shared blog
 
 OUT, ASSETS, VIOLIN, RESEARCH = Path(sys.argv[1]), sys.argv[2], sys.argv[3], sys.argv[4]
 OPTIONS = sys.argv[5] if len(sys.argv) > 5 else None
@@ -46,6 +48,7 @@ h1{{font-weight:500;font-size:30px;letter-spacing:.42em;padding-left:.42em;margi
 .cs .eq{{font-size:clamp(20px,2vw,28px);padding-bottom:0}}
 .lab{{font-size:20px;white-space:nowrap}}
 .pick a:focus-visible{{outline:1px solid {CREAM};outline-offset:6px}}
+.notes{{margin-top:54px;font-size:17px;font-style:italic;opacity:.75}} .notes:hover,.notes:focus-visible{{opacity:1;text-decoration:underline;text-underline-offset:4px}}
 .badge{{position:fixed;right:14px;bottom:14px;background:#c9a96e;color:#1a1a1a;font:13px/1 system-ui,sans-serif;letter-spacing:.04em;padding:9px 12px}}
 @media(max-width:700px){{.wrap{{grid-template-columns:1fr;grid-template-rows:auto auto}} .photo{{order:-1;height:40vh}} main{{min-height:0;padding:36px 20px 70px}}
  h1{{font-size:22px;margin-bottom:44px}} .pick{{grid-template-columns:1fr;row-gap:40px}} .rule{{height:1px;width:60%;justify-self:center}}
@@ -61,6 +64,7 @@ body = f"""{CORNER.corner("#", ASSETS, None, VIOLIN, RESEARCH)}
  <span class="rule" aria-hidden="true"></span>
  <a class="cs" href="{RESEARCH}"><span class="glyph" aria-hidden="true">{EQ.replace('role="math"', 'role="presentation"')}</span><span class="lab">Computer scientist</span></a>
 </nav>
+<a class="notes" href="{NOTES}">Notes</a>
 </main>
 <figure class="photo"><img src="{ASSETS}/portrait-purple.jpg" alt="Stephen Mayhew"></figure>
 </div>
