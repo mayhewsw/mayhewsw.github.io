@@ -74,7 +74,7 @@ PHOTO_CSS = """
 .hero .hp::after{content:"";position:absolute;inset:0 0 auto 0;height:150px;background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,0));pointer-events:none}
 @media(max-width:700px){
  .hero > .bar{padding:0 34px}
- .hero{padding-right:0!important;height:auto!important;min-height:0!important;justify-content:flex-start!important;padding-bottom:56px!important}
+ .hero{padding-right:0!important;padding-left:0!important;height:auto!important;min-height:0!important;justify-content:flex-start!important;padding-bottom:56px!important}
  .hero .hp{position:relative;width:100vw;height:46vh;order:-1;margin:0 0 40px;align-self:center}
  .hero .hp img[style*="--pp"]{object-position:var(--pp)!important}
 }
