@@ -129,10 +129,17 @@ ol.l .y{opacity:.7;padding-top:2px}
 body[data-f="music"] .list li[data-tag="computers"],body[data-f="computers"] .list li[data-tag="music"]{display:none}
 .none{display:none;text-align:center;font-style:italic;opacity:.7}
 body[data-f="music"] .none{display:block}
+.fn{font-size:.8em;line-height:0;margin-left:.1em}
+.fn a,.footnote a{text-decoration:none}
+.fn a{padding:0 .2em}
+.fn a:hover,.footnote a:hover{color:var(--red)}
+.footnote{margin:18px 0 0;font-size:16px;opacity:.8}
+#pubs-ref,#pubs-note{scroll-margin-top:90px}
 
 /* Recordings and photos on the musician page */
-.ph{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:26px 0 10px}
-.ph img{width:100%;aspect-ratio:4/5;object-fit:cover;filter:grayscale(1)}
+.ph{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;max-width:680px;margin:26px 0 10px}
+.ph img{display:block;width:100%;aspect-ratio:1;object-fit:cover;object-position:50% 0;filter:grayscale(1)}
+.ph img:only-child{grid-column:1/-1;aspect-ratio:4/3;object-position:50% 78%} /* a single photo fills the text width */
 .vid{position:relative;aspect-ratio:16/9;max-width:820px}
 .vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .vcap{font-size:16px;margin:10px 0 4px}
@@ -157,7 +164,6 @@ article pre{overflow:auto;background:#f1ece0;padding:12px 14px;font-size:17px;li
 article blockquote{margin:20px 0;padding-left:18px;border-left:2px solid var(--line);font-style:italic}
 article table{display:block;overflow-x:auto;border-collapse:collapse;font-size:16px}
 article th,article td{padding:6px 10px;border-bottom:1px solid var(--line-soft);text-align:left;vertical-align:top}
-article #map{max-width:100%;overflow-x:auto}
 .more{clear:both;margin:44px 0 0;padding-top:20px;border-top:1px solid var(--line);font-size:19px}
 .more a{text-decoration:none}
 .more a:hover{text-decoration:underline}
@@ -191,7 +197,6 @@ article #map{max-width:100%;overflow-x:auto}
   ol.l li{grid-template-columns:48px 1fr}
   .list ol.l li{grid-template-columns:86px 1fr;column-gap:12px}
   .pair{grid-template-columns:1fr}
-  .ph{grid-template-columns:repeat(2,1fr)}
   article h1{font-size:32px}
 }
 @media(max-width:420px){

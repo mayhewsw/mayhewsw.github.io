@@ -22,9 +22,10 @@ description: Stephen Mayhew is a machine learning engineer at Duolingo. Publicat
 </div>
 </section>
 
-<section id="publications"><h2>Publications</h2>
+<section id="publications"><h2>Publications<sup class="fn"><a id="pubs-ref" href="#pubs-note" aria-label="Footnote">*</a></sup></h2>
 <ol class="l">
 {% for pub in site.data.publications %}<li><span class="y lining">{{ pub.year }}</span><span><span class="t">{% if pub.url %}<a href="{{ pub.url | escape }}">{{ pub.title | escape }}</a>{% else %}{{ pub.title | escape }}{% endif %}</span><span class="m">{{ pub.authors | escape | replace: "Stephen Mayhew", "<b>Stephen Mayhew</b>" | replace: "S. Mayhew", "<b>S. Mayhew</b>" }}. <i>{{ pub.venue | escape }}</i></span></span></li>
 {% endfor %}</ol>
+<p class="footnote" id="pubs-note">* I&rsquo;m not quite brave enough to copy Kevin Knight&rsquo;s &ldquo;Selected Publications.... ok I selected all of them&rdquo; <a href="#pubs-ref" aria-label="Back to Publications">&#8617;&#xFE0E;</a></p>
 </section>
 </main>

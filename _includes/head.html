@@ -12,9 +12,6 @@
 
   <link rel="icon" href="{{ '/assets/mark-ink.png' | relative_url }}">
   <link rel="alternate" type="application/rss+xml" title="RSS" href="{{ '/atom.xml' | relative_url }}">
-  {% for src in page.scripts %}
-  <script src="{{ src | relative_url }}"></script>
-  {% endfor %}
   {% if page.mathjax %}
   <script async src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.1/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
   {% endif %}

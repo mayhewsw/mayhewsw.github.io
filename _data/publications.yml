@@ -1,4 +1,16 @@
 # Publications on /cs/, newest first. BibTeX for the same papers is in publications.bib.
+- year: 2026
+  title: "Universal NER v2: towards a massively multilingual named entity recognition benchmark"
+  url: https://arxiv.org/abs/2604.12744
+  authors: "Terra Blevins, Stephen Mayhew, Marek Šuppa, Hila Gonen, Shachar Mirkin, Vasile Pais, et al"
+  venue: "LREC"
+
+- year: 2024
+  title: "From Tarzan to Tolkien: controlling the language proficiency level of LLMs for content generation"
+  url: https://aclanthology.org/2024.findings-acl.926
+  authors: "Ali Malik, Stephen Mayhew, Christopher Piech, and Klinton Bicknell"
+  venue: "Findings of the Association for Computational Linguistics: ACL 2024"
+
 - year: 2024
   title: "Universal NER: a gold-standard multilingual named entity recognition benchmark"
   url: https://aclanthology.org/2024.naacl-long.243
@@ -10,6 +22,12 @@
   url: https://aclanthology.org/2021.dash-1.11
   authors: "Tatiana Tsygankova, Francesca Marini, Stephen Mayhew, and Dan Roth"
   venue: "Proceedings of the Second Workshop on Data Science with Human in the Loop: Language Advances"
+
+- year: 2020
+  title: "Extending multilingual BERT to low-resource languages"
+  url: https://aclanthology.org/2020.findings-emnlp.240
+  authors: "Zihan Wang, Karthikeyan K, Stephen Mayhew, and Dan Roth"
+  venue: "Findings of the Association for Computational Linguistics: EMNLP 2020"
 
 - year: 2020
   title: "Robust Named Entity Recognition with Truecasing Pretraining"
@@ -150,4 +168,3 @@
   url: http://cogcomp.org/papers/WFDMSR14.pdf
   authors: "H. Wu, Z. Fei, A. Dai, S. Mayhew, M. Sammons, and D. Roth"
   venue: "LREC"
-
