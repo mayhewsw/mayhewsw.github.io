@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+{% include head.html %}
+<body class="{{ layout.body_class | default: 'inner' }} {{ page.side }}">
+{% include topbar.html %}
+{{ content }}
+{% unless layout.body_class == "landing" %}
+{% include footer.html %}
+<script>
+// The top bar is cream over the coloured hero and turns to ink on paper once you scroll past it.
+{const m=document.querySelector('.tb'),h=document.querySelector('.hero');
+if(m&&h&&'IntersectionObserver' in window){new IntersectionObserver(([e])=>m.classList.toggle('paper',!e.isIntersecting),{rootMargin:'-70px 0px 0px 0px'}).observe(h)}}
+</script>
+{% endunless %}
+</body>
+</html>

@@ -4,6 +4,7 @@ mathjax: true
 comments: true
 excerpt: How to get weights in LBJava
 title: Weights in LBJava
+tags: computers
 ---
 
 If you're using LBJava, chances are you will eventually want to get

@@ -2,24 +2,14 @@
 layout: landing
 title: Home
 ---
-
-<header class="landing-header">
-  <img src="{{ site.baseurl }}/assets/portrait.jpg" class="landing-photo" alt="Stephen Mayhew">
-  <h1 class="landing-name">Stephen Mayhew</h1>
-</header>
-
-<main class="landing-sections">
-  <a class="landing-card landing-cs" href="{{ site.baseurl }}/cs/">
-    <span class="landing-kicker">Computer Scientist</span>
-    <h2>Machine learning &amp; NLP</h2>
-    <p>Machine learning engineer at Duolingo. PhD from Penn on low-resource named entity recognition. Publications, blog, and resume.</p>
-    <span class="landing-more">Enter &rarr;</span>
-  </a>
-
-  <a class="landing-card landing-violin" href="{{ site.baseurl }}/violin/">
-    <span class="landing-kicker">Violinist</span>
-    <h2>Performance &amp; teaching</h2>
-    <p>Concerts, recordings, and ensembles. <!-- TODO: replace with a real one-line violin bio --></p>
-    <span class="landing-more">Enter &rarr;</span>
-  </a>
+<div class="wrap">
+<main>
+<h1>STEPHEN MAYHEW</h1>
+<nav class="pick" aria-label="Choose a side">
+  <a class="mus" href="{{ '/violin/' | relative_url }}"><span class="glyph" aria-hidden="true">{% include bach-bar.svg %}</span><span class="lab">Musician</span></a>
+  <span class="rule" aria-hidden="true"></span>
+  <a class="cs" href="{{ '/cs/' | relative_url }}"><span class="glyph" aria-hidden="true"><span class="eq">{% include crf-equation.html %}</span></span><span class="lab">Computer scientist</span></a>
+</nav>
 </main>
+<figure class="photo"><img src="{{ '/assets/portrait-purple.jpg' | relative_url }}" alt="Stephen Mayhew"></figure>
+</div>

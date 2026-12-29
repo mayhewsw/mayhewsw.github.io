@@ -3,6 +3,7 @@ layout: post
 title: Universal NER -- The next steps
 excerpt: 20 languages by 2025
 comments: true
+tags: computers
 ---
 
 The [Universal NER](https://www.universalner.org/) project hit the ground running with a [data release](https://doi.org/10.7910/DVN/GQ8HDL) and a [NAACL paper](https://aclanthology.org/2024.naacl-long.243/) in 2024. In the initial release, we had 19 datasets spanning 13 languages. Nice prime numbers. As we have modeled ourselves after the [Universal Dependencies](https://universaldependencies.org/) project, we also plan to keep expanding and growing, with a data release roughly once per year. 

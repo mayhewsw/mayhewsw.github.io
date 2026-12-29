@@ -3,6 +3,7 @@ layout: post
 title: How to programmatically train LBJava
 excerpt: You CAN teach an old classifier new tricks.
 mathjax: true
+tags: computers
 ---
 
 Perhaps you read [an old LBJava tutorial](http://cogcomp.cs.illinois.edu/page/tutorial.201310/) and saw how

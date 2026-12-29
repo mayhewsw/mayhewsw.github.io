@@ -3,6 +3,7 @@ layout: post
 title: Multilingual Data Stats
 excerpt: TLDR Multilingual Wikipedia is about 80GB.
 comments: true
+tags: computers
 ---
 
 I recently compiled [a github repo](https://github.com/mayhewsw/multilingual-data-stats/) with statistics on datasets used for training multilingual models, such as [mBERT](https://github.com/google-research/bert/blob/master/multilingual.md), [XLM](https://arxiv.org/pdf/1901.07291.pdf), [XLM-R](https://arxiv.org/pdf/1911.02116.pdf), and [mT5](https://arxiv.org/pdf/2010.11934.pdf). But even with all this data in one place, some comparisons are still hard to make.

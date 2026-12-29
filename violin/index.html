@@ -1,31 +1,59 @@
 ---
-layout: default
-title: Violin
+layout: side
+side: violin
+title: Musician
 permalink: /violin/
-tagline: Violinist
-theme: theme-base-08
+description: Stephen Mayhew is a violinist in Pittsburgh and the founder, director and concertmaster of the Ascension Chamber Players.
 ---
+<header class="hero">
+  <figure class="hp"><img src="{{ '/assets/violin-blue.jpg' | relative_url }}" alt="Stephen Mayhew with his violin"></figure>
+  <!-- J. S. Bach, Sonata No. 1 in G minor for solo violin, BWV 1001, Adagio bar 1. Notes from the Mutopia Project
+       edition (CC BY-SA 4.0) of the Bach-Gesellschaft score (1879). -->
+  <div class="bar"><a class="src" href="https://imslp.org/wiki/Violin_Sonata_No.1_in_G_minor,_BWV_1001_(Bach,_Johann_Sebastian)" title="Bach, Sonata No. 1 in G minor, BWV 1001: free scores on IMSLP">{% include bach-bar.svg %}</a></div>
+  <h1>STEPHEN MAYHEW</h1>
+  <div class="s">Musician</div>
+</header>
 
-<!-- Placeholder content: replace each section with the real thing. -->
-
-<div class="page">
-  <h1 class="page-title">Violin</h1>
-
-  <p>TODO: a short bio covering training, teachers, ensembles you play with, and where you're based.</p>
-
-  <h3>Upcoming performances</h3>
-  <ul>
-    <li><strong>TBD</strong>: Venue, City. Program.</li>
-  </ul>
-
-  <h3>Listen</h3>
-  <p>TODO: embed recordings (YouTube, SoundCloud, etc.).</p>
-
-  <h3>Ensembles</h3>
-  <ul>
-    <li>TODO</li>
-  </ul>
-
-  <h3>Contact</h3>
-  <p>TODO: booking and lesson inquiries.</p>
+<main class="w">
+<section id="bio"><h2>Biography</h2>
+<div class="bio">
+<p>Stephen Mayhew is a violinist in Pittsburgh. From 2005 to 2012 he played with the Terre Haute Symphony Orchestra, and in 2012 he completed a minor in music at Rose-Hulman Institute of Technology. He is the founder, director and concertmaster of the Ascension Chamber Players, a string ensemble based at the Church of the Ascension in Pittsburgh. He plays a 2025 violin by Fieke Heineken and a 2022 viola by Edwin Halloran. By day he is a <a href="{{ '/cs/' | relative_url }}">computer scientist</a>.</p>
+{% comment %} TODO: one sentence in your own voice: what you play, who you play with, and what draws you to it. {% endcomment %}
 </div>
+{% comment %} TODO: the photo row. Needs three more photos; uncomment by removing the comment tags.
+<div class="ph">
+  <img src="{{ '/assets/violin-portrait.jpg' | relative_url }}" alt="Stephen Mayhew holding his violin and bow">
+</div>
+{% endcomment %}
+</section>
+
+<section id="listen"><h2>Listen</h2>
+<p class="concert">With the Ascension Chamber Players, Church of the Ascension, Pittsburgh, 1 November 2025.</p>
+{% include youtube.html id="khWvLYPPA_I" title="Grieg, Holberg Suite, Ascension Chamber Players" %}
+<p class="vcap">E. Grieg, <i>From Holberg&rsquo;s Time</i> (Holberg Suite), Op. 40.</p>
+<div class="pair">
+  <div>
+    {% include youtube.html id="O28G4jCo_Xs" title="Bach, Concerto for Two Violins, BWV 1043, Ascension Chamber Players" %}
+    <p class="vcap">J. S. Bach, Concerto for Two Violins in D minor, BWV 1043. William Mayhew and Stephen Mayhew, soloists.</p>
+  </div>
+  <div>
+    {% include youtube.html id="q79y8BjuflM" title="Chris Massa, 3 Arguments, Ascension Chamber Players" %}
+    <p class="vcap">Chris Massa, <i>3 Arguments</i>: Galileo, Darwin, Lincoln.</p>
+  </div>
+</div>
+<div class="solo">
+  {% include youtube.html id="YqLzZbpvyS8" title="Telemann, Fantasia No. 10 in D major, played by Stephen Mayhew" %}
+  {% comment %} TODO: add the year and venue of the Telemann recording. {% endcomment %}
+  <p class="vcap">G. P. Telemann, Fantasia No. 10 in D major for violin without bass, TWV 40:23: <i>Presto</i>, <i>Largo</i>, <i>Allegro</i>. Stephen Mayhew, violin.</p>
+</div>
+<div class="album"><iframe src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/2251699991&amp;color=%235f7d90&amp;auto_play=false&amp;hide_related=true&amp;show_comments=false&amp;show_user=true&amp;show_reposts=false&amp;show_teaser=false&amp;visual=false" loading="lazy" title="Bach, Cello Suite No. 1, played on viola by Stephen Mayhew (SoundCloud)" allow="autoplay; encrypted-media"></iframe></div>
+<p class="vcap">J. S. Bach, Cello Suite No. 1 in G major, BWV 1007, played on viola. Recorded at home.</p>
+<p class="links"><a href="https://www.youtube.com/@mayhewsw">YouTube</a><a href="https://soundcloud.com/stephen-mayhew-783898183">SoundCloud</a></p>
+</section>
+
+{% comment %} TODO: how to get in touch about performances, and an email address.
+<section id="contact"><h2>Contact</h2>
+<p></p>
+</section>
+{% endcomment %}
+</main>

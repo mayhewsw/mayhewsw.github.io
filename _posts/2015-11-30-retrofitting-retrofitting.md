@@ -3,6 +3,7 @@ layout: post
 mathjax: true
 comments: true
 excerpt: My thoughts and experiments on the retrofitting paper.
+tags: computers
 ---
 
 For my recent qualifying exam, I had to select 2 papers from a list of about 10 papers collected by the faculty. I was pleased to see that [Retrofitting Word Vectors to Semantic Lexicons](http://www.cs.cmu.edu/~mfaruqui/papers/naacl15-retrofitting.pdf) by [Manaal Faruqui](http://www.cs.cmu.edu/~mfaruqui/) et. al. was one of the choices, and chose it. It was published in NAACL 2015, where it won the best student paper award.

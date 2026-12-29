@@ -3,6 +3,7 @@ layout: post
 title: The Machine Learning Model Library of Babel
 excerpt: In this library, all possible machine learning models exist.
 comments: true
+tags: computers
 ---
 
 <img src="/assets/library-of-babel.jpg">

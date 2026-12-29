@@ -3,6 +3,7 @@ layout: post
 title: What's the big deal with LLaMa and Alpaca?
 excerpt: In which I learn by writing.
 comments: true
+tags: computers
 ---
 
 <img src="/assets/emperor_new_groove.jpeg" />

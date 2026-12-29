@@ -1,92 +1,30 @@
 ---
-layout: default
-title: Computer Science
+layout: side
+side: cs
+title: Computer scientist
 permalink: /cs/
-tagline: Machine learning & NLP
+description: Stephen Mayhew is a machine learning engineer at Duolingo. Publications and CV.
 ---
+<header class="hero">
+  <figure class="hp"><img src="{{ '/assets/cs-red.jpg' | relative_url }}" alt="Stephen Mayhew"></figure>
+  <!-- The BiLSTM-CRF loss over a dataset D of sentences s, Eq. (13) of S. Mayhew, S. Chaturvedi, C.-T. Tsai and D. Roth,
+       "Named Entity Recognition with Partially Annotated Training Data," CoNLL 2019. -->
+  <div class="eq"><a class="src" href="https://aclanthology.org/K19-1060/" title="Named Entity Recognition with Partially Annotated Training Data (CoNLL 2019), Eq. 13"><span role="math" aria-label="L equals minus the sum over s in D of log P sub theta of y superscript s given x superscript s">{% include crf-equation.html %}</span></a></div>
+  <h1>STEPHEN MAYHEW</h1>
+  <div class="s">Computer scientist</div>
+</header>
 
-<script type="text/javascript">
-
-  function showthing(id){
-    console.log(id);
-    $( "#" + id ).toggle( "slow", function() {
-      // Animation complete.
-      console.log("done");
-    });
-  };
-
-</script>
-
-<script type="text/javascript" src="https://cdn.jsdelivr.net/gh/pcooksey/bibtex-js/src/bibtex_js.js"></script>
-
-
-
-<style type="text/css">
-  .bib { display: none; }
-  .pub {padding-bottom: 10px}
-  a {cursor: pointer}
-</style>
-
-
-  <div class="row">
-    <div class="col-xs-6 col-md-3">
-      <img src="{{ site.baseurl }}/assets/biopic-square-best.jpg" class="img-thumbnail" alt="Headshot" width="300" height="300">
-      <small>Image: Rob Mayhew / <a href="http://www.ashlaureenphoto.com/">ashlaureen photography</a></small>
-    </div>
-
-    <br />
-
-    <p>I'm a machine learning engineer at <a href="https://research.duolingo.com/">Duolingo</a> in Pittsburgh.</p> 
-    
-
-    <p>My PhD is from University of Pennsylvania, with Dan Roth and the <a href="http://cogcomp.org">Cognitive Computation Group</a>. My thesis was on Low-Resource Named Entity Recognition. Previously, I 
-    have been at University of Illinois, Microsoft Research, MIT Lincoln Labs,
-    and Johns Hopkins University.</p>
-
-    Check out my: 
-    <ul>
-        <li><a href="{{ site.baseurl }}/blog/">Blog</a></li>
-        <li><a href="{{ site.baseurl }}/assets/resume.pdf">Resume</a></li>
-    </ul>
-
-    <hr>
-
-    <h3>Publications <a href="https://scholar.google.com/citations?user=-uLaJq4AAAAJ">(Google Scholar)</a></h3>
-
-    <bibtex src="https://raw.githubusercontent.com/mayhewsw/mayhewsw.github.io/master/publications.bib"></bibtex>
-    <div id="bibtex_display"></div>
-
-    <div class="bibtex_structure">
-        <div class="sort year" extra="DESC string">
-            <div class="templates"></div>
-        </div>
-    </div>
-    
-    <div class="bibtex_template">
-        <div class="if author" style="font-weight: bold;">
-            <span class="if year">
-            <span class="year"></span>, 
-            </span>
-            <span class="author"></span>
-
-        </div>
-
-        <div style="margin-left: 10px; margin-bottom:10px;">
-            <a class="url">
-                <span class="title"></span>
-            </a>
-            <br />
-            <span class="booktitle"></span>
-        </div>
-    
-    </div>
-
-    <!-- <h3>Unpublished</h3>
-    <div class="pub">
-        Masters Thesis: Trustworthiness and the Importance of Structure<br />
-        <a href="http://cogcomp.org/~mayhew2/papers/Mayhew_Stephen.pdf">(PDF)</a>
-        <a href="http://cogcomp.org/~mayhew2/papers/Mayhew_Stephen.tex">(LaTeX</a> -- <a href="https://github.com/mayhewsw/uiucthesis2014">see here</a> for uiucthesis class)
-    </div> -->
-
+<main class="w">
+<section id="about"><h2>About</h2>
+<div class="bio">
+<p>Stephen Mayhew is a machine learning engineer at Duolingo in Pittsburgh. He received his PhD in computer science from the University of Pennsylvania in 2019, advised by Dan Roth, with a thesis on low-resource named entity recognition. His research covers natural language processing, especially named entity recognition, transliteration, and multilingual and cross-lingual methods for languages with little data. Before Duolingo he worked at the University of Illinois, Microsoft Research, MIT Lincoln Laboratory and Johns Hopkins University. He is also a <a href="{{ '/violin/' | relative_url }}">musician</a>.</p>
+<p class="links"><a href="https://github.com/mayhewsw">GitHub</a><a href="https://scholar.google.com/citations?user=-uLaJq4AAAAJ">Google Scholar</a><a href="{{ '/assets/resume.pdf' | relative_url }}">CV</a></p>
 </div>
+</section>
 
+<section id="publications"><h2>Publications</h2>
+<ol class="l">
+{% for pub in site.data.publications %}<li><span class="y lining">{{ pub.year }}</span><span><span class="t">{% if pub.url %}<a href="{{ pub.url | escape }}">{{ pub.title | escape }}</a>{% else %}{{ pub.title | escape }}{% endif %}</span><span class="m">{{ pub.authors | escape | replace: "Stephen Mayhew", "<b>Stephen Mayhew</b>" | replace: "S. Mayhew", "<b>S. Mayhew</b>" }}. <i>{{ pub.venue | escape }}</i></span></span></li>
+{% endfor %}</ol>
+</section>
+</main>

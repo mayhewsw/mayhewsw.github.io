@@ -3,6 +3,7 @@ title: Lexical features compared to Brown Cluster features for NER
 layout: post
 comments: true
 excerpt: Lexical features vs brown clusters
+tags: computers
 ---
 
 It is generally considered the case that lexical features are

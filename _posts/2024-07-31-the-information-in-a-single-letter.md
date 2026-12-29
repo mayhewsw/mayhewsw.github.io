@@ -3,6 +3,7 @@ layout: post
 title: Three letters, two letters, one letter?
 excerpt: A completely useless blog post, just for fun. 
 comments: true
+tags: computers
 ---
 
 If you're anything like me, you've spent considerable mental energy thinking about combinations of letters. I have a small brain, and can only concieve of finite, countable numbers of things, which is probably why I got into computer science. Combinations of letters form a nice, tidy, discrete space, and also somehow hold a tremendous amount of human meaning-making, which is probably why I got into Natural Language Processing.
