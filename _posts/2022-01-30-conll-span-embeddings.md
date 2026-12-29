@@ -3,6 +3,7 @@ layout: post
 title: Visualizing CoNLL NER Embeddings
 excerpt: What happens if you visualize the embeddings of every CoNLL tag?
 comments: true
+tags: computers
 ---
 
 

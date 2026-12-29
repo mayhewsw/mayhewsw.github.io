@@ -1,0 +1,11 @@
+{%- comment -%} The S mark, plus links on every page but the landing. Each side links to the other side; notes, posts and plain pages link to both. {%- endcomment -%}
+<header class="tb"><a class="home" href="{{ '/' | relative_url }}" title="Home"><img class="cr" src="{{ '/assets/mark-cream.png' | relative_url }}" alt="Stephen Mayhew: home"><img class="ink" src="{{ '/assets/mark-ink.png' | relative_url }}" alt="" aria-hidden="true"></a>
+{%- unless layout.body_class == "landing" %}
+<nav aria-label="Main">
+  <a href="{{ '/' | relative_url }}">Home</a>
+  {% unless page.side == "violin" %}<a href="{{ '/violin/' | relative_url }}">Musician</a>{% endunless %}
+  {% unless page.side == "cs" %}<a href="{{ '/cs/' | relative_url }}">Computer scientist</a>{% endunless %}
+  {% if page.url == "/notes/" %}<b aria-current="page">Notes</b>{% else %}<a href="{{ '/notes/' | relative_url }}">Notes</a>{% endif %}
+</nav>
+{%- endunless %}
+</header>

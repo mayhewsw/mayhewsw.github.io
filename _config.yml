@@ -7,7 +7,7 @@ permalink:        pretty
 # Setup
 title:            Stephen Mayhew
 tagline:          'Homepage'
-description:      'Homepage'
+description:      'Stephen Mayhew: musician and computer scientist in Pittsburgh.'
 url:              http://mayhewsw.github.io
 baseurl:
 
@@ -22,7 +22,5 @@ version:          2.1.0
 github:
   repo:           https://github.com/mayhewsw
 
-plugins: [jekyll-paginate]
-paginate: 5
-paginate_path: "/blog/page:num/"
+plugins: [jekyll-redirect-from]
 disqusShortname : mayhewsw

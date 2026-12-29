@@ -3,6 +3,7 @@ layout: post
 title: XNLI, Cross-lingual Natural Language Inference
 excerpt: I didn't make it, but I tried to explain it.
 comments: true
+tags: computers
 ---
 
 I was recently reading up on the details of [XNLI](https://arxiv.org/pdf/1809.05053.pdf), the cross-lingual natural language inference dataset, trying to understand specifically how it was created, and how it is typically used. I thought it would be useful to document my learning process, at the very least as a service to my future self.

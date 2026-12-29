@@ -1,0 +1,210 @@
+/* One design in three colours: purple (landing, notes), blue (musician), red (computer scientist). */
+:root{--purple:#6c5170;--blue:#5f7d90;--blue-text:#4c6a7e;--red:#8f3b37;--cream:#f3efe4;--ink:#16181a;--paper:#fbf8f1;--line:#ddd6c7;--line-soft:#ebe5d8;--field:var(--purple);--glow:drop-shadow(0 0 6px rgba(255,248,230,.55)) drop-shadow(0 0 18px rgba(255,248,230,.3))}
+body.violin{--field:var(--blue)}
+body.cs{--field:var(--red)}
+
+*{box-sizing:border-box}
+html,body{margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:"EB Garamond",Garamond,"Times New Roman",serif;font-size:19px;line-height:1.5;font-variant-numeric:oldstyle-nums proportional-nums}
+body.side{line-height:1.45}
+a{color:inherit}
+.lining{font-variant-numeric:lining-nums tabular-nums}
+
+/* Top bar: the S mark, cream over the hero and ink on paper after it */
+.tb{position:fixed;top:0;left:0;right:0;z-index:30;display:flex;align-items:center;gap:28px;padding:16px 28px;color:var(--cream);transition:color .25s,background-color .25s}
+.tb .home{display:inline-block;line-height:0}
+.tb img{width:46px;height:auto;transition:width .25s}
+.tb img.ink{display:none}
+.tb nav{display:flex;align-items:baseline;gap:26px;font-size:18px;line-height:1.3;white-space:nowrap}
+.tb nav a{text-decoration:none}
+.tb nav a:hover{text-decoration:underline;text-underline-offset:4px}
+.tb nav b{font-weight:600}
+.tb:not(.paper) nav{text-shadow:0 1px 6px rgba(0,0,0,.35)}
+.tb.paper{color:var(--ink);background:var(--paper);border-bottom:1px solid var(--line);padding-top:8px;padding-bottom:8px}
+.tb.paper img{width:30px}
+.tb.paper img.cr{display:none}
+.tb.paper img.ink{display:inline}
+
+/* Footer */
+.ft{max-width:860px;margin:0 auto;padding:34px 20px 46px;text-align:center}
+.ft nav{font-size:18px}
+.ft nav a{text-decoration:none;opacity:.75}
+.ft nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px}
+.ft nav b{font-weight:600}
+.ft nav span{opacity:.5;white-space:pre}
+.ft p{font-size:13px;opacity:.6;margin:10px 0 0}
+
+/* The two symbols: a bar of Bach and the CRF loss */
+.notation,.notation *{fill:var(--cream);stroke:var(--cream);color:var(--cream)}
+.eq{display:block;text-align:center;line-height:1;white-space:nowrap}
+.eq i{font-style:italic} .eq b{font-weight:700} .eq .m{font-family:"Libertinus Math",serif;font-style:normal}
+.eq .L{font-size:1.08em} .eq .rel{margin:0 .28em} .eq .minus{margin-right:.08em}
+.eq .sum{display:inline-flex;flex-direction:column;align-items:center;margin:0 .12em 0 .05em;vertical-align:-.2em}
+.eq .sig{font-size:1.7em;line-height:1} .eq .lim{font-size:.5em;margin-top:.1em}
+.eq .op{margin-right:.22em} .eq .p{margin:0 .04em} .eq .bar{margin:0 .1em}
+.eq sup{font-size:.58em;vertical-align:.62em;line-height:0;margin-left:.03em}
+.eq sub{font-size:.6em;vertical-align:-.32em;line-height:0;margin-left:.02em}
+
+/* Landing page */
+body.landing{background:var(--purple);color:var(--cream);font-size:16px;line-height:normal;font-variant-numeric:normal}
+.wrap{display:grid;grid-template-columns:50% 50%;min-height:100vh}
+.wrap main{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:90px 20px 70px}
+.wrap h1{font-weight:500;font-size:30px;letter-spacing:.42em;padding-left:.42em;margin:0 0 56px;text-align:center}
+.photo{margin:0;position:relative}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:42% 35%;display:block}
+.pick{display:grid;grid-template-columns:1fr;row-gap:38px;align-items:stretch;width:min(460px,100%)}
+.pick .rule{background:var(--cream);opacity:.35;height:1px;width:50%;justify-self:center}
+.pick a{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:18px;padding:0 22px;text-align:center;text-decoration:none}
+.pick .glyph{display:flex;align-items:center;justify-content:center;width:100%;transition:filter .35s ease}
+.pick .notation{width:100%!important;height:auto!important}
+.pick .eq{font-size:clamp(20px,2vw,28px)}
+.pick .lab{font-size:20px;font-style:italic;white-space:nowrap;transition:text-shadow .35s ease}
+.pick a:hover .glyph,.pick a:focus-visible .glyph{filter:var(--glow)}
+.pick a:hover .lab,.pick a:focus-visible .lab{text-shadow:0 0 10px rgba(255,248,230,.6)}
+.pick a:focus-visible{outline:1px solid var(--cream);outline-offset:6px}
+
+/* Hero. Notes, posts and plain pages get a band of colour; the two sides get half colour, half photo. */
+.hero{background:var(--field);color:var(--cream);height:96px;display:flex;align-items:flex-end;justify-content:center;position:relative}
+/* The toned photo is mostly pale paper, so the purple is multiplied over it to keep the cream title readable. */
+.hero.tall{height:300px;padding-bottom:56px;background:var(--field) url("../../assets/notes-purple.jpg") 50% 33%/cover no-repeat;background-blend-mode:multiply}
+.hero.tall h1{font-weight:400;font-size:52px;margin:0;line-height:1}
+.side .hero{height:82vh;min-height:560px;flex-direction:column;align-items:center;justify-content:center;padding-right:50%}
+.side.cs .hero{padding-left:20px}
+.side .hero h1{font-weight:500;font-size:30px;letter-spacing:.42em;padding-left:.42em;margin:46px 0 6px;text-align:center}
+.side.cs .hero h1{margin-top:72px}
+.side .hero .s{font-size:19px;font-style:italic;letter-spacing:.02em;opacity:.85;text-align:center}
+.hero .hp{position:absolute;top:0;right:0;bottom:0;width:50%;margin:0}
+.hero .hp img{width:100%;height:100%;object-fit:cover;display:block}
+.violin .hp img{object-position:40% 6%}
+.cs .hp img{object-position:44% 40%}
+.hero .hp::after{content:"";position:absolute;inset:0 0 auto 0;height:150px;background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,0));pointer-events:none}
+.hero>.bar{width:100%;padding:0 72px;text-align:center}
+.hero>.eq{font-size:clamp(22px,2.7vw,38px);padding-bottom:.5em}
+/* the symbol rests at half strength and glows on hover, as on the landing page */
+.hero a.src{text-decoration:none;display:inline-block;opacity:.5;transition:opacity .35s ease,filter .35s ease}
+.hero a.src:hover,.hero a.src:focus-visible{opacity:1;filter:var(--glow)}
+.hero a.src:focus-visible{outline:1px solid var(--cream);outline-offset:6px}
+
+/* Text column */
+.w{max-width:680px;margin:0 auto;padding:40px 20px 30px}
+.w.list{max-width:860px;padding:34px 20px 20px}
+.side .w{max-width:860px;padding:60px 20px}
+section{padding:26px 0;border-bottom:1px solid var(--line);scroll-margin-top:64px}
+section h2{font-weight:500;font-size:26px;margin:0 0 12px}
+.bio{max-width:680px}
+.bio p:first-child{margin-top:0}
+.links a{margin-right:18px}
+
+/* Lists of notes and publications */
+ol.l{list-style:none;padding:0;margin:0}
+ol.l li{display:grid;grid-template-columns:70px 1fr;column-gap:18px;padding:9px 0;border-bottom:1px solid var(--line-soft)}
+ol.l .t{display:block;font-size:20px;line-height:1.3;text-decoration:none}
+ol.l .t a{text-decoration:none}
+ol.l a.t:hover,ol.l .t a:hover{text-decoration:underline}
+ol.l .m{display:block;font-size:16px;opacity:.8;margin-top:2px}
+ol.l .y{opacity:.7;padding-top:2px}
+.tag{display:inline-flex;align-items:baseline;gap:5px;font-style:italic;text-decoration:none}
+.tag svg{width:1em;height:1em;flex:none;transform:translateY(.14em)}
+.tag:hover span{text-decoration:underline;text-underline-offset:3px}
+.tag.music{color:var(--blue-text)}
+.tag.computers{color:var(--red)}
+.list ol.l .y{display:block;line-height:27px;padding:0}
+.list ol.l .tag{font-size:15px;line-height:24px}
+.list ol.l li{grid-template-columns:96px 1fr;padding:8px 0}
+.list ol.l .t{font-size:21px}
+/* The whole row is the link: the title's ::after covers it, and the tag sits above that. */
+.list li[data-tag="music"]{--tag:var(--blue-text)}
+.list li[data-tag="computers"]{--tag:var(--red)}
+.list ol.l li{position:relative;margin:0 -14px;padding-left:14px;padding-right:14px;transition:background-color .15s,box-shadow .15s}
+.list ol.l li:hover,.list ol.l li:focus-within{background:#f1eae2;box-shadow:0 -1px 0 var(--tag),inset 0 2px 0 var(--tag)} /* a 3px top bar, drawn as shadow so rows do not move */
+.list ol.l .t::after{content:"";position:absolute;inset:0;z-index:1}
+.list ol.l a.t:hover{text-decoration:none}
+.list ol.l a.t:focus-visible{outline:none}
+.list ol.l a.t:focus-visible::after{outline:2px solid var(--tag);outline-offset:-2px}
+.list ol.l .tag{position:relative;z-index:2}
+.filt{scroll-margin-top:80px;display:flex;gap:26px;justify-content:center;font-size:19px;margin:0 0 26px}
+.filt a{text-decoration:none;opacity:.65;padding-bottom:3px;border-bottom:1px solid transparent}
+.filt a:hover{opacity:1}
+.filt a[aria-current="true"]{opacity:1;border-bottom-color:currentColor}
+body[data-f="music"] .list li[data-tag="computers"],body[data-f="computers"] .list li[data-tag="music"]{display:none}
+.none{display:none;text-align:center;font-style:italic;opacity:.7}
+body[data-f="music"] .none{display:block}
+.fn{font-size:.8em;line-height:0;margin-left:.1em}
+.fn a,.footnote a{text-decoration:none}
+.fn a{padding:0 .2em}
+.fn a:hover,.footnote a:hover{color:var(--red)}
+.footnote{margin:18px 0 0;font-size:16px;opacity:.8}
+#pubs-ref,#pubs-note{scroll-margin-top:90px}
+
+/* Recordings and photos on the musician page */
+.ph{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;max-width:680px;margin:26px 0 10px}
+.ph img{display:block;width:100%;aspect-ratio:1;object-fit:cover;object-position:50% 0;filter:grayscale(1)}
+.ph img:only-child{grid-column:1/-1;aspect-ratio:4/3;object-position:50% 78%} /* a single photo fills the text width */
+.vid{position:relative;aspect-ratio:16/9;max-width:820px}
+.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vcap{font-size:16px;margin:10px 0 4px}
+.concert{font-style:italic;margin:0 0 14px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:820px;margin-top:24px}
+.pair .vcap{font-size:15px}
+.solo{margin-top:40px}
+.album{max-width:820px;margin-top:36px}
+.album iframe{display:block;width:100%;height:352px;border:0}
+
+/* Posts and plain pages */
+.meta{margin:0 0 4px;font-size:16px;color:#5a5a58}
+article{overflow-wrap:break-word}
+article h1{font-weight:500;font-size:40px;line-height:1.15;margin:0 0 26px}
+article h2{font-weight:500;font-size:27px;margin:38px 0 10px}
+article h3{font-weight:500;font-size:22px;margin:30px 0 8px}
+article h4{font-weight:600;font-size:19px;margin:26px 0 6px}
+article img{max-width:100%;height:auto}
+article .image-right{float:right;width:50%;margin:4px 0 12px 20px}
+article code{font-size:.8em}
+article pre{overflow:auto;background:#f1ece0;padding:12px 14px;font-size:17px;line-height:1.4}
+article blockquote{margin:20px 0;padding-left:18px;border-left:2px solid var(--line);font-style:italic}
+article table{display:block;overflow-x:auto;border-collapse:collapse;font-size:16px}
+article th,article td{padding:6px 10px;border-bottom:1px solid var(--line-soft);text-align:left;vertical-align:top}
+.more{clear:both;margin:44px 0 0;padding-top:20px;border-top:1px solid var(--line);font-size:19px}
+.more a{text-decoration:none}
+.more a:hover{text-decoration:underline}
+#disqus_thread{margin-top:44px}
+
+@media(max-width:700px){
+  .wrap{grid-template-columns:1fr;grid-template-rows:auto auto}
+  .wrap main{min-height:0;padding:36px 20px 70px}
+  .wrap h1{font-size:22px;margin-bottom:44px}
+  .photo{order:-1;height:40vh}
+  .pick{row-gap:40px}
+  .pick .rule{width:60%}
+  .pick a{padding:0 6px}
+  .pick .lab{font-size:18px}
+  .side .hero,.side.cs .hero{height:auto;min-height:0;justify-content:flex-start;padding:0 0 56px}
+  .side .hero .hp{position:relative;width:100%;height:46vh;order:-1;margin:0 0 40px}
+  .violin .hp img{object-position:30% 4%}
+  .cs .hp img{object-position:45% 30%}
+  .hero>.bar{padding:0 34px}
+}
+@media(max-width:640px){
+  .tb{padding:12px 16px;gap:18px}
+  .tb img{width:38px}
+  .tb nav{font-size:16px;gap:clamp(9px,4vw,20px)}
+  .hero.tall{height:200px;padding-bottom:34px}
+  .hero.tall h1{font-size:42px}
+  .side .hero h1{font-size:22px;margin-top:34px}
+  .side.cs .hero h1{margin-top:72px}
+  .hero>.eq{font-size:6.2vw}
+  .hero .notation{width:100%!important;height:auto!important}
+  ol.l li{grid-template-columns:48px 1fr}
+  .list ol.l li{grid-template-columns:86px 1fr;column-gap:12px}
+  .pair{grid-template-columns:1fr}
+  article h1{font-size:32px}
+}
+@media(max-width:420px){
+  .tb{gap:clamp(2px,calc(28vw - 88px),18px)}
+  .tb nav{font-size:clamp(13.5px,4vw,15px);gap:clamp(8px,3.2vw,14px)}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .tb,.tb img,.pick .glyph,.pick .lab,.hero a.src,.list ol.l li{transition:none}
+}

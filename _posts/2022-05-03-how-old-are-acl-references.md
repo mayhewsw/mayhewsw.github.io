@@ -3,6 +3,7 @@ layout: post
 title: ACL Reference Age
 excerpt: Why does it feel like no one cites papers from before 2020 any more?
 comments: true
+tags: computers
 ---
 
 I reviewed a paper recently and while the ideas were sound and the implementation was thorough, something felt off. I couldn't put my finger on it until I read the related work section: every reference had been published within the last 2-3 years.

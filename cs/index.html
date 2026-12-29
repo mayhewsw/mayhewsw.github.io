@@ -1,0 +1,31 @@
+---
+layout: side
+side: cs
+title: Computer scientist
+permalink: /cs/
+description: Stephen Mayhew is a machine learning engineer at Duolingo. Publications and CV.
+---
+<header class="hero">
+  <figure class="hp"><img src="{{ '/assets/cs-red.jpg' | relative_url }}" alt="Stephen Mayhew"></figure>
+  <!-- The BiLSTM-CRF loss over a dataset D of sentences s, Eq. (13) of S. Mayhew, S. Chaturvedi, C.-T. Tsai and D. Roth,
+       "Named Entity Recognition with Partially Annotated Training Data," CoNLL 2019. -->
+  <div class="eq"><a class="src" href="https://aclanthology.org/K19-1060/" title="Named Entity Recognition with Partially Annotated Training Data (CoNLL 2019), Eq. 13"><span role="math" aria-label="L equals minus the sum over s in D of log P sub theta of y superscript s given x superscript s">{% include crf-equation.html %}</span></a></div>
+  <h1>STEPHEN MAYHEW</h1>
+  <div class="s">Computer scientist</div>
+</header>
+
+<main class="w">
+<section id="about"><h2>About</h2>
+<div class="bio">
+<p>Stephen Mayhew is a machine learning engineer at Duolingo in Pittsburgh. He received his BS in Computer Sciecne from Rose-Hulman Institute of Technology, MS in Computer Science from University of Illinois, and PhD in computer science from the University of Pennsylvania in 2019, advised by Dan Roth, with a thesis on low-resource named entity recognition. His research covers natural language processing, especially named entity recognition, and multilingual and cross-lingual methods. Stephen has had the privilege of internships at Microsoft Research, MIT Lincoln Laboratory, and Johns Hopkins University. He is also a <a href="{{ '/violin/' | relative_url }}">musician</a>.</p>
+<p class="links"><a href="https://github.com/mayhewsw">GitHub</a><a href="https://scholar.google.com/citations?user=-uLaJq4AAAAJ">Google Scholar</a><a href="{{ '/assets/resume.pdf' | relative_url }}">CV</a></p>
+</div>
+</section>
+
+<section id="publications"><h2>Publications<sup class="fn"><a id="pubs-ref" href="#pubs-note" aria-label="Footnote">*</a></sup></h2>
+<ol class="l">
+{% for pub in site.data.publications %}<li><span class="y lining">{{ pub.year }}</span><span><span class="t">{% if pub.url %}<a href="{{ pub.url | escape }}">{{ pub.title | escape }}</a>{% else %}{{ pub.title | escape }}{% endif %}</span><span class="m">{{ pub.authors | escape | replace: "Stephen Mayhew", "<b>Stephen Mayhew</b>" | replace: "S. Mayhew", "<b>S. Mayhew</b>" }}. <i>{{ pub.venue | escape }}</i></span></span></li>
+{% endfor %}</ol>
+<p class="footnote" id="pubs-note">* I&rsquo;m not quite brave enough to copy Kevin Knight&rsquo;s &ldquo;Selected Publications.... ok I selected all of them&rdquo; <a href="#pubs-ref" aria-label="Back to Publications">&#8617;&#xFE0E;</a></p>
+</section>
+</main>

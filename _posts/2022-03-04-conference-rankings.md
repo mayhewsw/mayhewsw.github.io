@@ -3,6 +3,7 @@ layout: post
 title: NLP Conference Rankings
 excerpt: Ranked according to how much fun they are to say.
 comments: true
+tags: computers
 ---
 
 [Google Scholar](https://scholar.google.com/citations?view_op=top_venues&hl=en&vq=eng_computationallinguistics) has some ideas about NLP conference rankings, but these are boring, dry, based on numbers. My method is based on how much fun it is to say the conference acronym. Please adopt this ranking for tenure / promotion / graduation. 

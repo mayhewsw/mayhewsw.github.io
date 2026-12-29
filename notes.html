@@ -1,0 +1,23 @@
+---
+layout: base
+title: Notes
+permalink: /notes/
+redirect_from: /blog/
+description: Notes on music and computers by Stephen Mayhew.
+---
+{% comment %} Every post's front matter has `tags: computers` or `tags: music`. {% endcomment %}
+<header class="hero tall"><h1>Notes</h1></header>
+<main class="w list">
+<nav class="filt" aria-label="Filter notes"><a href="#all">All</a><a href="#music">Music</a><a href="#computers">Computers</a></nav>
+<ol class="l">
+{% for post in site.posts %}{% include note-item.html post=post %}
+{% endfor %}</ol>
+{% unless site.tags.music %}<p class="none">No notes on music yet.</p>{% endunless %}
+</main>
+<script>
+// The filter lives in the address (#music, #computers), so filtered lists can be linked to.
+{const bar=document.querySelector('.filt');
+const set=()=>{const h=location.hash.slice(1),f=(h==='music'||h==='computers')?h:'all';
+document.body.dataset.f=f;bar.querySelectorAll('a').forEach(a=>a.setAttribute('aria-current',a.getAttribute('href')==='#'+f))};
+window.addEventListener('hashchange',()=>{set();if(bar.getBoundingClientRect().top<60)bar.scrollIntoView()});set()}
+</script>

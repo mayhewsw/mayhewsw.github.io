@@ -3,6 +3,7 @@ layout: post
 title: How to use illinois-ner with Maven
 excerpt: Here are some crazy tips UIUC researchers are freaking out about!
 mathjax: true
+tags: computers
 ---
 
 Say you want to use [illinois-ner](https://github.com/IllinoisCogComp/illinois-cogcomp-nlp/tree/master/ner), maybe because it is [state-of-the-art](http://www.cs.brandeis.edu/~marc/misc/proceedings/naacl-hlt-2009/CoNLL/pdf/CoNLL19.pdf), maybe because it is _so easy to use_, maybe because

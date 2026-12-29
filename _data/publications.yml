@@ -1,0 +1,170 @@
+# Publications on /cs/, newest first. BibTeX for the same papers is in publications.bib.
+- year: 2026
+  title: "Universal NER v2: towards a massively multilingual named entity recognition benchmark"
+  url: https://arxiv.org/abs/2604.12744
+  authors: "Terra Blevins, Stephen Mayhew, Marek Šuppa, Hila Gonen, Shachar Mirkin, Vasile Pais, et al"
+  venue: "LREC"
+
+- year: 2024
+  title: "From Tarzan to Tolkien: controlling the language proficiency level of LLMs for content generation"
+  url: https://aclanthology.org/2024.findings-acl.926
+  authors: "Ali Malik, Stephen Mayhew, Christopher Piech, and Klinton Bicknell"
+  venue: "Findings of the Association for Computational Linguistics: ACL 2024"
+
+- year: 2024
+  title: "Universal NER: a gold-standard multilingual named entity recognition benchmark"
+  url: https://aclanthology.org/2024.naacl-long.243
+  authors: "Stephen Mayhew, Terra Blevins, Shuheng Liu, Marek Suppa, Hila Gonen, Joseph Marvin Imperial, et al"
+  venue: "Proceedings of the 2024 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers)"
+
+- year: 2021
+  title: "Building low-resource NER models using non-speaker annotations"
+  url: https://aclanthology.org/2021.dash-1.11
+  authors: "Tatiana Tsygankova, Francesca Marini, Stephen Mayhew, and Dan Roth"
+  venue: "Proceedings of the Second Workshop on Data Science with Human in the Loop: Language Advances"
+
+- year: 2020
+  title: "Extending multilingual BERT to low-resource languages"
+  url: https://aclanthology.org/2020.findings-emnlp.240
+  authors: "Zihan Wang, Karthikeyan K, Stephen Mayhew, and Dan Roth"
+  venue: "Findings of the Association for Computational Linguistics: EMNLP 2020"
+
+- year: 2020
+  title: "Robust Named Entity Recognition with Truecasing Pretraining"
+  url: https://cogcomp.seas.upenn.edu/papers/MayhewGuRo20.pdf
+  authors: "Stephen Mayhew, Nitish Gupta, and Dan Roth"
+  venue: "AAAI"
+
+- year: 2020
+  title: "Cross-lingual ability of multilingual BERT: an empirical study"
+  url: https://arxiv.org/abs/1912.07840
+  authors: "Karthikeyan K, Zihan Wang, Stephen Mayhew, and Dan Roth"
+  venue: "ICLR"
+
+- year: 2020
+  title: "Simultaneous translation and paraphrase for language education"
+  url: https://sharedtask.duolingo.com/papers/mayhew.staple20.pdf
+  authors: "Stephen Mayhew, Klinton Bicknell, Chris Brust, Bill McDowell, Will Monroe, and Burr Settles"
+  venue: "Proceedings of the ACL Workshop on Neural Generation and Translation (WNGT)"
+
+- year: 2019
+  title: "Low-resource named entity recognition"
+  url: /assets/Mayhew_Thesis.pdf
+  authors: "Stephen Mayhew"
+  venue: "PhD thesis, University of Pennsylvania"
+
+- year: 2019
+  title: "BSNLP2019 shared task submission: multisource neural NER transfer"
+  url: https://www.aclweb.org/anthology/W19-3710
+  authors: "Tatiana Tsygankova, Stephen Mayhew, and Dan Roth"
+  venue: "Proceedings of the 7th Workshop on Balto-Slavic Natural Language Processing"
+
+- year: 2019
+  title: "Named entity recognition with partially annotated training data"
+  url: https://www.aclweb.org/anthology/K19-1060
+  authors: "Stephen Mayhew, Snigdha Chaturvedi, Chen-Tse Tsai, and Dan Roth"
+  venue: "CoNLL"
+
+- year: 2019
+  title: "NER and POS when nothing is capitalized"
+  url: https://www.aclweb.org/anthology/D19-1650
+  authors: "Stephen Mayhew, Tatiana Tsygankova, and Dan Roth"
+  venue: "EMNLP-IJCNLP"
+
+- year: 2019
+  title: "Toward any-language zero-shot topic classification of textual documents"
+  authors: "Yangqiu Song, Shyam Upadhyay, Haoruo Peng, Stephen Mayhew, and Dan Roth"
+  venue: "Artificial Intelligence"
+
+- year: 2019
+  title: "University of Pennsylvania LoReHLT 2019 Submission"
+  url: https://cogcomp.seas.upenn.edu/papers/MTMWLYFSZYKHSSR19.pdf
+  authors: "Stephen Mayhew, Tatiana Tsygankova, Francesca Marini, Zihan Wang, Jane Lee, Xiaodong Yu, et al"
+  venue: "LoReHLT Evaluations"
+
+- year: 2019
+  title: "Legal linking: citation resolution and suggestion in constitutional law"
+  url: https://www.aclweb.org/anthology/W19-2205
+  authors: "Robert Shaffer and Stephen Mayhew"
+  venue: "Proceedings of the Natural Legal Language Processing Workshop 2019"
+
+- year: 2018
+  title: "On the strength of character language models for multilingual named entity recognition"
+  url: https://www.aclweb.org/anthology/D18-1345
+  authors: "Xiaodong Yu, Stephen Mayhew, Mark Sammons, and Dan Roth"
+  venue: "EMNLP"
+
+- year: 2018
+  title: "TALEN: tool for annotation of low-resource ENtities"
+  url: https://www.aclweb.org/anthology/P18-4014
+  authors: "Stephen Mayhew and Dan Roth"
+  venue: "Proceedings of ACL 2018, System Demonstrations"
+
+- year: 2018
+  title: "University of Pennsylvania LoReHLT 2018 Submission"
+  url: https://cogcomp.seas.upenn.edu/papers/MUYHJPTCLGDSSR18.pdf
+  authors: "Stephen Mayhew, Shyam Upadhyay, Wenpeng Yin, Lucia Huo, Devanshu Jain, Prasanna Poudyal, et al"
+  venue: "LoReHLT Evaluations"
+
+- year: 2018
+  title: "CogCompNLP: Your Swiss Army Knife for NLP"
+  url: http://cogcomp.org/papers/2018_lrec_cogcompnlp.pdf
+  authors: "Daniel Khashabi, Mark Sammons, Ben Zhou, Tom Redman, Christos Christodoulopoulos, Vivek Srikumar, et al"
+  venue: "LREC"
+
+- year: 2017
+  title: "Cheap translation for cross-lingual named entity recognition"
+  url: https://www.aclweb.org/anthology/D17-1269
+  authors: "Stephen Mayhew, Chen-Tse Tsai, and Dan Roth"
+  venue: "EMNLP"
+
+- year: 2017
+  title: "University of Illinois LoReHLT17 Submission"
+  url: https://cogcomp.seas.upenn.edu/papers/MDSTRLPZZS17.pdf
+  authors: "Stephen Mayhew, Chase Duncan, Mark Sammons, Chen-Tse Tsai, Dan Roth, Xin Li, et al"
+  venue: "LoReHLT Evaluations"
+
+- year: 2016
+  title: "Cross-lingual named entity recognition via Wikification"
+  url: https://www.aclweb.org/anthology/K16-1022
+  authors: "Chen-Tse Tsai, Stephen Mayhew, and Dan Roth"
+  venue: "CoNLL"
+
+- year: 2016
+  title: "Transliteration in any language with surrogate languages"
+  authors: "Stephen Mayhew, Christos Christodoulopoulos, and Dan Roth"
+  venue: "arXiv preprint arXiv:1609.04325"
+
+- year: 2016
+  title: "Cross-lingual dataless classification for languages with small Wikipedia presence"
+  authors: "Yangqiu Song, Stephen Mayhew, and Dan Roth"
+  venue: "arXiv preprint arXiv:1611.04122"
+
+- year: 2016
+  title: "Illinois CCG LoReHLT 2016 Named Entity Recognition and Situation Frame Systems"
+  url: https://cogcomp.seas.upenn.edu/papers/TSMSR16.pdf
+  authors: "Chen-Tse Tsai, Yangqiu Song, Stephen Mayhew, Mark Sammons, and Dan Roth"
+  venue: "LoReHLT Evaluations"
+
+- year: 2016
+  title: "Illinois CCG entity discovery and linking, event nugget detection and co-reference, and slot filler validation systems for TAC 2016."
+  authors: "Chen-Tse Tsai, Stephen Mayhew, Haoruo Peng, Mark Sammons, Bhargav Mangipudi, Pavankumar Reddy, et al"
+  venue: "TAC"
+
+- year: 2014
+  title: "Overview of UI-CCG systems for event argument extraction, entity discovery and linking, and slot filler validation"
+  url: http://cogcomp.org/papers/SSWKTUMRA14.pdf
+  authors: "M. Sammons, Y. Song, R. Wang, G. Kundu, C.-T. Tsai, S. Upadhyay, et al"
+  venue: "TAC"
+
+- year: 2014
+  title: "Faster (and better) entity linking with cascades"
+  url: http://www.akbc.ws/2014/submissions/akbc2014_submission_1.pdf
+  authors: "A. Benton, J. DeYoung, A. Teichert, S. Mayhew, M. Dredze, B. Van Durme, et al"
+  venue: "NIPS Workshop on Automated Knowledge Base Construction (AKBC)"
+
+- year: 2014
+  title: "IllinoisCloudNLP: text analytics services in the cloud"
+  url: http://cogcomp.org/papers/WFDMSR14.pdf
+  authors: "H. Wu, Z. Fei, A. Dai, S. Mayhew, M. Sammons, and D. Roth"
+  venue: "LREC"

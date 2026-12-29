@@ -1,0 +1,10 @@
+<footer class="ft">
+  <nav aria-label="Site">
+    {%- if page.url == "/violin/" %}<b aria-current="page">Musician</b>{% else %}<a href="{{ '/violin/' | relative_url }}">Musician</a>{% endif -%}
+    <span aria-hidden="true"> &middot; </span>
+    {%- if page.url == "/cs/" %}<b aria-current="page">Computer scientist</b>{% else %}<a href="{{ '/cs/' | relative_url }}">Computer scientist</a>{% endif -%}
+    <span aria-hidden="true"> &middot; </span>
+    {%- if page.url == "/notes/" %}<b aria-current="page">Notes</b>{% else %}<a href="{{ '/notes/' | relative_url }}">Notes</a>{% endif -%}
+  </nav>
+  <p>&copy; {{ site.time | date: '%Y' }} Stephen Mayhew</p>
+</footer>

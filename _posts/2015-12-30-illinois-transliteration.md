@@ -3,6 +3,7 @@ layout: post
 mathjax: true
 comments: true
 excerpt: How to use illinois-transliteration
+tags: computers
 ---
 
 This code is in our group's private gitlab repository, but is available upon request. This post is meant as a quick place for a tutorial on the code.

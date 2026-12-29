@@ -2,6 +2,7 @@
 layout: post
 comments: true
 excerpt: A note on how I set up and use a testing server.
+tags: computers
 ---
 
 A few years ago, I discovered [digitalocean](http://www.digitalocean.com), and I was subsequently given a lot of promotional

@@ -1,7 +1,8 @@
 ---
-layout: page
+layout: post
 title: Cross-lingual Transfer of Named Entity Recognizers without Parallel Corpora
 comments: true
+tags: computers
 ---
 
 I recently came across this paper: [Cross-lingual Transfer of Named Entity Recognizers

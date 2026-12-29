@@ -4,6 +4,7 @@ mathjax: true
 comments: true
 excerpt: Language stats
 title: How Many Languages Per Script?
+tags: computers
 ---
 
 This afternoon, I found myself asking the following questions:

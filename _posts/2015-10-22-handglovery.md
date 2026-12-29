@@ -3,6 +3,7 @@ layout: post
 mathjax: true
 comments: true
 excerpt: This is my first post, please do not be alarmed.
+tags: computers
 ---
 
 #### Introduction
